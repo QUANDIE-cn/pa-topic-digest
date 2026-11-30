@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-11-30",
+    "generatedAt": "2026-11-30T03:21:43.517Z",
+    "topicLabels": [
+      "问责、廉政与反腐败",
+      "组织理论与制度变迁",
+      "官僚行为与公共服务动机"
+    ],
+    "topicIds": [
+      "accountability-corruption",
+      "organization-institution",
+      "bureaucratic-behavior"
+    ],
+    "entryCount": 40,
+    "sourcesOk": 11,
+    "sourcesTotal": 15,
+    "ok": true
+  },
+  {
     "date": "2026-11-29",
     "generatedAt": "2026-11-29T03:00:28.760Z",
     "topicLabels": [

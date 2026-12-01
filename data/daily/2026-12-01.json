@@ -1,0 +1,1649 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T10:47:55.032Z",
+  "windowDays": 7,
+  "windows": {
+    "international": 7,
+    "cnki": 45
+  },
+  "rangeFrom": "2026-11-24",
+  "stats": {
+    "entries": 42,
+    "topics": 3,
+    "journals": 7,
+    "sourcesOk": 9,
+    "sourcesTotal": 15
+  },
+  "topics": [
+    {
+      "id": "social-policy",
+      "label": "社会政策与民生保障",
+      "summary": "养老、医疗、就业、社会保障与共同富裕政策研究。",
+      "kind": "最新",
+      "hotScore": 3.19,
+      "entryCount": 4,
+      "recent3Count": 2,
+      "outletCount": 3,
+      "typeBreakdown": {
+        "journal": 2,
+        "cnjournal": 0,
+        "news": 2,
+        "policy": 0
+      },
+      "outlets": [
+        {
+          "name": "中国社会科学网 · 学术观察",
+          "count": 2
+        },
+        {
+          "name": "《公共行政研究与理论杂志》",
+          "count": 1
+        },
+        {
+          "name": "《治理》",
+          "count": 1
+        }
+      ],
+      "whyHot": "近 7 天共命中 4 条，覆盖 3 个来源（国际顶刊 2 篇 / 中文动态 2 条 / 政策文件 0 条），其中 2 条发布于近 3 天。",
+      "entries": [
+        {
+          "id": "cssn:20261201_zcrqw5",
+          "lang": "zh",
+          "sourceType": "news",
+          "sourceId": "cssn-bwyc",
+          "outlet": "中国社会科学网",
+          "outletZh": "中国社会科学网 · 学术观察",
+          "title": "新发展社会学视域下的减贫脱贫与共同富裕",
+          "abstract": "",
+          "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+          "authors": [],
+          "publishedAt": "2026-12-01",
+          "datePrecision": "day",
+          "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082013.shtml",
+          "doi": null,
+          "tagIds": [
+            "social-policy"
+          ],
+          "tags": [
+            "社会政策与民生保障"
+          ],
+          "tagScore": {
+            "social-policy": 1.5
+          },
+          "summaryZh": "涉及社会政策与民生保障"
+        },
+        {
+          "id": "doi:10.1093/jopart/muag034",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "jpart",
+          "outlet": "Journal of Public Administration Research and Theory",
+          "outletZh": "《公共行政研究与理论杂志》",
+          "title": "Reconfiguring boundaries: institutional work and the dynamic construction of hybridity in local government",
+          "abstract": "Abstract This study examines how public managers shape intra-public hybridity when a reform requires two public organizations with different administrative traditions and professional orientations to integrate. We study the political and administrative integration of Flemish municipalities and Public Centres for Social Welfare, drawing on 35 interviews across 13 local government cases collected in 2018 and 2022. Using an institutional work perspective, we compare how actors used regulative, normative, and cultural-cognitive actions to integrate—or deliberately keep separate—structures, routines, and identities. The cases developed four hybrid forms: blended, segmented, segregated, and blocked. Blended cases were associated with institutionally broader combinations of work across organizational domains, whereas segmented and segregated cases showed more bounded efforts and blocked cases f…",
+          "authors": [
+            "Lode De Waele",
+            "Kim Loyens",
+            "Caitlin McMullin"
+          ],
+          "publishedAt": "2026-11-25",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1093/jopart/muag034",
+          "doi": "10.1093/jopart/muag034",
+          "tagIds": [
+            "organization-institution",
+            "social-policy"
+          ],
+          "tags": [
+            "组织理论与制度变迁",
+            "社会政策与民生保障"
+          ],
+          "tagScore": {
+            "organization-institution": 3,
+            "social-policy": 1
+          },
+          "summaryZh": "涉及组织理论与制度变迁、社会政策与民生保障"
+        },
+        {
+          "id": "doi:10.1111/gove.70164",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "governance",
+          "outlet": "Governance",
+          "outletZh": "《治理》",
+          "title": "Linking Women’s Equality With Government Integrity: Can Gender Budgeting Curb Corruption?",
+          "abstract": "ABSTRACT Policies addressing gender inequality have increasingly been linked to more ethical governance, as women tend to be disproportionately burdened by corruption compared to men. One such policy is gender budgeting, an innovative approach to resource allocation that considers the impact of government spending on women and other underrepresented groups. Despite the growing popularity worldwide, we know little about its effectiveness in curbing corruption. This study evaluates the impact of gender budgeting on grand (political) and petty (bureaucratic) corruption using difference‐in‐differences estimations across a panel of 136 countries from 1980 to 2023. The results reveal a significant reduction in petty corruption, as gender budgeting improves the impartiality of public bureaucracies. Heterogeneity analyses also indicate a decrease in grand corruption, but only in countries with a…",
+          "authors": [
+            "Marjorie De la Cruz",
+            "Milena I. Neshkova",
+            "Yoon‐Jung Choi"
+          ],
+          "publishedAt": "2026-11-25",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1111/gove.70164",
+          "doi": "10.1111/gove.70164",
+          "tagIds": [
+            "accountability-corruption",
+            "bureaucratic-behavior",
+            "performance-management",
+            "fiscal-budget",
+            "social-policy"
+          ],
+          "tags": [
+            "问责、廉政与反腐败",
+            "官僚行为与公共服务动机",
+            "绩效管理与政府效能",
+            "财政预算与公共支出",
+            "社会政策与民生保障"
+          ],
+          "tagScore": {
+            "accountability-corruption": 3,
+            "bureaucratic-behavior": 1,
+            "performance-management": 1,
+            "fiscal-budget": 1,
+            "social-policy": 1
+          },
+          "summaryZh": "涉及问责、廉政与反腐败、官僚行为与公共服务动机、绩效管理与政府效能"
+        },
+        {
+          "id": "cssn:20261201_18430rb",
+          "lang": "zh",
+          "sourceType": "news",
+          "sourceId": "cssn-bwyc",
+          "outlet": "中国社会科学网",
+          "outletZh": "中国社会科学网 · 学术观察",
+          "title": "从摆脱贫困到走向共同富裕的科学指引",
+          "abstract": "",
+          "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+          "authors": [],
+          "publishedAt": "2026-12-01",
+          "datePrecision": "day",
+          "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082007.shtml",
+          "doi": null,
+          "tagIds": [
+            "social-policy"
+          ],
+          "tags": [
+            "社会政策与民生保障"
+          ],
+          "tagScore": {
+            "social-policy": 1.5
+          },
+          "summaryZh": "涉及社会政策与民生保障"
+        }
+      ],
+      "ideas": [
+        {
+          "title": "共同富裕目标下的社会救助精准性",
+          "theory": "社会救助瞄准理论 × 数字治理",
+          "method": "行政数据匹配 + 漏保错保测量",
+          "data": "低保、临时救助与居民收入登记数据"
+        },
+        {
+          "title": "长期护理保险试点的政策扩散与效果",
+          "theory": "政策扩散 × 社会保障制度设计",
+          "method": "事件史分析 + 试点效果评估",
+          "data": "各试点城市实施方案与参保、给付数据"
+        },
+        {
+          "title": "医保支付方式改革对医疗行为的影响",
+          "theory": "激励相容 × 供方行为理论",
+          "method": "双重差分 + 医保结算数据",
+          "data": "DRG/DIP 改革前后医院结算明细（脱敏）"
+        }
+      ]
+    },
+    {
+      "id": "organization-institution",
+      "label": "组织理论与制度变迁",
+      "summary": "公共组织的结构、文化、变革、制度逻辑与历史制度主义分析。",
+      "kind": "最新",
+      "hotScore": 2.94,
+      "entryCount": 4,
+      "recent3Count": 3,
+      "outletCount": 2,
+      "typeBreakdown": {
+        "journal": 4,
+        "cnjournal": 0,
+        "news": 0,
+        "policy": 0
+      },
+      "outlets": [
+        {
+          "name": "《公共行政研究与理论杂志》",
+          "count": 2
+        },
+        {
+          "name": "美国《公共行政评论》",
+          "count": 2
+        }
+      ],
+      "whyHot": "近 7 天共命中 4 条，覆盖 2 个来源（国际顶刊 4 篇 / 中文动态 0 条 / 政策文件 0 条），其中 3 条发布于近 3 天。",
+      "entries": [
+        {
+          "id": "doi:10.1093/jopart/muag041",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "jpart",
+          "outlet": "Journal of Public Administration Research and Theory",
+          "outletZh": "《公共行政研究与理论杂志》",
+          "title": "Written and Unwritten Burdens: Experimental Evidence on Nonprofit Perceptions of Government and Foundation Grant Applications",
+          "abstract": "Abstract Government grants are essential revenue sources for U.S. nonprofits and key policy instruments for advancing public agendas. While prior research largely focuses on organizational outcomes of grant receipt, the application stage remains understudied due to limited access to administrative data. Understanding perceptions and behaviors at the application stage helps connect existing research on outcomes with the earlier stages of the grant process, enabling scholars and practitioners to design administrative systems that more effectively achieve intended outcomes. This study uses a survey experiment with U.S. health nonprofit employees (N = 512) and ordered logistic and logistic regression models to examine how nonprofits interpret burdens in the government grant application process. The experiment tests variation in willingness to apply and perceptions of grant rules across three…",
+          "authors": [
+            "Jongmin(Min) Lee",
+            "Jill Nicholson-Crotty"
+          ],
+          "publishedAt": "2026-11-30",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1093/jopart/muag041",
+          "doi": "10.1093/jopart/muag041",
+          "tagIds": [
+            "methodology-frontier",
+            "fiscal-budget",
+            "organization-institution"
+          ],
+          "tags": [
+            "研究方法与方法论前沿",
+            "财政预算与公共支出",
+            "组织理论与制度变迁"
+          ],
+          "tagScore": {
+            "methodology-frontier": 4,
+            "fiscal-budget": 1,
+            "organization-institution": 1
+          },
+          "summaryZh": "涉及研究方法与方法论前沿、财政预算与公共支出、组织理论与制度变迁"
+        },
+        {
+          "id": "doi:10.1111/puar.70245",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "par",
+          "outlet": "Public Administration Review",
+          "outletZh": "美国《公共行政评论》",
+          "title": "Postcolonial Discretion: How Colonial Legacies Shape Street‐Level Frontline Work in La Réunion",
+          "abstract": "ABSTRACT How does street‐level discretion operate where administration encounters a society marked by colonial history? Drawing on 38 interviews with frontline public servants in La Réunion, a French overseas territory shaped by slavery and colonial incorporation, this article develops the concept of postcolonial discretion. Positional discretion works on whose authority is presumed and whose must be established. Linguistic discretion governs which language an encounter proceeds in, and with it what the institution can know. Translational discretion restores the assumptions that administrative categories carry but that did not travel with the rule. These forms are postcolonial because the field itself was constituted through colonial state formation. The article argues that some conditions of discretion are historically inherited rather than organizationally produced.",
+          "authors": [
+            "Mathieu Molines",
+            "Matthieu Mifsud",
+            "Anthony Perrier"
+          ],
+          "publishedAt": "2026-11-28",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1111/puar.70245",
+          "doi": "10.1111/puar.70245",
+          "tagIds": [
+            "bureaucratic-behavior",
+            "organization-institution"
+          ],
+          "tags": [
+            "官僚行为与公共服务动机",
+            "组织理论与制度变迁"
+          ],
+          "tagScore": {
+            "bureaucratic-behavior": 2,
+            "organization-institution": 1
+          },
+          "summaryZh": "涉及官僚行为与公共服务动机、组织理论与制度变迁",
+          "carriedFrom": "2026-11-30"
+        },
+        {
+          "id": "doi:10.1093/jopart/muag034",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "jpart",
+          "outlet": "Journal of Public Administration Research and Theory",
+          "outletZh": "《公共行政研究与理论杂志》",
+          "title": "Reconfiguring boundaries: institutional work and the dynamic construction of hybridity in local government",
+          "abstract": "Abstract This study examines how public managers shape intra-public hybridity when a reform requires two public organizations with different administrative traditions and professional orientations to integrate. We study the political and administrative integration of Flemish municipalities and Public Centres for Social Welfare, drawing on 35 interviews across 13 local government cases collected in 2018 and 2022. Using an institutional work perspective, we compare how actors used regulative, normative, and cultural-cognitive actions to integrate—or deliberately keep separate—structures, routines, and identities. The cases developed four hybrid forms: blended, segmented, segregated, and blocked. Blended cases were associated with institutionally broader combinations of work across organizational domains, whereas segmented and segregated cases showed more bounded efforts and blocked cases f…",
+          "authors": [
+            "Lode De Waele",
+            "Kim Loyens",
+            "Caitlin McMullin"
+          ],
+          "publishedAt": "2026-11-25",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1093/jopart/muag034",
+          "doi": "10.1093/jopart/muag034",
+          "tagIds": [
+            "organization-institution",
+            "social-policy"
+          ],
+          "tags": [
+            "组织理论与制度变迁",
+            "社会政策与民生保障"
+          ],
+          "tagScore": {
+            "organization-institution": 3,
+            "social-policy": 1
+          },
+          "summaryZh": "涉及组织理论与制度变迁、社会政策与民生保障"
+        },
+        {
+          "id": "doi:10.1111/puar.70237",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "par",
+          "outlet": "Public Administration Review",
+          "outletZh": "美国《公共行政评论》",
+          "title": "Acting Ethically in Corrupt Environments",
+          "abstract": "ABSTRACT Government corruption is a global concern, costing the international economy trillions of dollars every year. While prior research has suggested a variety of organizational and institutional solutions, this exploratory study focuses on what public servants can do at the individual level to mitigate and even prevent corrupt practices. We report on tactics used by moral exemplars—people identified by third parties as maintaining personal integrity—in the face of systemic corruption. Through 73 semi‐structured interviews conducted with moral exemplars from 7 countries, we identified 12 major themes of tactics employed by the interviewees, which are described in depth in this article. We organize this “toolkit” of actions in temporal order (i.e., before an invitation to participate in corrupt activities, during such an invitation, and afterward). This examination of individual‐level…",
+          "authors": [
+            "Marylis C. Fantoni",
+            "David W. Hart",
+            "Eveline M. Miranda",
+            "Eva M. Witesman"
+          ],
+          "publishedAt": "2026-11-28",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1111/puar.70237",
+          "doi": "10.1111/puar.70237",
+          "tagIds": [
+            "accountability-corruption",
+            "organization-institution"
+          ],
+          "tags": [
+            "问责、廉政与反腐败",
+            "组织理论与制度变迁"
+          ],
+          "tagScore": {
+            "accountability-corruption": 2,
+            "organization-institution": 1
+          },
+          "summaryZh": "涉及问责、廉政与反腐败、组织理论与制度变迁",
+          "carriedFrom": "2026-11-30"
+        }
+      ],
+      "ideas": [
+        {
+          "title": "制度逻辑冲突下的公共组织身份工作",
+          "theory": "制度逻辑 × 组织身份",
+          "method": "话语分析 + 参与式观察",
+          "data": "公立机构（医院、高校、国企）内部文件与访谈"
+        },
+        {
+          "title": "制度同构与地方创新的表面化",
+          "theory": "新制度主义 × 脱耦理论",
+          "method": "文本比较 + 实地核查",
+          "data": "各地同类改革方案的文本相似度与实施实况"
+        },
+        {
+          "title": "组织记忆在人事更替中的流失",
+          "theory": "组织记忆 × 知识管理",
+          "method": "社会网络分析 + 关键知情人访谈",
+          "data": "项目文档流转记录与人员流动数据"
+        }
+      ]
+    },
+    {
+      "id": "bureaucratic-behavior",
+      "label": "官僚行为与公共服务动机",
+      "summary": "公务员与街头官僚的动机、裁量、代表性官僚制与行为公共管理研究。",
+      "kind": "最新",
+      "hotScore": 2.72,
+      "entryCount": 4,
+      "recent3Count": 2,
+      "outletCount": 3,
+      "typeBreakdown": {
+        "journal": 4,
+        "cnjournal": 0,
+        "news": 0,
+        "policy": 0
+      },
+      "outlets": [
+        {
+          "name": "美国《公共行政评论》",
+          "count": 2
+        },
+        {
+          "name": "《国际公共管理杂志》",
+          "count": 1
+        },
+        {
+          "name": "《治理》",
+          "count": 1
+        }
+      ],
+      "whyHot": "近 7 天共命中 4 条，覆盖 3 个来源（国际顶刊 4 篇 / 中文动态 0 条 / 政策文件 0 条），其中 2 条发布于近 3 天。",
+      "entries": [
+        {
+          "id": "doi:10.1080/10967494.2026.2744427",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "ipmj",
+          "outlet": "International Public Management Journal",
+          "outletZh": "《国际公共管理杂志》",
+          "title": "Identity threat and affective commitment after reorganization: the moderating role of public service motivation among Chinese firefighters",
+          "abstract": "",
+          "authors": [
+            "Canyu Gao",
+            "Kaifeng Yang"
+          ],
+          "publishedAt": "2026-11-30",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1080/10967494.2026.2744427",
+          "doi": "10.1080/10967494.2026.2744427",
+          "tagIds": [
+            "bureaucratic-behavior",
+            "public-service-delivery"
+          ],
+          "tags": [
+            "官僚行为与公共服务动机",
+            "公共服务供给与市场化"
+          ],
+          "tagScore": {
+            "bureaucratic-behavior": 2,
+            "public-service-delivery": 2
+          },
+          "summaryZh": "涉及官僚行为与公共服务动机、公共服务供给与市场化"
+        },
+        {
+          "id": "doi:10.1111/puar.70245",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "par",
+          "outlet": "Public Administration Review",
+          "outletZh": "美国《公共行政评论》",
+          "title": "Postcolonial Discretion: How Colonial Legacies Shape Street‐Level Frontline Work in La Réunion",
+          "abstract": "ABSTRACT How does street‐level discretion operate where administration encounters a society marked by colonial history? Drawing on 38 interviews with frontline public servants in La Réunion, a French overseas territory shaped by slavery and colonial incorporation, this article develops the concept of postcolonial discretion. Positional discretion works on whose authority is presumed and whose must be established. Linguistic discretion governs which language an encounter proceeds in, and with it what the institution can know. Translational discretion restores the assumptions that administrative categories carry but that did not travel with the rule. These forms are postcolonial because the field itself was constituted through colonial state formation. The article argues that some conditions of discretion are historically inherited rather than organizationally produced.",
+          "authors": [
+            "Mathieu Molines",
+            "Matthieu Mifsud",
+            "Anthony Perrier"
+          ],
+          "publishedAt": "2026-11-28",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1111/puar.70245",
+          "doi": "10.1111/puar.70245",
+          "tagIds": [
+            "bureaucratic-behavior",
+            "organization-institution"
+          ],
+          "tags": [
+            "官僚行为与公共服务动机",
+            "组织理论与制度变迁"
+          ],
+          "tagScore": {
+            "bureaucratic-behavior": 2,
+            "organization-institution": 1
+          },
+          "summaryZh": "涉及官僚行为与公共服务动机、组织理论与制度变迁",
+          "carriedFrom": "2026-11-30"
+        },
+        {
+          "id": "doi:10.1111/gove.70164",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "governance",
+          "outlet": "Governance",
+          "outletZh": "《治理》",
+          "title": "Linking Women’s Equality With Government Integrity: Can Gender Budgeting Curb Corruption?",
+          "abstract": "ABSTRACT Policies addressing gender inequality have increasingly been linked to more ethical governance, as women tend to be disproportionately burdened by corruption compared to men. One such policy is gender budgeting, an innovative approach to resource allocation that considers the impact of government spending on women and other underrepresented groups. Despite the growing popularity worldwide, we know little about its effectiveness in curbing corruption. This study evaluates the impact of gender budgeting on grand (political) and petty (bureaucratic) corruption using difference‐in‐differences estimations across a panel of 136 countries from 1980 to 2023. The results reveal a significant reduction in petty corruption, as gender budgeting improves the impartiality of public bureaucracies. Heterogeneity analyses also indicate a decrease in grand corruption, but only in countries with a…",
+          "authors": [
+            "Marjorie De la Cruz",
+            "Milena I. Neshkova",
+            "Yoon‐Jung Choi"
+          ],
+          "publishedAt": "2026-11-25",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1111/gove.70164",
+          "doi": "10.1111/gove.70164",
+          "tagIds": [
+            "accountability-corruption",
+            "bureaucratic-behavior",
+            "performance-management",
+            "fiscal-budget",
+            "social-policy"
+          ],
+          "tags": [
+            "问责、廉政与反腐败",
+            "官僚行为与公共服务动机",
+            "绩效管理与政府效能",
+            "财政预算与公共支出",
+            "社会政策与民生保障"
+          ],
+          "tagScore": {
+            "accountability-corruption": 3,
+            "bureaucratic-behavior": 1,
+            "performance-management": 1,
+            "fiscal-budget": 1,
+            "social-policy": 1
+          },
+          "summaryZh": "涉及问责、廉政与反腐败、官僚行为与公共服务动机、绩效管理与政府效能"
+        },
+        {
+          "id": "doi:10.1111/puar.70233",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "par",
+          "outlet": "Public Administration Review",
+          "outletZh": "美国《公共行政评论》",
+          "title": "Excessive Heat and Correctional Officer Turnover: Evidence From Texas",
+          "abstract": "ABSTRACT Correctional work is difficult, dangerous, and hot. Many US prisons lack air‐conditioning, resulting in sweltering conditions for both incarcerated people and the street‐level bureaucrats tasked with their supervision. We examine the effect of working in the summer heat without air‐conditioning on correctional officer turnover using personnel records of nearly 60,000 Texas Department of Criminal Justice (TDCJ) employees across 68 prisons between 2010 and 2023. We demonstrate that, among the least‐experienced frontline employees before the onset of COVID‐19, the difference in the probability of departing between those working in prisons without and with air‐conditioning is, on average, 0.33 percentage points larger in the hottest months than in the coolest—an approximately 12% change relative to the baseline departure rate. Back‐of‐the‐envelope estimates suggest that installing a…",
+          "authors": [
+            "Benjamin Goehring",
+            "Jacob Harris"
+          ],
+          "publishedAt": "2026-11-24",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1111/puar.70233",
+          "doi": "10.1111/puar.70233",
+          "tagIds": [
+            "bureaucratic-behavior",
+            "public-hr"
+          ],
+          "tags": [
+            "官僚行为与公共服务动机",
+            "公共部门人力资源与人事管理"
+          ],
+          "tagScore": {
+            "bureaucratic-behavior": 1,
+            "public-hr": 1
+          },
+          "summaryZh": "涉及官僚行为与公共服务动机、公共部门人力资源与人事管理",
+          "carriedFrom": "2026-11-30"
+        }
+      ],
+      "ideas": [
+        {
+          "title": "避责行为在强问责环境下的形态演变",
+          "theory": "避责理论 × 组织问责",
+          "method": "情景实验 + 访谈三角验证",
+          "data": "面向不同层级公务员的预注册情景实验，配合典型案例档案"
+        },
+        {
+          "title": "公共服务动机与绩效的因果方向之辩",
+          "theory": "公共服务动机理论 × 社会交换",
+          "method": "交叉滞后面板模型／工具变量",
+          "data": "连续3年以上的公务员追踪调查"
+        },
+        {
+          "title": "代表性官僚制在基层执法中的实际效应",
+          "theory": "代表性官僚制 × 身份认同",
+          "method": "行政数据因果识别（RDD／事件研究）",
+          "data": "执法人员与辖区居民的人口结构匹配数据、执法处理结果"
+        }
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "doi:10.1017/s0143814x26101408",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "jpp",
+      "outlet": "Journal of Public Policy",
+      "outletZh": "《公共政策杂志》",
+      "title": "Public attitudes toward potential new institutions for future generations",
+      "abstract": "Abstract Scholars, policymakers, and civil society organizations have proposed the establishment of a variety of potential new institutions for better representing the right and interests of future generations. Meanwhile, a growing empirical literature has investigated public support for future-oriented policies and for actions that could benefit future generations. We contribute to that literature, in presenting the first study of public attitudes toward potential new institutions for future generations. Using original data collected in six countries on five continents, we identify which of ten institutions are more versus less popular and analyze which types of people are more versus less supportive of them. We argue that people with more trust in existing institutions should be more favorable toward potential new institutions for future generations. We confirm empirically that institu…",
+      "authors": [
+        "Malcolm Fairbrother",
+        "Riccardo Ladini",
+        "Marta Moroni"
+      ],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1017/s0143814x26101408",
+      "doi": "10.1017/s0143814x26101408",
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "doi:10.1017/s0143814x2610141x",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "jpp",
+      "outlet": "Journal of Public Policy",
+      "outletZh": "《公共政策杂志》",
+      "title": "Respect and corruption: how social status and in-group solidarity affect bribery",
+      "abstract": "Abstract Despite the importance of respect in anti-corruption movements, extant research lacks a comprehensive analysis of its association with corruption. The study addresses the analytical gap by investigating whether respect increases or decreases corruption and identifying the mechanisms through which respect influences corrupt practices. Drawing on data from 155 countries and employing mixed-methods research, the study suggests that higher levels of respect are associated with improved corruption perception results and reduced monetary bribery. Moreover, qualitative analysis identifies two specific mechanisms by which respect mitigates corruption: social status and in-group solidarity. These findings point to the potential of interpersonal respect as an alternative powerful tool affecting corruption, working in tandem with efforts to develop strong law enforcement institutions.",
+      "authors": [
+        "Turkhan Sadigov"
+      ],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1017/s0143814x2610141x",
+      "doi": "10.1017/s0143814x2610141x",
+      "tagIds": [
+        "accountability-corruption",
+        "regulation-governance"
+      ],
+      "tags": [
+        "问责、廉政与反腐败",
+        "监管治理与规制改革"
+      ],
+      "tagScore": {
+        "accountability-corruption": 2,
+        "regulation-governance": 1
+      },
+      "summaryZh": "涉及问责、廉政与反腐败、监管治理与规制改革"
+    },
+    {
+      "id": "cssn:20261201_u2f21x",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "2026大学问年度学术出版论坛在桂林举行",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082134.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261201_1sajeoy",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "深化高水平大学校城融合 释放新质生产力发展动能",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082133.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261201_3hsgz2",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "2026年中国区域经济学会年会暨新时期促进区域联动发展学术研讨会召开",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082132.shtml",
+      "doi": null,
+      "tagIds": [
+        "collaborative-governance"
+      ],
+      "tags": [
+        "协同治理与跨部门合作"
+      ],
+      "tagScore": {
+        "collaborative-governance": 1.5
+      },
+      "summaryZh": "涉及协同治理与跨部门合作"
+    },
+    {
+      "id": "cssn:20261201_12r4314",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "以普惠治理防止“数智鸿沟”固化",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082131.shtml",
+      "doi": null,
+      "tagIds": [
+        "digital-government"
+      ],
+      "tags": [
+        "数字政府与算法治理"
+      ],
+      "tagScore": {
+        "digital-government": 1.5
+      },
+      "summaryZh": "涉及数字政府与算法治理"
+    },
+    {
+      "id": "cssn:20261201_npasex",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "《出口中国能力发展报告》国际研讨会在瑞士日内瓦举行",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082060.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261201_1ou6t50",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "【民俗故事】欢度哈尼“十月年”",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082057.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261201_en1smq",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "【考古随笔】骨上有痕",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082056.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261201_pyc5no",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "【调研手记】琴海潮生：两度横琴见家园",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082055.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261201_14z2zem",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "做好全球南方发展故事传播的经验启示",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082030.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261201_up5qzq",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "【特别关注】消除贫困的中国智慧与中国方案",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082031.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261201_1k346fz",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "纪录片《四万万人民》的国际传播",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082029.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261201_e8d35w",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "《红星》报舆论宣传的多维实践",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082028.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261201_1omdjjc",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "马克思主义世界观与方法论视域下中国共产党的优秀特质",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082027.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261201_yacc3b",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "用党的优良传统和中华优秀传统文化涵养党性",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082026.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261201_6j4rov",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "在“持之以恒”中锻造百年大党新气象",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082025.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261201_12mt1ha",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "打造区域战略互动样板",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082024.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261201_1firksh",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "持续深化海岱考古研究",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082023.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261201_1n05fla",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "共话全球南方发展互鉴",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082022.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261201_zcrqw5",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "新发展社会学视域下的减贫脱贫与共同富裕",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082013.shtml",
+      "doi": null,
+      "tagIds": [
+        "social-policy"
+      ],
+      "tags": [
+        "社会政策与民生保障"
+      ],
+      "tagScore": {
+        "social-policy": 1.5
+      },
+      "summaryZh": "涉及社会政策与民生保障"
+    },
+    {
+      "id": "cssn:20261201_1jadfbh",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "中国减贫实践与乡村全面振兴",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082012.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261201_1n2j06r",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "有效激发常态化帮扶的内生动力",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082010.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261201_fjuwun",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "中国何以创造人类减贫奇迹",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082009.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261201_18430rb",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "从摆脱贫困到走向共同富裕的科学指引",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261201_6082007.shtml",
+      "doi": null,
+      "tagIds": [
+        "social-policy"
+      ],
+      "tags": [
+        "社会政策与民生保障"
+      ],
+      "tagScore": {
+        "social-policy": 1.5
+      },
+      "summaryZh": "涉及社会政策与民生保障"
+    },
+    {
+      "id": "doi:10.1093/jopart/muag041",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "jpart",
+      "outlet": "Journal of Public Administration Research and Theory",
+      "outletZh": "《公共行政研究与理论杂志》",
+      "title": "Written and Unwritten Burdens: Experimental Evidence on Nonprofit Perceptions of Government and Foundation Grant Applications",
+      "abstract": "Abstract Government grants are essential revenue sources for U.S. nonprofits and key policy instruments for advancing public agendas. While prior research largely focuses on organizational outcomes of grant receipt, the application stage remains understudied due to limited access to administrative data. Understanding perceptions and behaviors at the application stage helps connect existing research on outcomes with the earlier stages of the grant process, enabling scholars and practitioners to design administrative systems that more effectively achieve intended outcomes. This study uses a survey experiment with U.S. health nonprofit employees (N = 512) and ordered logistic and logistic regression models to examine how nonprofits interpret burdens in the government grant application process. The experiment tests variation in willingness to apply and perceptions of grant rules across three…",
+      "authors": [
+        "Jongmin(Min) Lee",
+        "Jill Nicholson-Crotty"
+      ],
+      "publishedAt": "2026-11-30",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1093/jopart/muag041",
+      "doi": "10.1093/jopart/muag041",
+      "tagIds": [
+        "methodology-frontier",
+        "fiscal-budget",
+        "organization-institution"
+      ],
+      "tags": [
+        "研究方法与方法论前沿",
+        "财政预算与公共支出",
+        "组织理论与制度变迁"
+      ],
+      "tagScore": {
+        "methodology-frontier": 4,
+        "fiscal-budget": 1,
+        "organization-institution": 1
+      },
+      "summaryZh": "涉及研究方法与方法论前沿、财政预算与公共支出、组织理论与制度变迁"
+    },
+    {
+      "id": "doi:10.1111/gove.70167",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "governance",
+      "outlet": "Governance",
+      "outletZh": "《治理》",
+      "title": "State Capture in Latin America: A New Measurement Proposal and Evidence (2012–2024)",
+      "abstract": "ABSTRACT The Latin American State Capture Index (StCI‐LabTA) is proposed as a tool to measure the influence of particularistic interests in the State. Unlike other approaches focused on economic and political elites, this index incorporates the influence of the Armed Forces and subnational actors, including local elites and criminal groups. It consists of four dimensions: political, economic, military, and territorial capture. The index is constructed following a family resemblance logic among indicators, without differentiated weightings. It is applied to 18 Latin American countries between 2012 and 2024. The results reveal a heterogeneous region in which countries with professionalized bureaucracies and contained elites exhibit low levels of capture. In contrast, those with territorial fragmentation and weak institutional controls are more likely to be captured. Nevertheless, even the …",
+      "authors": [
+        "Mario Hidalgo",
+        "Anabel Yanes‐Rojas",
+        "Jaime Baeza",
+        "Mateo Fierro‐Torres",
+        "Irma Jara‐Iñiguez",
+        "Sofía López‐Mera"
+      ],
+      "publishedAt": "2026-11-30",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/gove.70167",
+      "doi": "10.1111/gove.70167",
+      "tagIds": [
+        "grassroots-governance",
+        "methodology-frontier"
+      ],
+      "tags": [
+        "基层治理与治理重心下移",
+        "研究方法与方法论前沿"
+      ],
+      "tagScore": {
+        "grassroots-governance": 1,
+        "methodology-frontier": 1
+      },
+      "summaryZh": "涉及基层治理与治理重心下移、研究方法与方法论前沿"
+    },
+    {
+      "id": "doi:10.1080/10967494.2026.2760986",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "ipmj",
+      "outlet": "International Public Management Journal",
+      "outletZh": "《国际公共管理杂志》",
+      "title": "Reading red tape differently: how leader-employee (mis)alignment shapes mission valence",
+      "abstract": "",
+      "authors": [
+        "Marie-Ève Lapalme",
+        "Sylvie Guerrero",
+        "Kathleen Bentein",
+        "Christian Vandenberghe"
+      ],
+      "publishedAt": "2026-11-30",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/10967494.2026.2760986",
+      "doi": "10.1080/10967494.2026.2760986",
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "doi:10.1080/10967494.2026.2744427",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "ipmj",
+      "outlet": "International Public Management Journal",
+      "outletZh": "《国际公共管理杂志》",
+      "title": "Identity threat and affective commitment after reorganization: the moderating role of public service motivation among Chinese firefighters",
+      "abstract": "",
+      "authors": [
+        "Canyu Gao",
+        "Kaifeng Yang"
+      ],
+      "publishedAt": "2026-11-30",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/10967494.2026.2744427",
+      "doi": "10.1080/10967494.2026.2744427",
+      "tagIds": [
+        "bureaucratic-behavior",
+        "public-service-delivery"
+      ],
+      "tags": [
+        "官僚行为与公共服务动机",
+        "公共服务供给与市场化"
+      ],
+      "tagScore": {
+        "bureaucratic-behavior": 2,
+        "public-service-delivery": 2
+      },
+      "summaryZh": "涉及官僚行为与公共服务动机、公共服务供给与市场化"
+    },
+    {
+      "id": "doi:10.1332/03055736y2026d000000114",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "policy-politics",
+      "outlet": "Policy & Politics",
+      "outletZh": "《政策与政治》",
+      "title": "Expertise in democratic and autocratising policy making",
+      "abstract": "",
+      "authors": [
+        "Bishoy Zaki",
+        "Valérie Pattyn",
+        "Ellen Fobé",
+        "Sonja Blum"
+      ],
+      "publishedAt": "2026-11-30",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1332/03055736y2026d000000114",
+      "doi": "10.1332/03055736y2026d000000114",
+      "tagIds": [
+        "citizen-participation"
+      ],
+      "tags": [
+        "公民参与与共同生产"
+      ],
+      "tagScore": {
+        "citizen-participation": 1
+      },
+      "summaryZh": "涉及公民参与与共同生产"
+    },
+    {
+      "id": "gov:26984690",
+      "lang": "zh",
+      "sourceType": "policy",
+      "sourceId": "gov-policy",
+      "outlet": "中国政府网",
+      "outletZh": "中国政府网 · 政策文件库",
+      "title": "跨境赌博防治条例",
+      "abstract": "中华人民共和国国务院令 第852号 《跨境赌博防治条例》已经2026年10月23日国务院第100次常务会议通过，现予公布，自2027年1月1日起施行。 总理 李强 2026年11...",
+      "summary": "中华人民共和国国务院令 第852号 《跨境赌博防治条例》已经2026年10月23日国务院第100次常务会议通过，现予公布，自2027年1月1日起施行。 总理 李强 2026年11...",
+      "docNumber": "国令第852号",
+      "org": "国务院",
+      "category": "公安、安全、司法\\公安",
+      "authors": [],
+      "publishedAt": "2026-11-30",
+      "datePrecision": "day",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7087644.htm",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "doi:10.1111/puar.70245",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "par",
+      "outlet": "Public Administration Review",
+      "outletZh": "美国《公共行政评论》",
+      "title": "Postcolonial Discretion: How Colonial Legacies Shape Street‐Level Frontline Work in La Réunion",
+      "abstract": "ABSTRACT How does street‐level discretion operate where administration encounters a society marked by colonial history? Drawing on 38 interviews with frontline public servants in La Réunion, a French overseas territory shaped by slavery and colonial incorporation, this article develops the concept of postcolonial discretion. Positional discretion works on whose authority is presumed and whose must be established. Linguistic discretion governs which language an encounter proceeds in, and with it what the institution can know. Translational discretion restores the assumptions that administrative categories carry but that did not travel with the rule. These forms are postcolonial because the field itself was constituted through colonial state formation. The article argues that some conditions of discretion are historically inherited rather than organizationally produced.",
+      "authors": [
+        "Mathieu Molines",
+        "Matthieu Mifsud",
+        "Anthony Perrier"
+      ],
+      "publishedAt": "2026-11-28",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/puar.70245",
+      "doi": "10.1111/puar.70245",
+      "tagIds": [
+        "bureaucratic-behavior",
+        "organization-institution"
+      ],
+      "tags": [
+        "官僚行为与公共服务动机",
+        "组织理论与制度变迁"
+      ],
+      "tagScore": {
+        "bureaucratic-behavior": 2,
+        "organization-institution": 1
+      },
+      "summaryZh": "涉及官僚行为与公共服务动机、组织理论与制度变迁",
+      "carriedFrom": "2026-11-30"
+    },
+    {
+      "id": "doi:10.1111/puar.70237",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "par",
+      "outlet": "Public Administration Review",
+      "outletZh": "美国《公共行政评论》",
+      "title": "Acting Ethically in Corrupt Environments",
+      "abstract": "ABSTRACT Government corruption is a global concern, costing the international economy trillions of dollars every year. While prior research has suggested a variety of organizational and institutional solutions, this exploratory study focuses on what public servants can do at the individual level to mitigate and even prevent corrupt practices. We report on tactics used by moral exemplars—people identified by third parties as maintaining personal integrity—in the face of systemic corruption. Through 73 semi‐structured interviews conducted with moral exemplars from 7 countries, we identified 12 major themes of tactics employed by the interviewees, which are described in depth in this article. We organize this “toolkit” of actions in temporal order (i.e., before an invitation to participate in corrupt activities, during such an invitation, and afterward). This examination of individual‐level…",
+      "authors": [
+        "Marylis C. Fantoni",
+        "David W. Hart",
+        "Eveline M. Miranda",
+        "Eva M. Witesman"
+      ],
+      "publishedAt": "2026-11-28",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/puar.70237",
+      "doi": "10.1111/puar.70237",
+      "tagIds": [
+        "accountability-corruption",
+        "organization-institution"
+      ],
+      "tags": [
+        "问责、廉政与反腐败",
+        "组织理论与制度变迁"
+      ],
+      "tagScore": {
+        "accountability-corruption": 2,
+        "organization-institution": 1
+      },
+      "summaryZh": "涉及问责、廉政与反腐败、组织理论与制度变迁",
+      "carriedFrom": "2026-11-30"
+    },
+    {
+      "id": "doi:10.1111/gove.70166",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "governance",
+      "outlet": "Governance",
+      "outletZh": "《治理》",
+      "title": "Learning From the Public: Can Governments Listen to Ordinary People?By DanielBerliner, Oxford: Oxford University Press, 2026. 240 pp. £88.00 (hb). ISBN: 978-0-19-899572-2",
+      "abstract": "ABSTRACT This review assesses Daniel Berliner's Learning from the Public, which treats the processing of citizen input as a neglected stage of participation. Its typology of processing is valuable for research and practice. However, the evidence is illustrative; the book does not separate weak capacity from unwillingness to listen, and thin coverage of the global South limits its general claims.",
+      "authors": [
+        "Rupak Biswas",
+        "Santhosh Juvvaka"
+      ],
+      "publishedAt": "2026-11-27",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/gove.70166",
+      "doi": "10.1111/gove.70166",
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "doi:10.1111/gove.70168",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "governance",
+      "outlet": "Governance",
+      "outletZh": "《治理》",
+      "title": "The Co‐Opted State: How Politicians’ Control Over Bureaucrats’ Careers Threatens Governance. By SarahBrierley, Cambridge: Cambridge University Press, 2026. 200 pp. ISBN: 978‐1‐009‐75725‐6",
+      "abstract": "",
+      "authors": [
+        "Abdur Rahman"
+      ],
+      "publishedAt": "2026-11-26",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/gove.70168",
+      "doi": "10.1111/gove.70168",
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "doi:10.1080/14719037.2026.2769358",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "pmr",
+      "outlet": "Public Management Review",
+      "outletZh": "《公共管理评论（英国）》",
+      "title": "Government’s role in stigmatization: amplification, moderation, and collaboration",
+      "abstract": "",
+      "authors": [
+        "David Moura"
+      ],
+      "publishedAt": "2026-11-26",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/14719037.2026.2769358",
+      "doi": "10.1080/14719037.2026.2769358",
+      "tagIds": [
+        "collaborative-governance"
+      ],
+      "tags": [
+        "协同治理与跨部门合作"
+      ],
+      "tagScore": {
+        "collaborative-governance": 1
+      },
+      "summaryZh": "涉及协同治理与跨部门合作",
+      "carriedFrom": "2026-11-30"
+    },
+    {
+      "id": "doi:10.1080/14719037.2026.2769027",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "pmr",
+      "outlet": "Public Management Review",
+      "outletZh": "《公共管理评论（英国）》",
+      "title": "Strategic leadership as a root competency in municipal digital transformation: a grounded-theory and discourse-based DEMATEL study of Arab cities",
+      "abstract": "",
+      "authors": [
+        "Adel Ben Youssef",
+        "Adelina Zeqiri"
+      ],
+      "publishedAt": "2026-11-26",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/14719037.2026.2769027",
+      "doi": "10.1080/14719037.2026.2769027",
+      "tagIds": [
+        "digital-government",
+        "public-hr"
+      ],
+      "tags": [
+        "数字政府与算法治理",
+        "公共部门人力资源与人事管理"
+      ],
+      "tagScore": {
+        "digital-government": 3,
+        "public-hr": 1
+      },
+      "summaryZh": "涉及数字政府与算法治理、公共部门人力资源与人事管理",
+      "carriedFrom": "2026-11-30"
+    },
+    {
+      "id": "doi:10.1093/jopart/muag034",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "jpart",
+      "outlet": "Journal of Public Administration Research and Theory",
+      "outletZh": "《公共行政研究与理论杂志》",
+      "title": "Reconfiguring boundaries: institutional work and the dynamic construction of hybridity in local government",
+      "abstract": "Abstract This study examines how public managers shape intra-public hybridity when a reform requires two public organizations with different administrative traditions and professional orientations to integrate. We study the political and administrative integration of Flemish municipalities and Public Centres for Social Welfare, drawing on 35 interviews across 13 local government cases collected in 2018 and 2022. Using an institutional work perspective, we compare how actors used regulative, normative, and cultural-cognitive actions to integrate—or deliberately keep separate—structures, routines, and identities. The cases developed four hybrid forms: blended, segmented, segregated, and blocked. Blended cases were associated with institutionally broader combinations of work across organizational domains, whereas segmented and segregated cases showed more bounded efforts and blocked cases f…",
+      "authors": [
+        "Lode De Waele",
+        "Kim Loyens",
+        "Caitlin McMullin"
+      ],
+      "publishedAt": "2026-11-25",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1093/jopart/muag034",
+      "doi": "10.1093/jopart/muag034",
+      "tagIds": [
+        "organization-institution",
+        "social-policy"
+      ],
+      "tags": [
+        "组织理论与制度变迁",
+        "社会政策与民生保障"
+      ],
+      "tagScore": {
+        "organization-institution": 3,
+        "social-policy": 1
+      },
+      "summaryZh": "涉及组织理论与制度变迁、社会政策与民生保障"
+    },
+    {
+      "id": "doi:10.1111/gove.70164",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "governance",
+      "outlet": "Governance",
+      "outletZh": "《治理》",
+      "title": "Linking Women’s Equality With Government Integrity: Can Gender Budgeting Curb Corruption?",
+      "abstract": "ABSTRACT Policies addressing gender inequality have increasingly been linked to more ethical governance, as women tend to be disproportionately burdened by corruption compared to men. One such policy is gender budgeting, an innovative approach to resource allocation that considers the impact of government spending on women and other underrepresented groups. Despite the growing popularity worldwide, we know little about its effectiveness in curbing corruption. This study evaluates the impact of gender budgeting on grand (political) and petty (bureaucratic) corruption using difference‐in‐differences estimations across a panel of 136 countries from 1980 to 2023. The results reveal a significant reduction in petty corruption, as gender budgeting improves the impartiality of public bureaucracies. Heterogeneity analyses also indicate a decrease in grand corruption, but only in countries with a…",
+      "authors": [
+        "Marjorie De la Cruz",
+        "Milena I. Neshkova",
+        "Yoon‐Jung Choi"
+      ],
+      "publishedAt": "2026-11-25",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/gove.70164",
+      "doi": "10.1111/gove.70164",
+      "tagIds": [
+        "accountability-corruption",
+        "bureaucratic-behavior",
+        "performance-management",
+        "fiscal-budget",
+        "social-policy"
+      ],
+      "tags": [
+        "问责、廉政与反腐败",
+        "官僚行为与公共服务动机",
+        "绩效管理与政府效能",
+        "财政预算与公共支出",
+        "社会政策与民生保障"
+      ],
+      "tagScore": {
+        "accountability-corruption": 3,
+        "bureaucratic-behavior": 1,
+        "performance-management": 1,
+        "fiscal-budget": 1,
+        "social-policy": 1
+      },
+      "summaryZh": "涉及问责、廉政与反腐败、官僚行为与公共服务动机、绩效管理与政府效能"
+    },
+    {
+      "id": "doi:10.1080/14719037.2026.2769357",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "pmr",
+      "outlet": "Public Management Review",
+      "outletZh": "《公共管理评论（英国）》",
+      "title": "‘ The tech is easy. It’s those other pieces ’: how civic tech builders of digital infrastructure collaborate with government and shape administrative burdens",
+      "abstract": "",
+      "authors": [
+        "Xiaoyang Xu",
+        "Donald Moynihan"
+      ],
+      "publishedAt": "2026-11-25",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/14719037.2026.2769357",
+      "doi": "10.1080/14719037.2026.2769357",
+      "tagIds": [
+        "digital-government"
+      ],
+      "tags": [
+        "数字政府与算法治理"
+      ],
+      "tagScore": {
+        "digital-government": 1
+      },
+      "summaryZh": "涉及数字政府与算法治理",
+      "carriedFrom": "2026-11-30"
+    },
+    {
+      "id": "doi:10.1111/puar.70233",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "par",
+      "outlet": "Public Administration Review",
+      "outletZh": "美国《公共行政评论》",
+      "title": "Excessive Heat and Correctional Officer Turnover: Evidence From Texas",
+      "abstract": "ABSTRACT Correctional work is difficult, dangerous, and hot. Many US prisons lack air‐conditioning, resulting in sweltering conditions for both incarcerated people and the street‐level bureaucrats tasked with their supervision. We examine the effect of working in the summer heat without air‐conditioning on correctional officer turnover using personnel records of nearly 60,000 Texas Department of Criminal Justice (TDCJ) employees across 68 prisons between 2010 and 2023. We demonstrate that, among the least‐experienced frontline employees before the onset of COVID‐19, the difference in the probability of departing between those working in prisons without and with air‐conditioning is, on average, 0.33 percentage points larger in the hottest months than in the coolest—an approximately 12% change relative to the baseline departure rate. Back‐of‐the‐envelope estimates suggest that installing a…",
+      "authors": [
+        "Benjamin Goehring",
+        "Jacob Harris"
+      ],
+      "publishedAt": "2026-11-24",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/puar.70233",
+      "doi": "10.1111/puar.70233",
+      "tagIds": [
+        "bureaucratic-behavior",
+        "public-hr"
+      ],
+      "tags": [
+        "官僚行为与公共服务动机",
+        "公共部门人力资源与人事管理"
+      ],
+      "tagScore": {
+        "bureaucratic-behavior": 1,
+        "public-hr": 1
+      },
+      "summaryZh": "涉及官僚行为与公共服务动机、公共部门人力资源与人事管理",
+      "carriedFrom": "2026-11-30"
+    },
+    {
+      "id": "doi:10.1080/14719037.2026.2765742",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "pmr",
+      "outlet": "Public Management Review",
+      "outletZh": "《公共管理评论（英国）》",
+      "title": "Designing inclusive AI in public service delivery: experimental evidence on individual preferences for government chatbots",
+      "abstract": "",
+      "authors": [
+        "Huan Wang",
+        "Youlang Zhang"
+      ],
+      "publishedAt": "2026-11-24",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/14719037.2026.2765742",
+      "doi": "10.1080/14719037.2026.2765742",
+      "tagIds": [
+        "public-service-delivery",
+        "methodology-frontier"
+      ],
+      "tags": [
+        "公共服务供给与市场化",
+        "研究方法与方法论前沿"
+      ],
+      "tagScore": {
+        "public-service-delivery": 4,
+        "methodology-frontier": 1
+      },
+      "summaryZh": "涉及公共服务供给与市场化、研究方法与方法论前沿",
+      "carriedFrom": "2026-11-30"
+    }
+  ]
+}

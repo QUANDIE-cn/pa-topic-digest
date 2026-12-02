@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-02",
+    "generatedAt": "2026-12-02T17:25:25.226Z",
+    "topicLabels": [
+      "组织理论与制度变迁",
+      "官僚行为与公共服务动机",
+      "研究方法与方法论前沿"
+    ],
+    "topicIds": [
+      "organization-institution",
+      "bureaucratic-behavior",
+      "methodology-frontier"
+    ],
+    "entryCount": 46,
+    "sourcesOk": 11,
+    "sourcesTotal": 15,
+    "ok": true
+  },
+  {
     "date": "2026-12-01",
     "generatedAt": "2026-12-01T10:47:55.032Z",
     "topicLabels": [

@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-03",
+    "generatedAt": "2026-12-03T21:30:27.984Z",
+    "topicLabels": [
+      "问责、廉政与反腐败",
+      "协同治理与跨部门合作",
+      "官僚行为与公共服务动机"
+    ],
+    "topicIds": [
+      "accountability-corruption",
+      "collaborative-governance",
+      "bureaucratic-behavior"
+    ],
+    "entryCount": 50,
+    "sourcesOk": 11,
+    "sourcesTotal": 15,
+    "ok": true
+  },
+  {
     "date": "2026-12-02",
     "generatedAt": "2026-12-02T17:25:25.226Z",
     "topicLabels": [

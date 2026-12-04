@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-04",
+    "generatedAt": "2026-12-04T11:01:40.457Z",
+    "topicLabels": [
+      "问责、廉政与反腐败",
+      "公共服务供给与市场化",
+      "组织理论与制度变迁"
+    ],
+    "topicIds": [
+      "accountability-corruption",
+      "public-service-delivery",
+      "organization-institution"
+    ],
+    "entryCount": 50,
+    "sourcesOk": 11,
+    "sourcesTotal": 15,
+    "ok": true
+  },
+  {
     "date": "2026-12-03",
     "generatedAt": "2026-12-03T21:30:27.984Z",
     "topicLabels": [

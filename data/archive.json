@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-05",
+    "generatedAt": "2026-12-05T03:37:15.875Z",
+    "topicLabels": [
+      "问责、廉政与反腐败",
+      "公共服务供给与市场化",
+      "研究方法与方法论前沿"
+    ],
+    "topicIds": [
+      "accountability-corruption",
+      "public-service-delivery",
+      "methodology-frontier"
+    ],
+    "entryCount": 49,
+    "sourcesOk": 11,
+    "sourcesTotal": 15,
+    "ok": true
+  },
+  {
     "date": "2026-12-04",
     "generatedAt": "2026-12-04T11:01:40.457Z",
     "topicLabels": [

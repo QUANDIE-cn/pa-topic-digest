@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-08",
+    "generatedAt": "2026-12-08T07:38:56.982Z",
+    "topicLabels": [
+      "协同治理与跨部门合作",
+      "研究方法与方法论前沿",
+      "公共服务供给与市场化"
+    ],
+    "topicIds": [
+      "collaborative-governance",
+      "methodology-frontier",
+      "public-service-delivery"
+    ],
+    "entryCount": 46,
+    "sourcesOk": 9,
+    "sourcesTotal": 15,
+    "ok": true
+  },
+  {
     "date": "2026-12-07",
     "generatedAt": "2026-12-07T03:23:36.602Z",
     "topicLabels": [

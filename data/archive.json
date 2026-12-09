@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-09",
+    "generatedAt": "2026-12-09T06:42:00.400Z",
+    "topicLabels": [
+      "公共部门人力资源与人事管理",
+      "协同治理与跨部门合作",
+      "监管治理与规制改革"
+    ],
+    "topicIds": [
+      "public-hr",
+      "collaborative-governance",
+      "regulation-governance"
+    ],
+    "entryCount": 43,
+    "sourcesOk": 10,
+    "sourcesTotal": 15,
+    "ok": true
+  },
+  {
     "date": "2026-12-08",
     "generatedAt": "2026-12-08T07:38:56.982Z",
     "topicLabels": [

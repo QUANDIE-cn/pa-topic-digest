@@ -1,0 +1,1389 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T10:20:50.962Z",
+  "windowDays": 7,
+  "windows": {
+    "international": 7,
+    "cnki": 45
+  },
+  "rangeFrom": "2026-12-03",
+  "stats": {
+    "entries": 37,
+    "topics": 3,
+    "journals": 8,
+    "sourcesOk": 10,
+    "sourcesTotal": 15
+  },
+  "topics": [
+    {
+      "id": "digital-government",
+      "label": "数字政府与算法治理",
+      "summary": "政府数字化转型、数据要素流通、人工智能与算法决策进入公务流程后的组织与问责问题。",
+      "kind": "最新",
+      "hotScore": 6.59,
+      "entryCount": 7,
+      "recent3Count": 6,
+      "outletCount": 2,
+      "typeBreakdown": {
+        "journal": 1,
+        "cnjournal": 0,
+        "news": 6,
+        "policy": 0
+      },
+      "outlets": [
+        {
+          "name": "中国社会科学网 · 学术观察",
+          "count": 6
+        },
+        {
+          "name": "美国《公共行政评论》",
+          "count": 1
+        }
+      ],
+      "whyHot": "近 7 天共命中 7 条，覆盖 2 个来源（国际顶刊 1 篇 / 中文动态 6 条 / 政策文件 0 条），其中 6 条发布于近 3 天。",
+      "entries": [
+        {
+          "id": "cssn:20261210_199ynve",
+          "lang": "zh",
+          "sourceType": "news",
+          "sourceId": "cssn-bwyc",
+          "outlet": "中国社会科学网",
+          "outletZh": "中国社会科学网 · 学术观察",
+          "title": "以数智技术激活冷门绝学",
+          "abstract": "",
+          "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+          "authors": [],
+          "publishedAt": "2026-12-10",
+          "datePrecision": "day",
+          "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083773.shtml",
+          "doi": null,
+          "tagIds": [
+            "digital-government"
+          ],
+          "tags": [
+            "数字政府与算法治理"
+          ],
+          "tagScore": {
+            "digital-government": 1.5
+          },
+          "summaryZh": "涉及数字政府与算法治理"
+        },
+        {
+          "id": "doi:10.1111/puar.70243",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "par",
+          "outlet": "Public Administration Review",
+          "outletZh": "美国《公共行政评论》",
+          "title": "Public Administration Education Landscape in Pakistan",
+          "abstract": "ABSTRACT This study conceptualizes Public Administration (PA) education in Pakistan as a complex system in which educational inputs, including faculty research, curriculum design, ethics training, and digital governance capacity, are developed and transformed by recruitment mechanisms formed by political influence, tenure‐based human resource practices, and elitist civil service traditions. Drawing on complex systems theory, the paper examines how weak feedback loops, as mediators, between curriculum revision, academic research, and government practice, are shown to support a consistent research‐practice gap and restrict institutional learning. Moreover, contextual moderators, including institutional rigidity, post‐colonial administrative culture, political instability, and international influences, connect with socio‐economic and regional confounding variables to shape the PA education …",
+          "authors": [
+            "Aisha Azhar"
+          ],
+          "publishedAt": "2026-12-04",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1111/puar.70243",
+          "doi": "10.1111/puar.70243",
+          "tagIds": [
+            "public-hr",
+            "digital-government"
+          ],
+          "tags": [
+            "公共部门人力资源与人事管理",
+            "数字政府与算法治理"
+          ],
+          "tagScore": {
+            "public-hr": 4,
+            "digital-government": 1
+          },
+          "summaryZh": "涉及公共部门人力资源与人事管理、数字政府与算法治理"
+        },
+        {
+          "id": "cssn:20261210_1b39wro",
+          "lang": "zh",
+          "sourceType": "news",
+          "sourceId": "cssn-bwyc",
+          "outlet": "中国社会科学网",
+          "outletZh": "中国社会科学网 · 学术观察",
+          "title": "主流媒体多措并举加快数智转型",
+          "abstract": "",
+          "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+          "authors": [],
+          "publishedAt": "2026-12-10",
+          "datePrecision": "day",
+          "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083766.shtml",
+          "doi": null,
+          "tagIds": [
+            "digital-government"
+          ],
+          "tags": [
+            "数字政府与算法治理"
+          ],
+          "tagScore": {
+            "digital-government": 1.5
+          },
+          "summaryZh": "涉及数字政府与算法治理"
+        },
+        {
+          "id": "cssn:20261210_1bl3cbj",
+          "lang": "zh",
+          "sourceType": "news",
+          "sourceId": "cssn-bwyc",
+          "outlet": "中国社会科学网",
+          "outletZh": "中国社会科学网 · 学术观察",
+          "title": "2026年青少年科创教育联盟学术交流会暨青少年人工智能教育生态建设推进会在上海大学举行",
+          "abstract": "",
+          "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+          "authors": [],
+          "publishedAt": "2026-12-10",
+          "datePrecision": "day",
+          "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083700.shtml",
+          "doi": null,
+          "tagIds": [
+            "digital-government",
+            "environment-climate"
+          ],
+          "tags": [
+            "数字政府与算法治理",
+            "环境治理与气候政策"
+          ],
+          "tagScore": {
+            "digital-government": 1.5,
+            "environment-climate": 1.5
+          },
+          "summaryZh": "涉及数字政府与算法治理、环境治理与气候政策"
+        },
+        {
+          "id": "cssn:20261210_a3pjh0",
+          "lang": "zh",
+          "sourceType": "news",
+          "sourceId": "cssn-bwyc",
+          "outlet": "中国社会科学网",
+          "outletZh": "中国社会科学网 · 学术观察",
+          "title": "多国智库视角下的全球人工智能治理新格局",
+          "abstract": "",
+          "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+          "authors": [],
+          "publishedAt": "2026-12-10",
+          "datePrecision": "day",
+          "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083651.shtml",
+          "doi": null,
+          "tagIds": [
+            "digital-government"
+          ],
+          "tags": [
+            "数字政府与算法治理"
+          ],
+          "tagScore": {
+            "digital-government": 3
+          },
+          "summaryZh": "涉及数字政府与算法治理"
+        }
+      ],
+      "ideas": [
+        {
+          "title": "数据要素跨部门共享的组织阻力来源",
+          "theory": "组织边界理论 × 资源依赖",
+          "method": "社会网络分析 + 跨部门访谈",
+          "data": "省级数据共享交换平台的部门接入记录与权限配置"
+        },
+        {
+          "title": "大模型进入公文流程后的裁量权重新分配",
+          "theory": "街头官僚理论 × 技术执行／社会物质性",
+          "method": "多案例过程追踪 + 一线人员访谈",
+          "data": "选取2~3个已部署智能写作／智能审批的地市，跟踪公文起草到签发全流程的权限变化"
+        },
+        {
+          "title": "算法辅助决策的问责空白如何被填补",
+          "theory": "问责理论 × 算法问责与可解释性",
+          "method": "文本与制度分析 + 深度访谈",
+          "data": "地方政府算法应用管理办法、采购合同文本、供应商技术文档"
+        }
+      ]
+    },
+    {
+      "id": "public-service-delivery",
+      "label": "公共服务供给与市场化",
+      "summary": "公共服务供给模式、政府购买、外包与公共服务均等化。",
+      "kind": "最新",
+      "hotScore": 2.04,
+      "entryCount": 3,
+      "recent3Count": 1,
+      "outletCount": 2,
+      "typeBreakdown": {
+        "journal": 3,
+        "cnjournal": 0,
+        "news": 0,
+        "policy": 0
+      },
+      "outlets": [
+        {
+          "name": "《公共行政》",
+          "count": 2
+        },
+        {
+          "name": "美国《公共行政评论》",
+          "count": 1
+        }
+      ],
+      "whyHot": "近 7 天共命中 3 条，覆盖 2 个来源（国际顶刊 3 篇 / 中文动态 0 条 / 政策文件 0 条），其中 1 条发布于近 3 天。",
+      "entries": [
+        {
+          "id": "doi:10.1111/padm.70100",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "public-administration",
+          "outlet": "Public Administration",
+          "outletZh": "《公共行政》",
+          "title": "From Solo to Ensemble: How Street‐Level Bureaucrats' PSM Trickles Out to Affect Citizens' Prosocial Behavior",
+          "abstract": "ABSTRACT Public administration research has established the existence of trickle‐down effects of public service motivation (PSM) within organizations, yet little is known about whether PSM can extend beyond organizational boundaries to influence external stakeholders (i.e., trickle‐out effects). To address this gap, this study develops a trickle‐out model of PSM by examining whether street‐level bureaucrats' PSM shapes citizens' prosocial behavior. Drawing on a large‐scale matched survey of 465 street‐level bureaucrats and 6884 citizens in China, we find that street‐level bureaucrats' PSM is positively associated with citizens' prosocial behavior, providing empirical support for the trickle‐out effect of PSM. Furthermore, this effect operates through three theoretical mechanisms, namely learning, reciprocity, and identification, as evidenced by the mediating roles of sense of community r…",
+          "authors": [
+            "Pucheng Lan",
+            "Yahua Wang",
+            "Quanfeng Shu"
+          ],
+          "publishedAt": "2026-12-09",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1111/padm.70100",
+          "doi": "10.1111/padm.70100",
+          "tagIds": [
+            "bureaucratic-behavior",
+            "public-service-delivery",
+            "organization-institution"
+          ],
+          "tags": [
+            "官僚行为与公共服务动机",
+            "公共服务供给与市场化",
+            "组织理论与制度变迁"
+          ],
+          "tagScore": {
+            "bureaucratic-behavior": 3,
+            "public-service-delivery": 2,
+            "organization-institution": 1
+          },
+          "summaryZh": "涉及官僚行为与公共服务动机、公共服务供给与市场化、组织理论与制度变迁"
+        },
+        {
+          "id": "doi:10.1111/puar.70235",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "par",
+          "outlet": "Public Administration Review",
+          "outletZh": "美国《公共行政评论》",
+          "title": "(I Can Get More) Satisfaction: How Sector Switchers' Work and Income Satisfaction Evolve Over Time",
+          "abstract": "ABSTRACT Career transitions from the private to the public sector are increasingly welcomed to fill vacancies and bring in expertise, yet the gains and losses for sector switchers have rarely been studied. This study advances existing models of employer transitions beyond the descriptive pattern they have remained, proposing the mechanisms that underlie each phase and how the institutional features of public employment condition them. Drawing on German panel data, we examine how work and income satisfaction develop after moves from private to public organizations. Employees who switch to the public sector initially experience a more pronounced rise in work satisfaction than those changing employers within the private sector, without a more rapid decline in income satisfaction. Public employers thus appear to deliver on their value propositions strongly at first, though not more durably t…",
+          "authors": [
+            "Sandra Henninger",
+            "Rick Vogel"
+          ],
+          "publishedAt": "2026-12-03",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1111/puar.70235",
+          "doi": "10.1111/puar.70235",
+          "tagIds": [
+            "public-service-delivery"
+          ],
+          "tags": [
+            "公共服务供给与市场化"
+          ],
+          "tagScore": {
+            "public-service-delivery": 1
+          },
+          "summaryZh": "涉及公共服务供给与市场化"
+        },
+        {
+          "id": "doi:10.1111/padm.70101",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "public-administration",
+          "outlet": "Public Administration",
+          "outletZh": "《公共行政》",
+          "title": "Blame Deflected Is Trust Eroded: The Paradox of Contractor Deployment in Public Service Delivery",
+          "abstract": "ABSTRACT This study advances blame avoidance theory by examining the paradoxical consequences of contractor deployment as an institutional scapegoat in public service delivery within authoritarian governance contexts. Employing a sequential mixed methods approach, the study triangulates evidence obtained from computational text analysis of social media discourse ( n = 12,035 posts), two nationally representative survey experiments testing causal mechanisms across crisis and routine healthcare scenarios ( n = 1200; n = 2080), and validation via large‐scale computational verification ( n = 96,037 posts). The results demonstrate that although the contracting strategy successfully shifts blame, it simultaneously undermines citizen trust in governments and the overall political system. Moreover, the repeated deployment of poorly performing contractors reduces the blame‐shifting effect and lea…",
+          "authors": [
+            "Binzizi Dong",
+            "Richard M. Walker",
+            "Dongshu Liu"
+          ],
+          "publishedAt": "2026-12-06",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1111/padm.70101",
+          "doi": "10.1111/padm.70101",
+          "tagIds": [
+            "public-service-delivery",
+            "bureaucratic-behavior",
+            "methodology-frontier",
+            "social-policy"
+          ],
+          "tags": [
+            "公共服务供给与市场化",
+            "官僚行为与公共服务动机",
+            "研究方法与方法论前沿",
+            "社会政策与民生保障"
+          ],
+          "tagScore": {
+            "public-service-delivery": 4,
+            "bureaucratic-behavior": 2,
+            "methodology-frontier": 2,
+            "social-policy": 1
+          },
+          "summaryZh": "涉及公共服务供给与市场化、官僚行为与公共服务动机、研究方法与方法论前沿"
+        }
+      ],
+      "ideas": [
+        {
+          "title": "社会化运营模式的可持续性",
+          "theory": "混合供给 × 组织生存",
+          "method": "生存分析 + 财务数据分析",
+          "data": "社会化运营项目的中标、续约与退出记录"
+        },
+        {
+          "title": "政府购买服务的质量控制困境",
+          "theory": "契约理论 × 质量不可观测性",
+          "method": "合同文本分析 + 服务对象调查",
+          "data": "购买服务合同条款与第三方服务质量评价数据"
+        },
+        {
+          "title": "基本公共服务均等化的可达性测量",
+          "theory": "空间正义 × 公共服务可达性",
+          "method": "GIS 空间分析 + 人口数据",
+          "data": "服务设施点位、交通网络与人口分布栅格数据"
+        }
+      ]
+    },
+    {
+      "id": "environment-climate",
+      "label": "环境治理与气候政策",
+      "summary": "环境监管、气候治理、双碳目标与地方环境执法研究。",
+      "kind": "最新",
+      "hotScore": 1.59,
+      "entryCount": 2,
+      "recent3Count": 1,
+      "outletCount": 2,
+      "typeBreakdown": {
+        "journal": 1,
+        "cnjournal": 0,
+        "news": 1,
+        "policy": 0
+      },
+      "outlets": [
+        {
+          "name": "中国社会科学网 · 学术观察",
+          "count": 1
+        },
+        {
+          "name": "美国《公共行政评论》",
+          "count": 1
+        }
+      ],
+      "whyHot": "近 7 天共命中 2 条，覆盖 2 个来源（国际顶刊 1 篇 / 中文动态 1 条 / 政策文件 0 条），其中 1 条发布于近 3 天。",
+      "entries": [
+        {
+          "id": "cssn:20261210_1bl3cbj",
+          "lang": "zh",
+          "sourceType": "news",
+          "sourceId": "cssn-bwyc",
+          "outlet": "中国社会科学网",
+          "outletZh": "中国社会科学网 · 学术观察",
+          "title": "2026年青少年科创教育联盟学术交流会暨青少年人工智能教育生态建设推进会在上海大学举行",
+          "abstract": "",
+          "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+          "authors": [],
+          "publishedAt": "2026-12-10",
+          "datePrecision": "day",
+          "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083700.shtml",
+          "doi": null,
+          "tagIds": [
+            "digital-government",
+            "environment-climate"
+          ],
+          "tags": [
+            "数字政府与算法治理",
+            "环境治理与气候政策"
+          ],
+          "tagScore": {
+            "digital-government": 1.5,
+            "environment-climate": 1.5
+          },
+          "summaryZh": "涉及数字政府与算法治理、环境治理与气候政策"
+        },
+        {
+          "id": "doi:10.1111/puar.70241",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "par",
+          "outlet": "Public Administration Review",
+          "outletZh": "美国《公共行政评论》",
+          "title": "Cocreated Policy Formulation and Implementation of Green Agricultural Reforms",
+          "abstract": "ABSTRACT The Danish Tripartite Agreement presents an inspiring example of successful agricultural reform based on cocreated policymaking at a time when governments around the world struggle to formulate and implement reforms to promote the transition to sustainable agriculture despite opposition from interest organizations. In an effort to stimulate cross‐national learning, this article describes the background, process, and outcomes of the Danish Tripartite Agreement and the initial efforts to implement the national policy agreement at the local level. Based on a qualitative case study and drawing on first‐hand knowledge, we identify key conditions pertaining to context and institutional design that supported a collaboration strategy involving relevant and affected actors in negotiations that spurred knowledge sharing, mutual learning, and compromise formation. An important finding conc…",
+          "authors": [
+            "Jacob Torfing",
+            "Eva Sørensen",
+            "Jeppe Bruus"
+          ],
+          "publishedAt": "2026-12-04",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1111/puar.70241",
+          "doi": "10.1111/puar.70241",
+          "tagIds": [
+            "collaborative-governance",
+            "policy-process",
+            "environment-climate"
+          ],
+          "tags": [
+            "协同治理与跨部门合作",
+            "政策过程与政策工具",
+            "环境治理与气候政策"
+          ],
+          "tagScore": {
+            "collaborative-governance": 1,
+            "policy-process": 1,
+            "environment-climate": 1
+          },
+          "summaryZh": "涉及协同治理与跨部门合作、政策过程与政策工具、环境治理与气候政策"
+        }
+      ],
+      "ideas": [
+        {
+          "title": "环境执法的弹性尺度与合规行为",
+          "theory": "回应性规制 × 合规动机",
+          "method": "行政数据 + 企业调查",
+          "data": "环境行政处罚记录与企业配合情况"
+        },
+        {
+          "title": "公众环境诉求如何进入政策议程",
+          "theory": "议程设置 × 环境正义",
+          "method": "文本挖掘 + 面板回归",
+          "data": "环保投诉平台语料与地方政策产出"
+        },
+        {
+          "title": "环境监测数据质量与地方激励扭曲",
+          "theory": "委托代理 × 多任务激励",
+          "method": "断点回归（监测站国控/省控边界）",
+          "data": "空气质量监测站数据与站点属性"
+        }
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "cssn:20261210_199ynve",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "以数智技术激活冷门绝学",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083773.shtml",
+      "doi": null,
+      "tagIds": [
+        "digital-government"
+      ],
+      "tags": [
+        "数字政府与算法治理"
+      ],
+      "tagScore": {
+        "digital-government": 1.5
+      },
+      "summaryZh": "涉及数字政府与算法治理"
+    },
+    {
+      "id": "cssn:20261210_19z18zu",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "以高质量辞书成果为国家语言文字事业提供学术支撑",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083767.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261210_1b39wro",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "主流媒体多措并举加快数智转型",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083766.shtml",
+      "doi": null,
+      "tagIds": [
+        "digital-government"
+      ],
+      "tags": [
+        "数字政府与算法治理"
+      ],
+      "tagScore": {
+        "digital-government": 1.5
+      },
+      "summaryZh": "涉及数字政府与算法治理"
+    },
+    {
+      "id": "cssn:20261210_qnnovd",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "《港口蓝皮书：中国港口发展报告（2026）》发布",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083765.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261210_mcfer",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "《城市蓝皮书：中国城市发展报告No.19》发布",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083764.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261210_yq39ca",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "第三届“京沪论坛”在中国人民大学举办",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083754.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261210_1fyev91",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "中国民族研究社团2026年第七届联合大会暨“中华民族共同体学的多学科研究”在武汉召开",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083709.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261210_1virx8w",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "【特别策划】谱写新时代黄河流域高质量发展新篇章",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083705.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261210_dqnmvh",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "第十三届中国边疆学论坛在京召开",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083702.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261210_1bl3cbj",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "2026年青少年科创教育联盟学术交流会暨青少年人工智能教育生态建设推进会在上海大学举行",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083700.shtml",
+      "doi": null,
+      "tagIds": [
+        "digital-government",
+        "environment-climate"
+      ],
+      "tags": [
+        "数字政府与算法治理",
+        "环境治理与气候政策"
+      ],
+      "tagScore": {
+        "digital-government": 1.5,
+        "environment-climate": 1.5
+      },
+      "summaryZh": "涉及数字政府与算法治理、环境治理与气候政策"
+    },
+    {
+      "id": "cssn:20261210_v5e88k",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "第九届“联通世界与未来”研讨会在上海外国语大学举办",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083699.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261210_1189byv",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "上海外国语大学学者荣获谢赫哈马德翻译与国际理解奖",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083672.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261210_40p34m",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "上海市社会科学界学术年会（2026）马克思主义研究学科专场暨上海市党校系统“深入学习贯彻党的二十届五中全会精神”理论研讨会在上海市委党校举行",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083664.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261210_uspd3o",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "出土文献释读与国家治理史研究",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083654.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261210_a3pjh0",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "多国智库视角下的全球人工智能治理新格局",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083651.shtml",
+      "doi": null,
+      "tagIds": [
+        "digital-government"
+      ],
+      "tags": [
+        "数字政府与算法治理"
+      ],
+      "tagScore": {
+        "digital-government": 3
+      },
+      "summaryZh": "涉及数字政府与算法治理"
+    },
+    {
+      "id": "cssn:20261210_idog0c",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "凝聚全球南方合力 以能力建设统筹人工智能发展和安全",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083649.shtml",
+      "doi": null,
+      "tagIds": [
+        "digital-government"
+      ],
+      "tags": [
+        "数字政府与算法治理"
+      ],
+      "tagScore": {
+        "digital-government": 1.5
+      },
+      "summaryZh": "涉及数字政府与算法治理"
+    },
+    {
+      "id": "cssn:20261210_x6ekjk",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "人工智能普惠何以实现？",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083648.shtml",
+      "doi": null,
+      "tagIds": [
+        "digital-government"
+      ],
+      "tags": [
+        "数字政府与算法治理"
+      ],
+      "tagScore": {
+        "digital-government": 1.5
+      },
+      "summaryZh": "涉及数字政府与算法治理"
+    },
+    {
+      "id": "cssn:20261210_2ay8v0",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "电商助农需要优化直播流量分配",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083647.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261210_1xr8q33",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "在资源下乡背景下发挥群众主体性",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083646.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261210_jcyaf0",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "健康中国建设从理念走向实践",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083645.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261210_agnbv6",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "学科智能体对理论知识积累的重塑",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083644.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261210_1a5adbd",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "人大专委会分党组制度的生成逻辑与政治效能",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083643.shtml",
+      "doi": null,
+      "tagIds": [
+        "performance-management"
+      ],
+      "tags": [
+        "绩效管理与政府效能"
+      ],
+      "tagScore": {
+        "performance-management": 1.5
+      },
+      "summaryZh": "涉及绩效管理与政府效能"
+    },
+    {
+      "id": "cssn:20261210_1llnjvj",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "坚持和加强党中央集中统一领导的实践理路",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261210_6083642.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "doi:10.1111/padm.70103",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "public-administration",
+      "outlet": "Public Administration",
+      "outletZh": "《公共行政》",
+      "title": "Structured Diversification in Public Administration and Public Management: A Century of Topics, 1926–2025",
+      "abstract": "ABSTRACT Scholarship on public administration has long treated widening interdisciplinarity as a possible sign of fragmentation. This article revisits that diagnosis using 89,994 articles from 48 journals published over a century. It decomposes diversity into variety, balance, and disparity, benchmarks semantic dispersion against a pooled‐embedding null model, and tests integration with mutual‐KNN and threshold‐percolation checks. Across the century, more topics become visible, attention is less concentrated, and articles occupy a wider semantic space. At the same time, the topic structure continues to contain a dominant connected backbone and a stable half‐percolation threshold. We describe this combination as structured diversification. The results suggest that topical differentiation and rising modularity do not, by themselves, establish structural disintegration. They also describe a…",
+      "authors": [
+        "Zheng Dai",
+        "Yi Zhang",
+        "Guoxian Bao",
+        "Yapeng Zhao"
+      ],
+      "publishedAt": "2026-12-09",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/padm.70103",
+      "doi": "10.1111/padm.70103",
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "doi:10.1111/padm.70100",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "public-administration",
+      "outlet": "Public Administration",
+      "outletZh": "《公共行政》",
+      "title": "From Solo to Ensemble: How Street‐Level Bureaucrats' PSM Trickles Out to Affect Citizens' Prosocial Behavior",
+      "abstract": "ABSTRACT Public administration research has established the existence of trickle‐down effects of public service motivation (PSM) within organizations, yet little is known about whether PSM can extend beyond organizational boundaries to influence external stakeholders (i.e., trickle‐out effects). To address this gap, this study develops a trickle‐out model of PSM by examining whether street‐level bureaucrats' PSM shapes citizens' prosocial behavior. Drawing on a large‐scale matched survey of 465 street‐level bureaucrats and 6884 citizens in China, we find that street‐level bureaucrats' PSM is positively associated with citizens' prosocial behavior, providing empirical support for the trickle‐out effect of PSM. Furthermore, this effect operates through three theoretical mechanisms, namely learning, reciprocity, and identification, as evidenced by the mediating roles of sense of community r…",
+      "authors": [
+        "Pucheng Lan",
+        "Yahua Wang",
+        "Quanfeng Shu"
+      ],
+      "publishedAt": "2026-12-09",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/padm.70100",
+      "doi": "10.1111/padm.70100",
+      "tagIds": [
+        "bureaucratic-behavior",
+        "public-service-delivery",
+        "organization-institution"
+      ],
+      "tags": [
+        "官僚行为与公共服务动机",
+        "公共服务供给与市场化",
+        "组织理论与制度变迁"
+      ],
+      "tagScore": {
+        "bureaucratic-behavior": 3,
+        "public-service-delivery": 2,
+        "organization-institution": 1
+      },
+      "summaryZh": "涉及官僚行为与公共服务动机、公共服务供给与市场化、组织理论与制度变迁"
+    },
+    {
+      "id": "doi:10.1080/15309576.2026.2772067",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "ppmr",
+      "outlet": "Public Performance & Management Review",
+      "outletZh": "《公共绩效与管理评论》",
+      "title": "Public Servants’ Implicit Citizenship Theories and Willingness to Collaborate with Citizens: A Cross-Country study",
+      "abstract": "",
+      "authors": [
+        "Anne Dahlweg",
+        "Yuwei Guo",
+        "Helen Liu",
+        "Rick Vogel"
+      ],
+      "publishedAt": "2026-12-09",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/15309576.2026.2772067",
+      "doi": "10.1080/15309576.2026.2772067",
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "doi:10.1080/14719037.2026.2776081",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "pmr",
+      "outlet": "Public Management Review",
+      "outletZh": "《公共管理评论（英国）》",
+      "title": "Key performance indicators for municipal management: Israel as a case study",
+      "abstract": "",
+      "authors": [
+        "Yaniv Reingewertz",
+        "Alexander Zablotsky",
+        "Adi Arad"
+      ],
+      "publishedAt": "2026-12-08",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/14719037.2026.2776081",
+      "doi": "10.1080/14719037.2026.2776081",
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "doi:10.1080/14719037.2026.2771991",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "pmr",
+      "outlet": "Public Management Review",
+      "outletZh": "《公共管理评论（英国）》",
+      "title": "Shared leadership and innovation performance in public sector intrapreneurial projects: evidence from a Brazilian Development Bank",
+      "abstract": "",
+      "authors": [
+        "Flavia Cavazotte",
+        "Tereza Xavier"
+      ],
+      "publishedAt": "2026-12-08",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/14719037.2026.2771991",
+      "doi": "10.1080/14719037.2026.2771991",
+      "tagIds": [
+        "public-hr"
+      ],
+      "tags": [
+        "公共部门人力资源与人事管理"
+      ],
+      "tagScore": {
+        "public-hr": 1
+      },
+      "summaryZh": "涉及公共部门人力资源与人事管理"
+    },
+    {
+      "id": "doi:10.1080/15309576.2026.2771411",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "ppmr",
+      "outlet": "Public Performance & Management Review",
+      "outletZh": "《公共绩效与管理评论》",
+      "title": "Co-Producing Disclosure Regulation: Stakeholder Engagement in the IRS Form 990 Redesign",
+      "abstract": "",
+      "authors": [
+        "Juniper Katz",
+        "Thad D. Calabrese",
+        "Todd L. Ely"
+      ],
+      "publishedAt": "2026-12-07",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/15309576.2026.2771411",
+      "doi": "10.1080/15309576.2026.2771411",
+      "tagIds": [
+        "collaborative-governance",
+        "regulation-governance"
+      ],
+      "tags": [
+        "协同治理与跨部门合作",
+        "监管治理与规制改革"
+      ],
+      "tagScore": {
+        "collaborative-governance": 1,
+        "regulation-governance": 1
+      },
+      "summaryZh": "涉及协同治理与跨部门合作、监管治理与规制改革"
+    },
+    {
+      "id": "doi:10.1080/14719037.2026.2772903",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "pmr",
+      "outlet": "Public Management Review",
+      "outletZh": "《公共管理评论（英国）》",
+      "title": "Legitimacy in the making: internal discursive processes and strategic activity legitimation in public organizations",
+      "abstract": "",
+      "authors": [
+        "Laura Porta",
+        "Michela Arnaboldi"
+      ],
+      "publishedAt": "2026-12-06",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/14719037.2026.2772903",
+      "doi": "10.1080/14719037.2026.2772903",
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "doi:10.1111/padm.70101",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "public-administration",
+      "outlet": "Public Administration",
+      "outletZh": "《公共行政》",
+      "title": "Blame Deflected Is Trust Eroded: The Paradox of Contractor Deployment in Public Service Delivery",
+      "abstract": "ABSTRACT This study advances blame avoidance theory by examining the paradoxical consequences of contractor deployment as an institutional scapegoat in public service delivery within authoritarian governance contexts. Employing a sequential mixed methods approach, the study triangulates evidence obtained from computational text analysis of social media discourse ( n = 12,035 posts), two nationally representative survey experiments testing causal mechanisms across crisis and routine healthcare scenarios ( n = 1200; n = 2080), and validation via large‐scale computational verification ( n = 96,037 posts). The results demonstrate that although the contracting strategy successfully shifts blame, it simultaneously undermines citizen trust in governments and the overall political system. Moreover, the repeated deployment of poorly performing contractors reduces the blame‐shifting effect and lea…",
+      "authors": [
+        "Binzizi Dong",
+        "Richard M. Walker",
+        "Dongshu Liu"
+      ],
+      "publishedAt": "2026-12-06",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/padm.70101",
+      "doi": "10.1111/padm.70101",
+      "tagIds": [
+        "public-service-delivery",
+        "bureaucratic-behavior",
+        "methodology-frontier",
+        "social-policy"
+      ],
+      "tags": [
+        "公共服务供给与市场化",
+        "官僚行为与公共服务动机",
+        "研究方法与方法论前沿",
+        "社会政策与民生保障"
+      ],
+      "tagScore": {
+        "public-service-delivery": 4,
+        "bureaucratic-behavior": 2,
+        "methodology-frontier": 2,
+        "social-policy": 1
+      },
+      "summaryZh": "涉及公共服务供给与市场化、官僚行为与公共服务动机、研究方法与方法论前沿"
+    },
+    {
+      "id": "doi:10.1111/puar.70241",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "par",
+      "outlet": "Public Administration Review",
+      "outletZh": "美国《公共行政评论》",
+      "title": "Cocreated Policy Formulation and Implementation of Green Agricultural Reforms",
+      "abstract": "ABSTRACT The Danish Tripartite Agreement presents an inspiring example of successful agricultural reform based on cocreated policymaking at a time when governments around the world struggle to formulate and implement reforms to promote the transition to sustainable agriculture despite opposition from interest organizations. In an effort to stimulate cross‐national learning, this article describes the background, process, and outcomes of the Danish Tripartite Agreement and the initial efforts to implement the national policy agreement at the local level. Based on a qualitative case study and drawing on first‐hand knowledge, we identify key conditions pertaining to context and institutional design that supported a collaboration strategy involving relevant and affected actors in negotiations that spurred knowledge sharing, mutual learning, and compromise formation. An important finding conc…",
+      "authors": [
+        "Jacob Torfing",
+        "Eva Sørensen",
+        "Jeppe Bruus"
+      ],
+      "publishedAt": "2026-12-04",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/puar.70241",
+      "doi": "10.1111/puar.70241",
+      "tagIds": [
+        "collaborative-governance",
+        "policy-process",
+        "environment-climate"
+      ],
+      "tags": [
+        "协同治理与跨部门合作",
+        "政策过程与政策工具",
+        "环境治理与气候政策"
+      ],
+      "tagScore": {
+        "collaborative-governance": 1,
+        "policy-process": 1,
+        "environment-climate": 1
+      },
+      "summaryZh": "涉及协同治理与跨部门合作、政策过程与政策工具、环境治理与气候政策"
+    },
+    {
+      "id": "doi:10.1111/puar.70243",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "par",
+      "outlet": "Public Administration Review",
+      "outletZh": "美国《公共行政评论》",
+      "title": "Public Administration Education Landscape in Pakistan",
+      "abstract": "ABSTRACT This study conceptualizes Public Administration (PA) education in Pakistan as a complex system in which educational inputs, including faculty research, curriculum design, ethics training, and digital governance capacity, are developed and transformed by recruitment mechanisms formed by political influence, tenure‐based human resource practices, and elitist civil service traditions. Drawing on complex systems theory, the paper examines how weak feedback loops, as mediators, between curriculum revision, academic research, and government practice, are shown to support a consistent research‐practice gap and restrict institutional learning. Moreover, contextual moderators, including institutional rigidity, post‐colonial administrative culture, political instability, and international influences, connect with socio‐economic and regional confounding variables to shape the PA education …",
+      "authors": [
+        "Aisha Azhar"
+      ],
+      "publishedAt": "2026-12-04",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/puar.70243",
+      "doi": "10.1111/puar.70243",
+      "tagIds": [
+        "public-hr",
+        "digital-government"
+      ],
+      "tags": [
+        "公共部门人力资源与人事管理",
+        "数字政府与算法治理"
+      ],
+      "tagScore": {
+        "public-hr": 4,
+        "digital-government": 1
+      },
+      "summaryZh": "涉及公共部门人力资源与人事管理、数字政府与算法治理"
+    },
+    {
+      "id": "doi:10.1111/puar.70238",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "par",
+      "outlet": "Public Administration Review",
+      "outletZh": "美国《公共行政评论》",
+      "title": "Comparing Citizens' Outcome Perceptions of Co‐Produced and Regular Public Services: Findings From a Large‐n Vignette Experiment",
+      "abstract": "ABSTRACT Do co‐produced public services lead to different outcome perceptions amongst citizens compared to regular public services? Through two randomized, large‐n vignette experiments, this study shows that citizens consistently perceive the outcomes of co‐produced public services better than those of regular public services in terms of public values related to the service in itself, the relationship between citizens and government, and amongst citizens, and the democratic quality of governing. Operationalizing co‐production through co‐design and co‐delivery, the results reveal slightly differing dynamics with regards to the stage in which co‐production occurs. Experience with citizen participation positively moderates outcome perceptions of co‐design, while also negatively affecting citizens' outcome perceptions of regular service design. Yet, experience has no effect on the outcome pe…",
+      "authors": [
+        "Léon Acar",
+        "Trui Steen",
+        "Bram Verschuere"
+      ],
+      "publishedAt": "2026-12-04",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/puar.70238",
+      "doi": "10.1111/puar.70238",
+      "tagIds": [
+        "citizen-participation",
+        "methodology-frontier"
+      ],
+      "tags": [
+        "公民参与与共同生产",
+        "研究方法与方法论前沿"
+      ],
+      "tagScore": {
+        "citizen-participation": 3,
+        "methodology-frontier": 2
+      },
+      "summaryZh": "涉及公民参与与共同生产、研究方法与方法论前沿"
+    },
+    {
+      "id": "doi:10.1080/14719037.2026.2773097",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "pmr",
+      "outlet": "Public Management Review",
+      "outletZh": "《公共管理评论（英国）》",
+      "title": "From private blueprint to hybrid governance: translating the holding company model in a municipality",
+      "abstract": "",
+      "authors": [
+        "Anna Thomasson",
+        "Giuseppe Grossi"
+      ],
+      "publishedAt": "2026-12-04",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/14719037.2026.2773097",
+      "doi": "10.1080/14719037.2026.2773097",
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "doi:10.1111/puar.70235",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "par",
+      "outlet": "Public Administration Review",
+      "outletZh": "美国《公共行政评论》",
+      "title": "(I Can Get More) Satisfaction: How Sector Switchers' Work and Income Satisfaction Evolve Over Time",
+      "abstract": "ABSTRACT Career transitions from the private to the public sector are increasingly welcomed to fill vacancies and bring in expertise, yet the gains and losses for sector switchers have rarely been studied. This study advances existing models of employer transitions beyond the descriptive pattern they have remained, proposing the mechanisms that underlie each phase and how the institutional features of public employment condition them. Drawing on German panel data, we examine how work and income satisfaction develop after moves from private to public organizations. Employees who switch to the public sector initially experience a more pronounced rise in work satisfaction than those changing employers within the private sector, without a more rapid decline in income satisfaction. Public employers thus appear to deliver on their value propositions strongly at first, though not more durably t…",
+      "authors": [
+        "Sandra Henninger",
+        "Rick Vogel"
+      ],
+      "publishedAt": "2026-12-03",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/puar.70235",
+      "doi": "10.1111/puar.70235",
+      "tagIds": [
+        "public-service-delivery"
+      ],
+      "tags": [
+        "公共服务供给与市场化"
+      ],
+      "tagScore": {
+        "public-service-delivery": 1
+      },
+      "summaryZh": "涉及公共服务供给与市场化"
+    },
+    {
+      "id": "doi:10.1080/15309576.2026.2772068",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "ppmr",
+      "outlet": "Public Performance & Management Review",
+      "outletZh": "《公共绩效与管理评论》",
+      "title": "Epistemic Progress After Four Decades of Scholarship in Public Sector Innovation: A State of Theory Evaluation Using Neural Topic Modeling",
+      "abstract": "",
+      "authors": [
+        "Jianxiang Tan",
+        "Yanto Chandra"
+      ],
+      "publishedAt": "2026-12-03",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/15309576.2026.2772068",
+      "doi": "10.1080/15309576.2026.2772068",
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    }
+  ]
+}

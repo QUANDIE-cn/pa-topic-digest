@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-11",
+    "generatedAt": "2026-12-11T11:32:13.728Z",
+    "topicLabels": [
+      "官僚行为与公共服务动机",
+      "公共服务供给与市场化",
+      "数字政府与算法治理"
+    ],
+    "topicIds": [
+      "bureaucratic-behavior",
+      "public-service-delivery",
+      "digital-government"
+    ],
+    "entryCount": 39,
+    "sourcesOk": 11,
+    "sourcesTotal": 15,
+    "ok": true
+  },
+  {
     "date": "2026-12-10",
     "generatedAt": "2026-12-10T10:20:50.962Z",
     "topicLabels": [

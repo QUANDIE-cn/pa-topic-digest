@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-12",
+    "generatedAt": "2026-12-12T11:50:13.451Z",
+    "topicLabels": [
+      "公共服务供给与市场化",
+      "问责、廉政与反腐败",
+      "官僚行为与公共服务动机"
+    ],
+    "topicIds": [
+      "public-service-delivery",
+      "accountability-corruption",
+      "bureaucratic-behavior"
+    ],
+    "entryCount": 38,
+    "sourcesOk": 10,
+    "sourcesTotal": 15,
+    "ok": true
+  },
+  {
     "date": "2026-12-11",
     "generatedAt": "2026-12-11T11:32:13.728Z",
     "topicLabels": [

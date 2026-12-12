@@ -1,0 +1,1469 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T11:50:13.451Z",
+  "windowDays": 7,
+  "windows": {
+    "international": 7,
+    "cnki": 45
+  },
+  "rangeFrom": "2026-12-05",
+  "stats": {
+    "entries": 38,
+    "topics": 3,
+    "journals": 8,
+    "sourcesOk": 10,
+    "sourcesTotal": 15
+  },
+  "topics": [
+    {
+      "id": "public-service-delivery",
+      "label": "公共服务供给与市场化",
+      "summary": "公共服务供给模式、政府购买、外包与公共服务均等化。",
+      "kind": "最新",
+      "hotScore": 3.19,
+      "entryCount": 4,
+      "recent3Count": 3,
+      "outletCount": 3,
+      "typeBreakdown": {
+        "journal": 4,
+        "cnjournal": 0,
+        "news": 0,
+        "policy": 0
+      },
+      "outlets": [
+        {
+          "name": "《公共行政》",
+          "count": 2
+        },
+        {
+          "name": "美国《公共行政评论》",
+          "count": 1
+        },
+        {
+          "name": "《公共绩效与管理评论》",
+          "count": 1
+        }
+      ],
+      "whyHot": "近 7 天共命中 4 条，覆盖 3 个来源（国际顶刊 4 篇 / 中文动态 0 条 / 政策文件 0 条），其中 3 条发布于近 3 天。",
+      "entries": [
+        {
+          "id": "doi:10.1111/puar.70246",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "par",
+          "outlet": "Public Administration Review",
+          "outletZh": "美国《公共行政评论》",
+          "title": "The American Idea of Self‐Government v. the Gerrymander: Nested Legislative and Administrative Districts and Representational Integrity",
+          "abstract": "ABSTRACT Gerrymandering inverts the American Idea by allowing representatives to select their voters rather than voters selecting their representatives, a form of democratic backsliding. A fair alternative is a system of nested legislative and administrative districts built on political communities that demand and consume public services and investments. Nesting gives residents civic clarity about who represents them and secures representational integrity through a district pattern that fits the state's public administrative geography. Drawing on public administration, public finance, and political and economic geography, nine ordered rules connect the geography of public service provision and the economic geography of home and work to representation, replacing gerrymandering with a hierarchy that builds from municipal wards to US House districts. Building on Iowa's redistricting process…",
+          "authors": [
+            "Edward (Ned) Hill"
+          ],
+          "publishedAt": "2026-12-11",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1111/puar.70246",
+          "doi": "10.1111/puar.70246",
+          "tagIds": [
+            "fiscal-budget",
+            "public-service-delivery",
+            "citizen-participation",
+            "accountability-corruption"
+          ],
+          "tags": [
+            "财政预算与公共支出",
+            "公共服务供给与市场化",
+            "公民参与与共同生产",
+            "问责、廉政与反腐败"
+          ],
+          "tagScore": {
+            "fiscal-budget": 2,
+            "public-service-delivery": 2,
+            "citizen-participation": 1,
+            "accountability-corruption": 1
+          },
+          "summaryZh": "涉及财政预算与公共支出、公共服务供给与市场化、公民参与与共同生产"
+        },
+        {
+          "id": "doi:10.1080/15309576.2026.2770538",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "ppmr",
+          "outlet": "Public Performance & Management Review",
+          "outletZh": "《公共绩效与管理评论》",
+          "title": "Shadows Behind the Spotlight: How Occupational Stigma Erodes the Public Service Motivation Among Chinese Civil Servants",
+          "abstract": "",
+          "authors": [
+            "Cheng Chen",
+            "Peng Lyu",
+            "Jiayi Zhao",
+            "Peng Wen",
+            "Ting Liu"
+          ],
+          "publishedAt": "2026-12-10",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1080/15309576.2026.2770538",
+          "doi": "10.1080/15309576.2026.2770538",
+          "tagIds": [
+            "bureaucratic-behavior",
+            "public-service-delivery"
+          ],
+          "tags": [
+            "官僚行为与公共服务动机",
+            "公共服务供给与市场化"
+          ],
+          "tagScore": {
+            "bureaucratic-behavior": 2,
+            "public-service-delivery": 2
+          },
+          "summaryZh": "涉及官僚行为与公共服务动机、公共服务供给与市场化"
+        },
+        {
+          "id": "doi:10.1111/padm.70100",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "public-administration",
+          "outlet": "Public Administration",
+          "outletZh": "《公共行政》",
+          "title": "From Solo to Ensemble: How Street‐Level Bureaucrats' PSM Trickles Out to Affect Citizens' Prosocial Behavior",
+          "abstract": "ABSTRACT Public administration research has established the existence of trickle‐down effects of public service motivation (PSM) within organizations, yet little is known about whether PSM can extend beyond organizational boundaries to influence external stakeholders (i.e., trickle‐out effects). To address this gap, this study develops a trickle‐out model of PSM by examining whether street‐level bureaucrats' PSM shapes citizens' prosocial behavior. Drawing on a large‐scale matched survey of 465 street‐level bureaucrats and 6884 citizens in China, we find that street‐level bureaucrats' PSM is positively associated with citizens' prosocial behavior, providing empirical support for the trickle‐out effect of PSM. Furthermore, this effect operates through three theoretical mechanisms, namely learning, reciprocity, and identification, as evidenced by the mediating roles of sense of community r…",
+          "authors": [
+            "Pucheng Lan",
+            "Yahua Wang",
+            "Quanfeng Shu"
+          ],
+          "publishedAt": "2026-12-09",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1111/padm.70100",
+          "doi": "10.1111/padm.70100",
+          "tagIds": [
+            "bureaucratic-behavior",
+            "public-service-delivery",
+            "organization-institution"
+          ],
+          "tags": [
+            "官僚行为与公共服务动机",
+            "公共服务供给与市场化",
+            "组织理论与制度变迁"
+          ],
+          "tagScore": {
+            "bureaucratic-behavior": 3,
+            "public-service-delivery": 2,
+            "organization-institution": 1
+          },
+          "summaryZh": "涉及官僚行为与公共服务动机、公共服务供给与市场化、组织理论与制度变迁"
+        },
+        {
+          "id": "doi:10.1111/padm.70101",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "public-administration",
+          "outlet": "Public Administration",
+          "outletZh": "《公共行政》",
+          "title": "Blame Deflected Is Trust Eroded: The Paradox of Contractor Deployment in Public Service Delivery",
+          "abstract": "ABSTRACT This study advances blame avoidance theory by examining the paradoxical consequences of contractor deployment as an institutional scapegoat in public service delivery within authoritarian governance contexts. Employing a sequential mixed methods approach, the study triangulates evidence obtained from computational text analysis of social media discourse ( n = 12,035 posts), two nationally representative survey experiments testing causal mechanisms across crisis and routine healthcare scenarios ( n = 1200; n = 2080), and validation via large‐scale computational verification ( n = 96,037 posts). The results demonstrate that although the contracting strategy successfully shifts blame, it simultaneously undermines citizen trust in governments and the overall political system. Moreover, the repeated deployment of poorly performing contractors reduces the blame‐shifting effect and lea…",
+          "authors": [
+            "Binzizi Dong",
+            "Richard M. Walker",
+            "Dongshu Liu"
+          ],
+          "publishedAt": "2026-12-06",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1111/padm.70101",
+          "doi": "10.1111/padm.70101",
+          "tagIds": [
+            "public-service-delivery",
+            "bureaucratic-behavior",
+            "methodology-frontier",
+            "social-policy"
+          ],
+          "tags": [
+            "公共服务供给与市场化",
+            "官僚行为与公共服务动机",
+            "研究方法与方法论前沿",
+            "社会政策与民生保障"
+          ],
+          "tagScore": {
+            "public-service-delivery": 4,
+            "bureaucratic-behavior": 2,
+            "methodology-frontier": 2,
+            "social-policy": 1
+          },
+          "summaryZh": "涉及公共服务供给与市场化、官僚行为与公共服务动机、研究方法与方法论前沿"
+        }
+      ],
+      "ideas": [
+        {
+          "title": "基本公共服务均等化的可达性测量",
+          "theory": "空间正义 × 公共服务可达性",
+          "method": "GIS 空间分析 + 人口数据",
+          "data": "服务设施点位、交通网络与人口分布栅格数据"
+        },
+        {
+          "title": "公共服务满意度的参照点效应",
+          "theory": "期望—失验模型 × 行为公共管理",
+          "method": "调查实验（参照点随机化）",
+          "data": "线上样本的服务满意度随机化实验"
+        },
+        {
+          "title": "社会化运营模式的可持续性",
+          "theory": "混合供给 × 组织生存",
+          "method": "生存分析 + 财务数据分析",
+          "data": "社会化运营项目的中标、续约与退出记录"
+        }
+      ]
+    },
+    {
+      "id": "accountability-corruption",
+      "label": "问责、廉政与反腐败",
+      "summary": "责任追究、监督体系、腐败治理与廉政制度建设。",
+      "kind": "最新",
+      "hotScore": 2.87,
+      "entryCount": 3,
+      "recent3Count": 3,
+      "outletCount": 2,
+      "typeBreakdown": {
+        "journal": 1,
+        "cnjournal": 0,
+        "news": 2,
+        "policy": 0
+      },
+      "outlets": [
+        {
+          "name": "中国社会科学网 · 学术观察",
+          "count": 2
+        },
+        {
+          "name": "美国《公共行政评论》",
+          "count": 1
+        }
+      ],
+      "whyHot": "近 7 天共命中 3 条，覆盖 2 个来源（国际顶刊 1 篇 / 中文动态 2 条 / 政策文件 0 条），其中 3 条发布于近 3 天。",
+      "entries": [
+        {
+          "id": "doi:10.1111/puar.70246",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "par",
+          "outlet": "Public Administration Review",
+          "outletZh": "美国《公共行政评论》",
+          "title": "The American Idea of Self‐Government v. the Gerrymander: Nested Legislative and Administrative Districts and Representational Integrity",
+          "abstract": "ABSTRACT Gerrymandering inverts the American Idea by allowing representatives to select their voters rather than voters selecting their representatives, a form of democratic backsliding. A fair alternative is a system of nested legislative and administrative districts built on political communities that demand and consume public services and investments. Nesting gives residents civic clarity about who represents them and secures representational integrity through a district pattern that fits the state's public administrative geography. Drawing on public administration, public finance, and political and economic geography, nine ordered rules connect the geography of public service provision and the economic geography of home and work to representation, replacing gerrymandering with a hierarchy that builds from municipal wards to US House districts. Building on Iowa's redistricting process…",
+          "authors": [
+            "Edward (Ned) Hill"
+          ],
+          "publishedAt": "2026-12-11",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1111/puar.70246",
+          "doi": "10.1111/puar.70246",
+          "tagIds": [
+            "fiscal-budget",
+            "public-service-delivery",
+            "citizen-participation",
+            "accountability-corruption"
+          ],
+          "tags": [
+            "财政预算与公共支出",
+            "公共服务供给与市场化",
+            "公民参与与共同生产",
+            "问责、廉政与反腐败"
+          ],
+          "tagScore": {
+            "fiscal-budget": 2,
+            "public-service-delivery": 2,
+            "citizen-participation": 1,
+            "accountability-corruption": 1
+          },
+          "summaryZh": "涉及财政预算与公共支出、公共服务供给与市场化、公民参与与共同生产"
+        },
+        {
+          "id": "cssn:20261211_1xbyi4",
+          "lang": "zh",
+          "sourceType": "news",
+          "sourceId": "cssn-bwyc",
+          "outlet": "中国社会科学网",
+          "outletZh": "中国社会科学网 · 学术观察",
+          "title": "精准把握数字纪检监察中算法预警的规范定位",
+          "abstract": "",
+          "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+          "authors": [],
+          "publishedAt": "2026-12-11",
+          "datePrecision": "day",
+          "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6083855.shtml",
+          "doi": null,
+          "tagIds": [
+            "accountability-corruption",
+            "digital-government"
+          ],
+          "tags": [
+            "问责、廉政与反腐败",
+            "数字政府与算法治理"
+          ],
+          "tagScore": {
+            "accountability-corruption": 3,
+            "digital-government": 1.5
+          },
+          "summaryZh": "涉及问责、廉政与反腐败、数字政府与算法治理"
+        },
+        {
+          "id": "cssn:20261211_1ss95rx",
+          "lang": "zh",
+          "sourceType": "news",
+          "sourceId": "cssn-bwyc",
+          "outlet": "中国社会科学网",
+          "outletZh": "中国社会科学网 · 学术观察",
+          "title": "刑事证据在监察程序中的运用",
+          "abstract": "",
+          "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+          "authors": [],
+          "publishedAt": "2026-12-11",
+          "datePrecision": "day",
+          "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6083854.shtml",
+          "doi": null,
+          "tagIds": [
+            "accountability-corruption"
+          ],
+          "tags": [
+            "问责、廉政与反腐败"
+          ],
+          "tagScore": {
+            "accountability-corruption": 1.5
+          },
+          "summaryZh": "涉及问责、廉政与反腐败"
+        }
+      ],
+      "ideas": [
+        {
+          "title": "问责强度与干部担当行为的张力",
+          "theory": "问责理论 × 激励—约束平衡",
+          "method": "情景实验 + 面板数据",
+          "data": "干部考核结果与重点项目推进数据"
+        },
+        {
+          "title": "巡视巡察的问题发现与整改闭环",
+          "theory": "监督理论 × 组织学习",
+          "method": "文本分析 + 整改追踪",
+          "data": "巡视反馈意见与整改报告全文本比对"
+        },
+        {
+          "title": "廉政风险点的行业差异与预警有效性",
+          "theory": "风险治理 × 腐败机会结构",
+          "method": "案件数据建模 + 预测评估",
+          "data": "公开裁判文书的职务犯罪案件数据"
+        }
+      ]
+    },
+    {
+      "id": "bureaucratic-behavior",
+      "label": "官僚行为与公共服务动机",
+      "summary": "公务员与街头官僚的动机、裁量、代表性官僚制与行为公共管理研究。",
+      "kind": "最新",
+      "hotScore": 2.13,
+      "entryCount": 3,
+      "recent3Count": 2,
+      "outletCount": 2,
+      "typeBreakdown": {
+        "journal": 3,
+        "cnjournal": 0,
+        "news": 0,
+        "policy": 0
+      },
+      "outlets": [
+        {
+          "name": "《公共行政》",
+          "count": 2
+        },
+        {
+          "name": "《公共绩效与管理评论》",
+          "count": 1
+        }
+      ],
+      "whyHot": "近 7 天共命中 3 条，覆盖 2 个来源（国际顶刊 3 篇 / 中文动态 0 条 / 政策文件 0 条），其中 2 条发布于近 3 天。",
+      "entries": [
+        {
+          "id": "doi:10.1080/15309576.2026.2770538",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "ppmr",
+          "outlet": "Public Performance & Management Review",
+          "outletZh": "《公共绩效与管理评论》",
+          "title": "Shadows Behind the Spotlight: How Occupational Stigma Erodes the Public Service Motivation Among Chinese Civil Servants",
+          "abstract": "",
+          "authors": [
+            "Cheng Chen",
+            "Peng Lyu",
+            "Jiayi Zhao",
+            "Peng Wen",
+            "Ting Liu"
+          ],
+          "publishedAt": "2026-12-10",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1080/15309576.2026.2770538",
+          "doi": "10.1080/15309576.2026.2770538",
+          "tagIds": [
+            "bureaucratic-behavior",
+            "public-service-delivery"
+          ],
+          "tags": [
+            "官僚行为与公共服务动机",
+            "公共服务供给与市场化"
+          ],
+          "tagScore": {
+            "bureaucratic-behavior": 2,
+            "public-service-delivery": 2
+          },
+          "summaryZh": "涉及官僚行为与公共服务动机、公共服务供给与市场化"
+        },
+        {
+          "id": "doi:10.1111/padm.70100",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "public-administration",
+          "outlet": "Public Administration",
+          "outletZh": "《公共行政》",
+          "title": "From Solo to Ensemble: How Street‐Level Bureaucrats' PSM Trickles Out to Affect Citizens' Prosocial Behavior",
+          "abstract": "ABSTRACT Public administration research has established the existence of trickle‐down effects of public service motivation (PSM) within organizations, yet little is known about whether PSM can extend beyond organizational boundaries to influence external stakeholders (i.e., trickle‐out effects). To address this gap, this study develops a trickle‐out model of PSM by examining whether street‐level bureaucrats' PSM shapes citizens' prosocial behavior. Drawing on a large‐scale matched survey of 465 street‐level bureaucrats and 6884 citizens in China, we find that street‐level bureaucrats' PSM is positively associated with citizens' prosocial behavior, providing empirical support for the trickle‐out effect of PSM. Furthermore, this effect operates through three theoretical mechanisms, namely learning, reciprocity, and identification, as evidenced by the mediating roles of sense of community r…",
+          "authors": [
+            "Pucheng Lan",
+            "Yahua Wang",
+            "Quanfeng Shu"
+          ],
+          "publishedAt": "2026-12-09",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1111/padm.70100",
+          "doi": "10.1111/padm.70100",
+          "tagIds": [
+            "bureaucratic-behavior",
+            "public-service-delivery",
+            "organization-institution"
+          ],
+          "tags": [
+            "官僚行为与公共服务动机",
+            "公共服务供给与市场化",
+            "组织理论与制度变迁"
+          ],
+          "tagScore": {
+            "bureaucratic-behavior": 3,
+            "public-service-delivery": 2,
+            "organization-institution": 1
+          },
+          "summaryZh": "涉及官僚行为与公共服务动机、公共服务供给与市场化、组织理论与制度变迁"
+        },
+        {
+          "id": "doi:10.1111/padm.70101",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "public-administration",
+          "outlet": "Public Administration",
+          "outletZh": "《公共行政》",
+          "title": "Blame Deflected Is Trust Eroded: The Paradox of Contractor Deployment in Public Service Delivery",
+          "abstract": "ABSTRACT This study advances blame avoidance theory by examining the paradoxical consequences of contractor deployment as an institutional scapegoat in public service delivery within authoritarian governance contexts. Employing a sequential mixed methods approach, the study triangulates evidence obtained from computational text analysis of social media discourse ( n = 12,035 posts), two nationally representative survey experiments testing causal mechanisms across crisis and routine healthcare scenarios ( n = 1200; n = 2080), and validation via large‐scale computational verification ( n = 96,037 posts). The results demonstrate that although the contracting strategy successfully shifts blame, it simultaneously undermines citizen trust in governments and the overall political system. Moreover, the repeated deployment of poorly performing contractors reduces the blame‐shifting effect and lea…",
+          "authors": [
+            "Binzizi Dong",
+            "Richard M. Walker",
+            "Dongshu Liu"
+          ],
+          "publishedAt": "2026-12-06",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1111/padm.70101",
+          "doi": "10.1111/padm.70101",
+          "tagIds": [
+            "public-service-delivery",
+            "bureaucratic-behavior",
+            "methodology-frontier",
+            "social-policy"
+          ],
+          "tags": [
+            "公共服务供给与市场化",
+            "官僚行为与公共服务动机",
+            "研究方法与方法论前沿",
+            "社会政策与民生保障"
+          ],
+          "tagScore": {
+            "public-service-delivery": 4,
+            "bureaucratic-behavior": 2,
+            "methodology-frontier": 2,
+            "social-policy": 1
+          },
+          "summaryZh": "涉及公共服务供给与市场化、官僚行为与公共服务动机、研究方法与方法论前沿"
+        }
+      ],
+      "ideas": [
+        {
+          "title": "避责行为在强问责环境下的形态演变",
+          "theory": "避责理论 × 组织问责",
+          "method": "情景实验 + 访谈三角验证",
+          "data": "面向不同层级公务员的预注册情景实验，配合典型案例档案"
+        },
+        {
+          "title": "公共服务动机与绩效的因果方向之辩",
+          "theory": "公共服务动机理论 × 社会交换",
+          "method": "交叉滞后面板模型／工具变量",
+          "data": "连续3年以上的公务员追踪调查"
+        },
+        {
+          "title": "代表性官僚制在基层执法中的实际效应",
+          "theory": "代表性官僚制 × 身份认同",
+          "method": "行政数据因果识别（RDD／事件研究）",
+          "data": "执法人员与辖区居民的人口结构匹配数据、执法处理结果"
+        }
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "doi:10.1111/puar.70246",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "par",
+      "outlet": "Public Administration Review",
+      "outletZh": "美国《公共行政评论》",
+      "title": "The American Idea of Self‐Government v. the Gerrymander: Nested Legislative and Administrative Districts and Representational Integrity",
+      "abstract": "ABSTRACT Gerrymandering inverts the American Idea by allowing representatives to select their voters rather than voters selecting their representatives, a form of democratic backsliding. A fair alternative is a system of nested legislative and administrative districts built on political communities that demand and consume public services and investments. Nesting gives residents civic clarity about who represents them and secures representational integrity through a district pattern that fits the state's public administrative geography. Drawing on public administration, public finance, and political and economic geography, nine ordered rules connect the geography of public service provision and the economic geography of home and work to representation, replacing gerrymandering with a hierarchy that builds from municipal wards to US House districts. Building on Iowa's redistricting process…",
+      "authors": [
+        "Edward (Ned) Hill"
+      ],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/puar.70246",
+      "doi": "10.1111/puar.70246",
+      "tagIds": [
+        "fiscal-budget",
+        "public-service-delivery",
+        "citizen-participation",
+        "accountability-corruption"
+      ],
+      "tags": [
+        "财政预算与公共支出",
+        "公共服务供给与市场化",
+        "公民参与与共同生产",
+        "问责、廉政与反腐败"
+      ],
+      "tagScore": {
+        "fiscal-budget": 2,
+        "public-service-delivery": 2,
+        "citizen-participation": 1,
+        "accountability-corruption": 1
+      },
+      "summaryZh": "涉及财政预算与公共支出、公共服务供给与市场化、公民参与与共同生产"
+    },
+    {
+      "id": "doi:10.1080/14719037.2026.2771990",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "pmr",
+      "outlet": "Public Management Review",
+      "outletZh": "《公共管理评论（英国）》",
+      "title": "Pro-social rule-breaking in public healthcare: ‘upcoding’ as a strategy to cope with institutional complexity by professional street-level bureaucrats",
+      "abstract": "",
+      "authors": [
+        "Irène Georgescu",
+        "François Grima",
+        "Marlène Barreda",
+        "Yvonne Brunetto",
+        "Giorgio Giacomelli"
+      ],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/14719037.2026.2771990",
+      "doi": "10.1080/14719037.2026.2771990",
+      "tagIds": [
+        "grassroots-governance",
+        "social-policy"
+      ],
+      "tags": [
+        "基层治理与治理重心下移",
+        "社会政策与民生保障"
+      ],
+      "tagScore": {
+        "grassroots-governance": 1,
+        "social-policy": 1
+      },
+      "summaryZh": "涉及基层治理与治理重心下移、社会政策与民生保障"
+    },
+    {
+      "id": "doi:10.1080/14719037.2026.2774336",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "pmr",
+      "outlet": "Public Management Review",
+      "outletZh": "《公共管理评论（英国）》",
+      "title": "How social media exposure affects ethnic minorities’ engagement with different digital public services: a mixed-methods study in Hong Kong",
+      "abstract": "",
+      "authors": [
+        "Fangda Ding",
+        "Yifan Chen"
+      ],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/14719037.2026.2774336",
+      "doi": "10.1080/14719037.2026.2774336",
+      "tagIds": [
+        "digital-government"
+      ],
+      "tags": [
+        "数字政府与算法治理"
+      ],
+      "tagScore": {
+        "digital-government": 1
+      },
+      "summaryZh": "涉及数字政府与算法治理"
+    },
+    {
+      "id": "doi:10.1017/s0143814x26101469",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "jpp",
+      "outlet": "Journal of Public Policy",
+      "outletZh": "《公共政策杂志》",
+      "title": "Restoring the policy cycle: the case of the ex ante feasibility test",
+      "abstract": "Abstract The ex ante feasibility test (EAFT) entails an ex ante evaluation of the feasibility, effectiveness, and impact of new policy proposals by the agency that will be in charge of its implementation. To which extent can agencies exert policy influence through the EAFT? Four EAFTs, carried out by the Dutch Employee Insurance Agency, are analyzed to determine the policy influence of the agency at different levels (strategic, operational, tactical) and different stages of the policy cycle. Findings show that influence is mostly at the operational and tactical level, but surprisingly early on in the policy cycle. The parent ministry uses EAFTs to involve the agency in policy formulation, aiming for a positive outcome of the EAFT, as part of the policy dossier for parliament. The EAFT can thus empower agencies’ role in the policymaking process and restore the policy cycle which was cut b…",
+      "authors": [
+        "Bram Spaai",
+        "Sandra van Thiel"
+      ],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1017/s0143814x26101469",
+      "doi": "10.1017/s0143814x26101469",
+      "tagIds": [
+        "performance-management",
+        "policy-process"
+      ],
+      "tags": [
+        "绩效管理与政府效能",
+        "政策过程与政策工具"
+      ],
+      "tagScore": {
+        "performance-management": 1,
+        "policy-process": 1
+      },
+      "summaryZh": "涉及绩效管理与政府效能、政策过程与政策工具"
+    },
+    {
+      "id": "doi:10.1017/s0143814x26101421",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "jpp",
+      "outlet": "Journal of Public Policy",
+      "outletZh": "《公共政策杂志》",
+      "title": "Path-dependent complexity in Australian legislation",
+      "abstract": "Abstract Complexity in law, widely perceived as problematic, has been measured in various ways, including (a) length of laws, (b) comprehensibility of laws, and (c) interconnectedness of laws. We propose a system-level statistical measure of path-dependent complexity which reflects the interdependence among separate pieces of legislation. Using data from the Australian Law Reform Commission, we demonstrate that patterns of legislation conform to expected statistical bounds until the end of the 1970s. From that period, we reveal an increase in complexity, driven by path-dependent reinforcing dynamics related to interdependence across laws, resulting in large and complex “monster acts”. We argue that over-complexity is a path-dependent systemic-level problem, which heralds problems for democratic legitimacy which simple “plain language” statute simplification cannot solve.",
+      "authors": [
+        "Pat Leslie",
+        "Keith Dowding"
+      ],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1017/s0143814x26101421",
+      "doi": "10.1017/s0143814x26101421",
+      "tagIds": [
+        "citizen-participation"
+      ],
+      "tags": [
+        "公民参与与共同生产"
+      ],
+      "tagScore": {
+        "citizen-participation": 1
+      },
+      "summaryZh": "涉及公民参与与共同生产"
+    },
+    {
+      "id": "cssn:20261211_1kf5e6j",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "从苏州“江村”到伦敦礼堂｜一个江南村庄的世界回响",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6084038.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261211_1wdxoxr",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "“AI+未来城市”：首届清华未来城市论坛在京举行",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6084028.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261211_1ki3dyh",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "中共中国社会科学院党组传达学习中央经济工作会议精神",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6084016.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261211_1iozhm0",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "苏州城市学院将中餐非遗教学融入日常",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6083994.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261211_yq39ca",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "第三届“京沪论坛”在中国人民大学举办",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6083945.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261211_10dhwg",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "“学习习近平党建思想 持之以恒推进全面从严治党研讨会”在上海电力大学举行",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6083932.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261211_jv8ubt",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "让一片海成为牧场",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6083911.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261211_1g1ethi",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "在京互道“库史木萨”",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6083908.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261211_1u6cxqq",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "商代的马车从何而来",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6083907.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261211_9c42vm",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "教育技术应用为何始终难以落地？",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6083904.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261211_wpyvz6",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "推动丝绸老字号焕新升级",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6083903.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261211_1a1ekma",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "沅水流域汉剧高腔的现代转型之路",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6083902.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261211_qhupja",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "新疆曲子戏：方言中的文化交融与共同体叙事",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6083901.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261211_146cgvm",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "创新让戏曲“活”在当下",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6083900.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261211_11aesqr",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "混合生命周期评估方法助力碳足迹核算",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6083899.shtml",
+      "doi": null,
+      "tagIds": [
+        "performance-management"
+      ],
+      "tags": [
+        "绩效管理与政府效能"
+      ],
+      "tagScore": {
+        "performance-management": 1.5
+      },
+      "summaryZh": "涉及绩效管理与政府效能"
+    },
+    {
+      "id": "cssn:20261211_s3ud1u",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "文明对话从纪念过去转向共建未来",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6083896.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261211_1krwj0d",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "推进长三角生态绿色一体化发展示范区建设",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6083894.shtml",
+      "doi": null,
+      "tagIds": [
+        "environment-climate"
+      ],
+      "tags": [
+        "环境治理与气候政策"
+      ],
+      "tagScore": {
+        "environment-climate": 3
+      },
+      "summaryZh": "涉及环境治理与气候政策"
+    },
+    {
+      "id": "cssn:20261211_11tpqkh",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "探讨全面从严治党的理论建构",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6083892.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261211_1qcs8ce",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "以昆仑文化研究推进中华民族共同体建设",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6083890.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261211_1k5lb2r",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "契丹文字释读六十载",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6083870.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261211_1xbyi4",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "精准把握数字纪检监察中算法预警的规范定位",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6083855.shtml",
+      "doi": null,
+      "tagIds": [
+        "accountability-corruption",
+        "digital-government"
+      ],
+      "tags": [
+        "问责、廉政与反腐败",
+        "数字政府与算法治理"
+      ],
+      "tagScore": {
+        "accountability-corruption": 3,
+        "digital-government": 1.5
+      },
+      "summaryZh": "涉及问责、廉政与反腐败、数字政府与算法治理"
+    },
+    {
+      "id": "cssn:20261211_1ss95rx",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "刑事证据在监察程序中的运用",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6083854.shtml",
+      "doi": null,
+      "tagIds": [
+        "accountability-corruption"
+      ],
+      "tags": [
+        "问责、廉政与反腐败"
+      ],
+      "tagScore": {
+        "accountability-corruption": 1.5
+      },
+      "summaryZh": "涉及问责、廉政与反腐败"
+    },
+    {
+      "id": "cssn:20261211_dzr4jv",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "多维发力推动各类监督融合联动",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-11",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261211_6083851.shtml",
+      "doi": null,
+      "tagIds": [
+        "collaborative-governance"
+      ],
+      "tags": [
+        "协同治理与跨部门合作"
+      ],
+      "tagScore": {
+        "collaborative-governance": 1.5
+      },
+      "summaryZh": "涉及协同治理与跨部门合作"
+    },
+    {
+      "id": "doi:10.1080/14719037.2026.2760461",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "pmr",
+      "outlet": "Public Management Review",
+      "outletZh": "《公共管理评论（英国）》",
+      "title": "Hiring refugees: public and private employer responses to integration programmes",
+      "abstract": "",
+      "authors": [
+        "Sheeling Neo",
+        "Agnieszka Kanas",
+        "Menno Fenger"
+      ],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/14719037.2026.2760461",
+      "doi": "10.1080/14719037.2026.2760461",
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "doi:10.1080/15309576.2026.2770538",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "ppmr",
+      "outlet": "Public Performance & Management Review",
+      "outletZh": "《公共绩效与管理评论》",
+      "title": "Shadows Behind the Spotlight: How Occupational Stigma Erodes the Public Service Motivation Among Chinese Civil Servants",
+      "abstract": "",
+      "authors": [
+        "Cheng Chen",
+        "Peng Lyu",
+        "Jiayi Zhao",
+        "Peng Wen",
+        "Ting Liu"
+      ],
+      "publishedAt": "2026-12-10",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/15309576.2026.2770538",
+      "doi": "10.1080/15309576.2026.2770538",
+      "tagIds": [
+        "bureaucratic-behavior",
+        "public-service-delivery"
+      ],
+      "tags": [
+        "官僚行为与公共服务动机",
+        "公共服务供给与市场化"
+      ],
+      "tagScore": {
+        "bureaucratic-behavior": 2,
+        "public-service-delivery": 2
+      },
+      "summaryZh": "涉及官僚行为与公共服务动机、公共服务供给与市场化"
+    },
+    {
+      "id": "doi:10.1111/padm.70103",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "public-administration",
+      "outlet": "Public Administration",
+      "outletZh": "《公共行政》",
+      "title": "Structured Diversification in Public Administration and Public Management: A Century of Topics, 1926–2025",
+      "abstract": "ABSTRACT Scholarship on public administration has long treated widening interdisciplinarity as a possible sign of fragmentation. This article revisits that diagnosis using 89,994 articles from 48 journals published over a century. It decomposes diversity into variety, balance, and disparity, benchmarks semantic dispersion against a pooled‐embedding null model, and tests integration with mutual‐KNN and threshold‐percolation checks. Across the century, more topics become visible, attention is less concentrated, and articles occupy a wider semantic space. At the same time, the topic structure continues to contain a dominant connected backbone and a stable half‐percolation threshold. We describe this combination as structured diversification. The results suggest that topical differentiation and rising modularity do not, by themselves, establish structural disintegration. They also describe a…",
+      "authors": [
+        "Zheng Dai",
+        "Yi Zhang",
+        "Guoxian Bao",
+        "Yapeng Zhao"
+      ],
+      "publishedAt": "2026-12-09",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/padm.70103",
+      "doi": "10.1111/padm.70103",
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "doi:10.1111/padm.70100",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "public-administration",
+      "outlet": "Public Administration",
+      "outletZh": "《公共行政》",
+      "title": "From Solo to Ensemble: How Street‐Level Bureaucrats' PSM Trickles Out to Affect Citizens' Prosocial Behavior",
+      "abstract": "ABSTRACT Public administration research has established the existence of trickle‐down effects of public service motivation (PSM) within organizations, yet little is known about whether PSM can extend beyond organizational boundaries to influence external stakeholders (i.e., trickle‐out effects). To address this gap, this study develops a trickle‐out model of PSM by examining whether street‐level bureaucrats' PSM shapes citizens' prosocial behavior. Drawing on a large‐scale matched survey of 465 street‐level bureaucrats and 6884 citizens in China, we find that street‐level bureaucrats' PSM is positively associated with citizens' prosocial behavior, providing empirical support for the trickle‐out effect of PSM. Furthermore, this effect operates through three theoretical mechanisms, namely learning, reciprocity, and identification, as evidenced by the mediating roles of sense of community r…",
+      "authors": [
+        "Pucheng Lan",
+        "Yahua Wang",
+        "Quanfeng Shu"
+      ],
+      "publishedAt": "2026-12-09",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/padm.70100",
+      "doi": "10.1111/padm.70100",
+      "tagIds": [
+        "bureaucratic-behavior",
+        "public-service-delivery",
+        "organization-institution"
+      ],
+      "tags": [
+        "官僚行为与公共服务动机",
+        "公共服务供给与市场化",
+        "组织理论与制度变迁"
+      ],
+      "tagScore": {
+        "bureaucratic-behavior": 3,
+        "public-service-delivery": 2,
+        "organization-institution": 1
+      },
+      "summaryZh": "涉及官僚行为与公共服务动机、公共服务供给与市场化、组织理论与制度变迁"
+    },
+    {
+      "id": "doi:10.1080/15309576.2026.2772067",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "ppmr",
+      "outlet": "Public Performance & Management Review",
+      "outletZh": "《公共绩效与管理评论》",
+      "title": "Public Servants’ Implicit Citizenship Theories and Willingness to Collaborate with Citizens: A Cross-Country study",
+      "abstract": "",
+      "authors": [
+        "Anne Dahlweg",
+        "Yuwei Guo",
+        "Helen Liu",
+        "Rick Vogel"
+      ],
+      "publishedAt": "2026-12-09",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/15309576.2026.2772067",
+      "doi": "10.1080/15309576.2026.2772067",
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "doi:10.1080/14719037.2026.2776081",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "pmr",
+      "outlet": "Public Management Review",
+      "outletZh": "《公共管理评论（英国）》",
+      "title": "Key performance indicators for municipal management: Israel as a case study",
+      "abstract": "",
+      "authors": [
+        "Yaniv Reingewertz",
+        "Alexander Zablotsky",
+        "Adi Arad"
+      ],
+      "publishedAt": "2026-12-08",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/14719037.2026.2776081",
+      "doi": "10.1080/14719037.2026.2776081",
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "doi:10.1080/14719037.2026.2771991",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "pmr",
+      "outlet": "Public Management Review",
+      "outletZh": "《公共管理评论（英国）》",
+      "title": "Shared leadership and innovation performance in public sector intrapreneurial projects: evidence from a Brazilian Development Bank",
+      "abstract": "",
+      "authors": [
+        "Flavia Cavazotte",
+        "Tereza Xavier"
+      ],
+      "publishedAt": "2026-12-08",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/14719037.2026.2771991",
+      "doi": "10.1080/14719037.2026.2771991",
+      "tagIds": [
+        "public-hr"
+      ],
+      "tags": [
+        "公共部门人力资源与人事管理"
+      ],
+      "tagScore": {
+        "public-hr": 1
+      },
+      "summaryZh": "涉及公共部门人力资源与人事管理"
+    },
+    {
+      "id": "doi:10.1080/15309576.2026.2771411",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "ppmr",
+      "outlet": "Public Performance & Management Review",
+      "outletZh": "《公共绩效与管理评论》",
+      "title": "Co-Producing Disclosure Regulation: Stakeholder Engagement in the IRS Form 990 Redesign",
+      "abstract": "",
+      "authors": [
+        "Juniper Katz",
+        "Thad D. Calabrese",
+        "Todd L. Ely"
+      ],
+      "publishedAt": "2026-12-07",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/15309576.2026.2771411",
+      "doi": "10.1080/15309576.2026.2771411",
+      "tagIds": [
+        "collaborative-governance",
+        "regulation-governance"
+      ],
+      "tags": [
+        "协同治理与跨部门合作",
+        "监管治理与规制改革"
+      ],
+      "tagScore": {
+        "collaborative-governance": 1,
+        "regulation-governance": 1
+      },
+      "summaryZh": "涉及协同治理与跨部门合作、监管治理与规制改革"
+    },
+    {
+      "id": "doi:10.1080/14719037.2026.2772903",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "pmr",
+      "outlet": "Public Management Review",
+      "outletZh": "《公共管理评论（英国）》",
+      "title": "Legitimacy in the making: internal discursive processes and strategic activity legitimation in public organizations",
+      "abstract": "",
+      "authors": [
+        "Laura Porta",
+        "Michela Arnaboldi"
+      ],
+      "publishedAt": "2026-12-06",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/14719037.2026.2772903",
+      "doi": "10.1080/14719037.2026.2772903",
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "doi:10.1111/padm.70101",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "public-administration",
+      "outlet": "Public Administration",
+      "outletZh": "《公共行政》",
+      "title": "Blame Deflected Is Trust Eroded: The Paradox of Contractor Deployment in Public Service Delivery",
+      "abstract": "ABSTRACT This study advances blame avoidance theory by examining the paradoxical consequences of contractor deployment as an institutional scapegoat in public service delivery within authoritarian governance contexts. Employing a sequential mixed methods approach, the study triangulates evidence obtained from computational text analysis of social media discourse ( n = 12,035 posts), two nationally representative survey experiments testing causal mechanisms across crisis and routine healthcare scenarios ( n = 1200; n = 2080), and validation via large‐scale computational verification ( n = 96,037 posts). The results demonstrate that although the contracting strategy successfully shifts blame, it simultaneously undermines citizen trust in governments and the overall political system. Moreover, the repeated deployment of poorly performing contractors reduces the blame‐shifting effect and lea…",
+      "authors": [
+        "Binzizi Dong",
+        "Richard M. Walker",
+        "Dongshu Liu"
+      ],
+      "publishedAt": "2026-12-06",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/padm.70101",
+      "doi": "10.1111/padm.70101",
+      "tagIds": [
+        "public-service-delivery",
+        "bureaucratic-behavior",
+        "methodology-frontier",
+        "social-policy"
+      ],
+      "tags": [
+        "公共服务供给与市场化",
+        "官僚行为与公共服务动机",
+        "研究方法与方法论前沿",
+        "社会政策与民生保障"
+      ],
+      "tagScore": {
+        "public-service-delivery": 4,
+        "bureaucratic-behavior": 2,
+        "methodology-frontier": 2,
+        "social-policy": 1
+      },
+      "summaryZh": "涉及公共服务供给与市场化、官僚行为与公共服务动机、研究方法与方法论前沿"
+    }
+  ]
+}

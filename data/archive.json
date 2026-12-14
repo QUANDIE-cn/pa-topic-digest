@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-14",
+    "generatedAt": "2026-12-14T09:58:08.129Z",
+    "topicLabels": [
+      "数字政府与算法治理",
+      "公共服务供给与市场化",
+      "基层治理与治理重心下移"
+    ],
+    "topicIds": [
+      "digital-government",
+      "public-service-delivery",
+      "grassroots-governance"
+    ],
+    "entryCount": 36,
+    "sourcesOk": 11,
+    "sourcesTotal": 15,
+    "ok": true
+  },
+  {
     "date": "2026-12-13",
     "generatedAt": "2026-12-13T09:38:41.575Z",
     "topicLabels": [

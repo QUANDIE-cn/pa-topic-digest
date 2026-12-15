@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-15",
+    "generatedAt": "2026-12-15T16:00:01.131Z",
+    "topicLabels": [
+      "数字政府与算法治理",
+      "环境治理与气候政策",
+      "公共服务供给与市场化"
+    ],
+    "topicIds": [
+      "digital-government",
+      "environment-climate",
+      "public-service-delivery"
+    ],
+    "entryCount": 39,
+    "sourcesOk": 9,
+    "sourcesTotal": 15,
+    "ok": true
+  },
+  {
     "date": "2026-12-14",
     "generatedAt": "2026-12-14T09:58:08.129Z",
     "topicLabels": [

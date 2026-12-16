@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-16",
+    "generatedAt": "2026-12-16T09:48:42.838Z",
+    "topicLabels": [
+      "数字政府与算法治理",
+      "财政预算与公共支出",
+      "公共服务供给与市场化"
+    ],
+    "topicIds": [
+      "digital-government",
+      "fiscal-budget",
+      "public-service-delivery"
+    ],
+    "entryCount": 41,
+    "sourcesOk": 9,
+    "sourcesTotal": 15,
+    "ok": true
+  },
+  {
     "date": "2026-12-15",
     "generatedAt": "2026-12-15T16:00:01.131Z",
     "topicLabels": [

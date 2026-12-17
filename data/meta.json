@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-16T09:48:42.838Z",
-  "lastRunDate": "2026-12-16",
+  "lastRunAt": "2026-12-17T02:18:58.542Z",
+  "lastRunDate": "2026-12-17",
   "lastRunOk": false,
   "windowDays": 7,
   "sourceStatus": [
@@ -10,7 +10,7 @@
       "type": "journal",
       "ok": true,
       "count": 1,
-      "ms": 1005
+      "ms": 4228
     },
     {
       "id": "jpart",
@@ -18,7 +18,7 @@
       "type": "journal",
       "ok": true,
       "count": 19,
-      "ms": 6225
+      "ms": 9929
     },
     {
       "id": "governance",
@@ -27,23 +27,24 @@
       "ok": false,
       "count": 0,
       "error": "HTTP 429",
-      "ms": 7052
+      "ms": 4499
     },
     {
       "id": "pmr",
       "name": "Public Management Review",
       "type": "journal",
       "ok": true,
-      "count": 6,
-      "ms": 3352
+      "count": 8,
+      "ms": 6297
     },
     {
       "id": "public-administration",
       "name": "Public Administration",
       "type": "journal",
-      "ok": true,
-      "count": 16,
-      "ms": 5397
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429",
+      "ms": 4249
     },
     {
       "id": "ipmj",
@@ -51,34 +52,32 @@
       "type": "journal",
       "ok": true,
       "count": 20,
-      "ms": 7255
+      "ms": 6074
     },
     {
       "id": "policy-politics",
       "name": "Policy & Politics",
       "type": "journal",
-      "ok": true,
-      "count": 20,
-      "ms": 5499
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429",
+      "ms": 4103
     },
     {
       "id": "ppmr",
       "name": "Public Performance & Management Review",
       "type": "journal",
       "ok": true,
-      "count": 5,
-      "ms": 2515
+      "count": 4,
+      "ms": 2085
     },
     {
       "id": "jpp",
       "name": "Journal of Public Policy",
       "type": "journal",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 429",
-      "ms": 4525,
-      "carriedFrom": "2026-12-14",
-      "carriedCount": 2
+      "ok": true,
+      "count": 2,
+      "ms": 4833
     },
     {
       "id": "cnki-zxgl",
@@ -87,7 +86,7 @@
       "ok": false,
       "count": 0,
       "error": "fetch failed",
-      "ms": 3221
+      "ms": 3067
     },
     {
       "id": "cnki-gggl",
@@ -96,7 +95,7 @@
       "ok": false,
       "count": 0,
       "error": "fetch failed",
-      "ms": 2740
+      "ms": 2946
     },
     {
       "id": "cnki-ggxz",
@@ -105,7 +104,7 @@
       "ok": false,
       "count": 0,
       "error": "fetch failed",
-      "ms": 2864
+      "ms": 2898
     },
     {
       "id": "cnki-xzgl",
@@ -114,7 +113,7 @@
       "ok": false,
       "count": 0,
       "error": "fetch failed",
-      "ms": 2849
+      "ms": 2507
     },
     {
       "id": "cssn-bwyc",
@@ -122,7 +121,7 @@
       "type": "news",
       "ok": true,
       "count": 24,
-      "ms": 3599
+      "ms": 4066
     },
     {
       "id": "gov-policy",
@@ -130,26 +129,25 @@
       "type": "policy",
       "ok": true,
       "count": 40,
-      "ms": 1678
+      "ms": 1226
     }
   ],
   "stats": {
-    "entries": 41,
+    "entries": 40,
     "topics": 3,
-    "journals": 7,
-    "sourcesOk": 9,
+    "journals": 6,
+    "sourcesOk": 8,
     "sourcesTotal": 15
   },
-  "durationMs": 15790,
+  "durationMs": 17649,
   "failedSources": [
     "Governance",
-    "Journal of Public Policy",
+    "Public Administration",
+    "Policy & Politics",
     "中国行政管理",
     "公共管理学报",
     "公共行政评论",
     "行政管理改革"
   ],
-  "reusedSources": [
-    "Journal of Public Policy"
-  ]
+  "reusedSources": []
 }

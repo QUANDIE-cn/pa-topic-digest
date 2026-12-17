@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-17",
+    "generatedAt": "2026-12-17T02:18:58.542Z",
+    "topicLabels": [
+      "财政预算与公共支出",
+      "环境治理与气候政策",
+      "公民参与与共同生产"
+    ],
+    "topicIds": [
+      "fiscal-budget",
+      "environment-climate",
+      "citizen-participation"
+    ],
+    "entryCount": 40,
+    "sourcesOk": 8,
+    "sourcesTotal": 15,
+    "ok": true
+  },
+  {
     "date": "2026-12-16",
     "generatedAt": "2026-12-16T09:48:42.838Z",
     "topicLabels": [

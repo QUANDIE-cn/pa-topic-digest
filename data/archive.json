@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-18",
+    "generatedAt": "2026-12-18T01:27:50.305Z",
+    "topicLabels": [
+      "公民参与与共同生产",
+      "财政预算与公共支出",
+      "问责、廉政与反腐败"
+    ],
+    "topicIds": [
+      "citizen-participation",
+      "fiscal-budget",
+      "accountability-corruption"
+    ],
+    "entryCount": 45,
+    "sourcesOk": 9,
+    "sourcesTotal": 15,
+    "ok": true
+  },
+  {
     "date": "2026-12-17",
     "generatedAt": "2026-12-17T02:18:58.542Z",
     "topicLabels": [

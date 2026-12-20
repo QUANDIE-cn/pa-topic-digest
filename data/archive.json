@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-20",
+    "generatedAt": "2026-12-20T00:53:08.506Z",
+    "topicLabels": [
+      "官僚行为与公共服务动机",
+      "问责、廉政与反腐败",
+      "公民参与与共同生产"
+    ],
+    "topicIds": [
+      "bureaucratic-behavior",
+      "accountability-corruption",
+      "citizen-participation"
+    ],
+    "entryCount": 47,
+    "sourcesOk": 11,
+    "sourcesTotal": 15,
+    "ok": true
+  },
+  {
     "date": "2026-12-19",
     "generatedAt": "2026-12-19T01:14:01.412Z",
     "topicLabels": [

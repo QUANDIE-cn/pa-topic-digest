@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-22",
+    "generatedAt": "2026-12-22T03:18:19.894Z",
+    "topicLabels": [
+      "官僚行为与公共服务动机",
+      "环境治理与气候政策",
+      "政策过程与政策工具"
+    ],
+    "topicIds": [
+      "bureaucratic-behavior",
+      "environment-climate",
+      "policy-process"
+    ],
+    "entryCount": 48,
+    "sourcesOk": 8,
+    "sourcesTotal": 15,
+    "ok": true
+  },
+  {
     "date": "2026-12-21",
     "generatedAt": "2026-12-21T01:13:10.282Z",
     "topicLabels": [

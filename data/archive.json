@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-23",
+    "generatedAt": "2026-12-23T02:14:37.803Z",
+    "topicLabels": [
+      "数字政府与算法治理",
+      "官僚行为与公共服务动机",
+      "政策过程与政策工具"
+    ],
+    "topicIds": [
+      "digital-government",
+      "bureaucratic-behavior",
+      "policy-process"
+    ],
+    "entryCount": 42,
+    "sourcesOk": 7,
+    "sourcesTotal": 15,
+    "ok": true
+  },
+  {
     "date": "2026-12-22",
     "generatedAt": "2026-12-22T03:18:19.894Z",
     "topicLabels": [

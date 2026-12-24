@@ -1,0 +1,1839 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T02:31:17.200Z",
+  "windowDays": 7,
+  "windows": {
+    "international": 7,
+    "cnki": 45
+  },
+  "rangeFrom": "2026-12-17",
+  "stats": {
+    "entries": 44,
+    "topics": 3,
+    "journals": 3,
+    "sourcesOk": 5,
+    "sourcesTotal": 15
+  },
+  "topics": [
+    {
+      "id": "digital-government",
+      "label": "数字政府与算法治理",
+      "summary": "政府数字化转型、数据要素流通、人工智能与算法决策进入公务流程后的组织与问责问题。",
+      "kind": "最新",
+      "hotScore": 6.02,
+      "entryCount": 7,
+      "recent3Count": 5,
+      "outletCount": 4,
+      "typeBreakdown": {
+        "journal": 4,
+        "cnjournal": 0,
+        "news": 3,
+        "policy": 0
+      },
+      "outlets": [
+        {
+          "name": "中国社会科学网 · 学术观察",
+          "count": 3
+        },
+        {
+          "name": "《公共管理评论（英国）》",
+          "count": 2
+        },
+        {
+          "name": "美国《公共行政评论》",
+          "count": 1
+        },
+        {
+          "name": "《治理》",
+          "count": 1
+        }
+      ],
+      "whyHot": "近 7 天共命中 7 条，覆盖 4 个来源（国际顶刊 4 篇 / 中文动态 3 条 / 政策文件 0 条），其中 5 条发布于近 3 天。",
+      "entries": [
+        {
+          "id": "cssn:20261224_13mac42",
+          "lang": "zh",
+          "sourceType": "news",
+          "sourceId": "cssn-bwyc",
+          "outlet": "中国社会科学网",
+          "outletZh": "中国社会科学网 · 学术观察",
+          "title": "数智时代世界史与外语复合型人才培养研讨会在京举行",
+          "abstract": "",
+          "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+          "authors": [],
+          "publishedAt": "2026-12-24",
+          "datePrecision": "day",
+          "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086526.shtml",
+          "doi": null,
+          "tagIds": [
+            "digital-government",
+            "public-hr"
+          ],
+          "tags": [
+            "数字政府与算法治理",
+            "公共部门人力资源与人事管理"
+          ],
+          "tagScore": {
+            "digital-government": 1.5,
+            "public-hr": 1.5
+          },
+          "summaryZh": "涉及数字政府与算法治理、公共部门人力资源与人事管理"
+        },
+        {
+          "id": "doi:10.1080/14719037.2026.2781443",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "pmr",
+          "outlet": "Public Management Review",
+          "outletZh": "《公共管理评论（英国）》",
+          "title": "Governing public sector digitalization: the enabling and constraining dynamics of hybrid governance",
+          "abstract": "",
+          "authors": [
+            "Joyce Zoe Banks",
+            "Iuliia Spycher",
+            "Oliver Neumann",
+            "Adrian Ritz"
+          ],
+          "publishedAt": "2026-12-23",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1080/14719037.2026.2781443",
+          "doi": "10.1080/14719037.2026.2781443",
+          "tagIds": [
+            "digital-government"
+          ],
+          "tags": [
+            "数字政府与算法治理"
+          ],
+          "tagScore": {
+            "digital-government": 1
+          },
+          "summaryZh": "涉及数字政府与算法治理"
+        },
+        {
+          "id": "doi:10.1111/puar.70239",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "par",
+          "outlet": "Public Administration Review",
+          "outletZh": "美国《公共行政评论》",
+          "title": "Algorithmic Opacity Meets Organizational Capacity: The Institutional Landscape of Artificial Intelligence Adoption in Local Governments",
+          "abstract": "ABSTRACT Artificial intelligence (AI) presents a tempting means for overcoming capacity limitations in local governments. To date, the public administration literature has not addressed how capacity‐related disparities between governments in metropolitan regions are shaping this transition. This study conceptualizes AI adoption as a form of reinforcement learning, highlighting the nexus between functional and political fragmentation, explore–exploit tradeoffs, and AI expansion in local governments. We find that fragmentation in metropolitan regions dampens both current and prospective AI utilization and creates conditions wherein disparate, suboptimal outcomes across metropolitan regions could arise. Current adoption of AI tools is driven by larger, “high capability” cities developing technical skills and mechanisms for functional collective action across bureaucratic silos. This advanta…",
+          "authors": [
+            "Aaron Deslatte",
+            "Eric Stokan"
+          ],
+          "publishedAt": "2026-12-22",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1111/puar.70239",
+          "doi": "10.1111/puar.70239",
+          "tagIds": [
+            "digital-government",
+            "bureaucratic-behavior",
+            "organization-institution"
+          ],
+          "tags": [
+            "数字政府与算法治理",
+            "官僚行为与公共服务动机",
+            "组织理论与制度变迁"
+          ],
+          "tagScore": {
+            "digital-government": 3,
+            "bureaucratic-behavior": 1,
+            "organization-institution": 1
+          },
+          "summaryZh": "涉及数字政府与算法治理、官僚行为与公共服务动机、组织理论与制度变迁"
+        },
+        {
+          "id": "doi:10.1111/gove.70169",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "governance",
+          "outlet": "Governance",
+          "outletZh": "《治理》",
+          "title": "When Courts Outsource Trust: Privatizing Credible Commitment Through Agencification in China's Judicial Auctions",
+          "abstract": "ABSTRACT This paper traces the trajectory of China's judicial auction system from offline entrusted auctions to online platforms, and examines how local courts have turned to agencification to address transaction risks that digitalization alone could not resolve. Drawing on fieldwork with court personnel, auxiliary agency practitioners, and homebuyers, it traces how overburdened courts, caught between the Supreme People's Court's expanding due diligence mandates and severe resource constraints, devised a workaround: the outsourcing of investigation and risk disclosure to third‐party agencies. This improvized agencification has produced a hybrid governance model in which for‐profit agencies serve simultaneously as agents of the court and paid consultants to bidders, supplying the credible commitment that courts are unable or unwilling to provide. The paper situates this experience within …",
+          "authors": [
+            "Xingyu Qian"
+          ],
+          "publishedAt": "2026-12-01",
+          "datePrecision": "month",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1111/gove.70169",
+          "doi": "10.1111/gove.70169",
+          "tagIds": [
+            "digital-government",
+            "public-service-delivery"
+          ],
+          "tags": [
+            "数字政府与算法治理",
+            "公共服务供给与市场化"
+          ],
+          "tagScore": {
+            "digital-government": 1,
+            "public-service-delivery": 1
+          },
+          "summaryZh": "涉及数字政府与算法治理、公共服务供给与市场化",
+          "carriedFrom": "2026-12-20"
+        },
+        {
+          "id": "cssn:20261224_hryplx",
+          "lang": "zh",
+          "sourceType": "news",
+          "sourceId": "cssn-bwyc",
+          "outlet": "中国社会科学网",
+          "outletZh": "中国社会科学网 · 学术观察",
+          "title": "精准语用学：数智时代语用障碍研究新发展",
+          "abstract": "",
+          "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+          "authors": [],
+          "publishedAt": "2026-12-24",
+          "datePrecision": "day",
+          "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086460.shtml",
+          "doi": null,
+          "tagIds": [
+            "digital-government"
+          ],
+          "tags": [
+            "数字政府与算法治理"
+          ],
+          "tagScore": {
+            "digital-government": 1.5
+          },
+          "summaryZh": "涉及数字政府与算法治理"
+        }
+      ],
+      "ideas": [
+        {
+          "title": "数字鸿沟在政务服务下沉中的再生成机制",
+          "theory": "公共服务均等化 × 数字排斥",
+          "method": "多层级调查数据的分层模型",
+          "data": "县域抽样问卷 + 政务平台办事日志（脱敏后）"
+        },
+        {
+          "title": "数据要素跨部门共享的组织阻力来源",
+          "theory": "组织边界理论 × 资源依赖",
+          "method": "社会网络分析 + 跨部门访谈",
+          "data": "省级数据共享交换平台的部门接入记录与权限配置"
+        },
+        {
+          "title": "大模型进入公文流程后的裁量权重新分配",
+          "theory": "街头官僚理论 × 技术执行／社会物质性",
+          "method": "多案例过程追踪 + 一线人员访谈",
+          "data": "选取2~3个已部署智能写作／智能审批的地市，跟踪公文起草到签发全流程的权限变化"
+        }
+      ]
+    },
+    {
+      "id": "bureaucratic-behavior",
+      "label": "官僚行为与公共服务动机",
+      "summary": "公务员与街头官僚的动机、裁量、代表性官僚制与行为公共管理研究。",
+      "kind": "最新",
+      "hotScore": 5.36,
+      "entryCount": 7,
+      "recent3Count": 3,
+      "outletCount": 7,
+      "typeBreakdown": {
+        "journal": 6,
+        "cnjournal": 0,
+        "news": 1,
+        "policy": 0
+      },
+      "outlets": [
+        {
+          "name": "中国社会科学网 · 学术观察",
+          "count": 1
+        },
+        {
+          "name": "美国《公共行政评论》",
+          "count": 1
+        },
+        {
+          "name": "《公共政策杂志》",
+          "count": 1
+        },
+        {
+          "name": "《公共绩效与管理评论》",
+          "count": 1
+        },
+        {
+          "name": "《公共管理评论（英国）》",
+          "count": 1
+        },
+        {
+          "name": "《公共行政研究与理论杂志》",
+          "count": 1
+        },
+        {
+          "name": "《治理》",
+          "count": 1
+        }
+      ],
+      "whyHot": "近 7 天共命中 7 条，覆盖 7 个来源（国际顶刊 6 篇 / 中文动态 1 条 / 政策文件 0 条），其中 3 条发布于近 3 天。",
+      "entries": [
+        {
+          "id": "cssn:20261224_1p0s63a",
+          "lang": "zh",
+          "sourceType": "news",
+          "sourceId": "cssn-bwyc",
+          "outlet": "中国社会科学网",
+          "outletZh": "中国社会科学网 · 学术观察",
+          "title": "高素质干部队伍建设的实践机制",
+          "abstract": "",
+          "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+          "authors": [],
+          "publishedAt": "2026-12-24",
+          "datePrecision": "day",
+          "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086456.shtml",
+          "doi": null,
+          "tagIds": [
+            "bureaucratic-behavior",
+            "public-hr"
+          ],
+          "tags": [
+            "官僚行为与公共服务动机",
+            "公共部门人力资源与人事管理"
+          ],
+          "tagScore": {
+            "bureaucratic-behavior": 1.5,
+            "public-hr": 1.5
+          },
+          "summaryZh": "涉及官僚行为与公共服务动机、公共部门人力资源与人事管理"
+        },
+        {
+          "id": "doi:10.1111/puar.70239",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "par",
+          "outlet": "Public Administration Review",
+          "outletZh": "美国《公共行政评论》",
+          "title": "Algorithmic Opacity Meets Organizational Capacity: The Institutional Landscape of Artificial Intelligence Adoption in Local Governments",
+          "abstract": "ABSTRACT Artificial intelligence (AI) presents a tempting means for overcoming capacity limitations in local governments. To date, the public administration literature has not addressed how capacity‐related disparities between governments in metropolitan regions are shaping this transition. This study conceptualizes AI adoption as a form of reinforcement learning, highlighting the nexus between functional and political fragmentation, explore–exploit tradeoffs, and AI expansion in local governments. We find that fragmentation in metropolitan regions dampens both current and prospective AI utilization and creates conditions wherein disparate, suboptimal outcomes across metropolitan regions could arise. Current adoption of AI tools is driven by larger, “high capability” cities developing technical skills and mechanisms for functional collective action across bureaucratic silos. This advanta…",
+          "authors": [
+            "Aaron Deslatte",
+            "Eric Stokan"
+          ],
+          "publishedAt": "2026-12-22",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1111/puar.70239",
+          "doi": "10.1111/puar.70239",
+          "tagIds": [
+            "digital-government",
+            "bureaucratic-behavior",
+            "organization-institution"
+          ],
+          "tags": [
+            "数字政府与算法治理",
+            "官僚行为与公共服务动机",
+            "组织理论与制度变迁"
+          ],
+          "tagScore": {
+            "digital-government": 3,
+            "bureaucratic-behavior": 1,
+            "organization-institution": 1
+          },
+          "summaryZh": "涉及数字政府与算法治理、官僚行为与公共服务动机、组织理论与制度变迁"
+        },
+        {
+          "id": "doi:10.1017/s0143814x26101457",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "jpp",
+          "outlet": "Journal of Public Policy",
+          "outletZh": "《公共政策杂志》",
+          "title": "Durable by (re)design? The role of bureaucratic agency in climate policy durability",
+          "abstract": "Abstract Bureaucratic influence in sustaining public policy on contested issues like climate change remains under-theorized. Bureaucrats may influence both policy durability and flexibility across policymaking stages, especially through interactions with incumbent politicians. Combining insights from policy sciences and bureaucratic politics, we develop a typology of forms of influence bureaucrats may use when interacting with supportive or oppositional politicians and apply this to two cases of contentious carbon pricing policies (Australia, Canada). We find that bureaucrats use subtle and incremental strategies to prioritize long-term policy durability and prevent wholesale policy removal in politically contested contexts, even if this requires accepting lower policy ambition in the short term. Bureaucrats thus moderate policy durability by both defending and adapting different policy …",
+          "authors": [
+            "Jasmin Logg-Scarvell",
+            "James Patterson"
+          ],
+          "publishedAt": "2026-12-21",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1017/s0143814x26101457",
+          "doi": "10.1017/s0143814x26101457",
+          "tagIds": [
+            "environment-climate",
+            "bureaucratic-behavior",
+            "policy-process"
+          ],
+          "tags": [
+            "环境治理与气候政策",
+            "官僚行为与公共服务动机",
+            "政策过程与政策工具"
+          ],
+          "tagScore": {
+            "environment-climate": 4,
+            "bureaucratic-behavior": 1,
+            "policy-process": 1
+          },
+          "summaryZh": "涉及环境治理与气候政策、官僚行为与公共服务动机、政策过程与政策工具",
+          "carriedFrom": "2026-12-23"
+        },
+        {
+          "id": "doi:10.1080/15309576.2026.2779203",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "ppmr",
+          "outlet": "Public Performance & Management Review",
+          "outletZh": "《公共绩效与管理评论》",
+          "title": "Climate for Gender Inclusion and Proactive Career Behavior Among Female Public Servants: A Multilevel Moderated Mediation Model of Psychological Capital and Public Service Motivation",
+          "abstract": "",
+          "authors": [
+            "Jianglin Ke",
+            "Yufei Zhang",
+            "Xuan Zhou",
+            "Qiongwei Wang",
+            "Lidan Liu"
+          ],
+          "publishedAt": "2026-12-20",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1080/15309576.2026.2779203",
+          "doi": "10.1080/15309576.2026.2779203",
+          "tagIds": [
+            "bureaucratic-behavior",
+            "public-service-delivery",
+            "policy-process",
+            "environment-climate"
+          ],
+          "tags": [
+            "官僚行为与公共服务动机",
+            "公共服务供给与市场化",
+            "政策过程与政策工具",
+            "环境治理与气候政策"
+          ],
+          "tagScore": {
+            "bureaucratic-behavior": 2,
+            "public-service-delivery": 2,
+            "policy-process": 1,
+            "environment-climate": 1
+          },
+          "summaryZh": "涉及官僚行为与公共服务动机、公共服务供给与市场化、政策过程与政策工具",
+          "carriedFrom": "2026-12-22"
+        },
+        {
+          "id": "doi:10.1080/14719037.2026.2781442",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "pmr",
+          "outlet": "Public Management Review",
+          "outletZh": "《公共管理评论（英国）》",
+          "title": "Reproducing bureaucratic formalism: a Q-methodological investigation of bureaucratic subjectivity in China",
+          "abstract": "",
+          "authors": [
+            "Chunyan Ran",
+            "Alex Jingwei He"
+          ],
+          "publishedAt": "2026-12-18",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1080/14719037.2026.2781442",
+          "doi": "10.1080/14719037.2026.2781442",
+          "tagIds": [
+            "bureaucratic-behavior"
+          ],
+          "tags": [
+            "官僚行为与公共服务动机"
+          ],
+          "tagScore": {
+            "bureaucratic-behavior": 1
+          },
+          "summaryZh": "涉及官僚行为与公共服务动机"
+        }
+      ],
+      "ideas": [
+        {
+          "title": "公共服务动机与绩效的因果方向之辩",
+          "theory": "公共服务动机理论 × 社会交换",
+          "method": "交叉滞后面板模型／工具变量",
+          "data": "连续3年以上的公务员追踪调查"
+        },
+        {
+          "title": "代表性官僚制在基层执法中的实际效应",
+          "theory": "代表性官僚制 × 身份认同",
+          "method": "行政数据因果识别（RDD／事件研究）",
+          "data": "执法人员与辖区居民的人口结构匹配数据、执法处理结果"
+        },
+        {
+          "title": "一线人员的情绪劳动与倦怠前因",
+          "theory": "情绪劳动理论 × 工作要求—资源模型",
+          "method": "经验取样法（ESM）日记追踪",
+          "data": "窗口部门一线人员2~4周的每日多次自评"
+        }
+      ]
+    },
+    {
+      "id": "public-hr",
+      "label": "公共部门人力资源与人事管理",
+      "summary": "公务员招录、激励、培训、流动与人事制度改革。",
+      "kind": "最新",
+      "hotScore": 4.06,
+      "entryCount": 5,
+      "recent3Count": 3,
+      "outletCount": 4,
+      "typeBreakdown": {
+        "journal": 3,
+        "cnjournal": 0,
+        "news": 2,
+        "policy": 0
+      },
+      "outlets": [
+        {
+          "name": "中国社会科学网 · 学术观察",
+          "count": 2
+        },
+        {
+          "name": "美国《公共行政评论》",
+          "count": 1
+        },
+        {
+          "name": "《公共管理评论（英国）》",
+          "count": 1
+        },
+        {
+          "name": "《公共绩效与管理评论》",
+          "count": 1
+        }
+      ],
+      "whyHot": "近 7 天共命中 5 条，覆盖 4 个来源（国际顶刊 3 篇 / 中文动态 2 条 / 政策文件 0 条），其中 3 条发布于近 3 天。",
+      "entries": [
+        {
+          "id": "cssn:20261224_13mac42",
+          "lang": "zh",
+          "sourceType": "news",
+          "sourceId": "cssn-bwyc",
+          "outlet": "中国社会科学网",
+          "outletZh": "中国社会科学网 · 学术观察",
+          "title": "数智时代世界史与外语复合型人才培养研讨会在京举行",
+          "abstract": "",
+          "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+          "authors": [],
+          "publishedAt": "2026-12-24",
+          "datePrecision": "day",
+          "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086526.shtml",
+          "doi": null,
+          "tagIds": [
+            "digital-government",
+            "public-hr"
+          ],
+          "tags": [
+            "数字政府与算法治理",
+            "公共部门人力资源与人事管理"
+          ],
+          "tagScore": {
+            "digital-government": 1.5,
+            "public-hr": 1.5
+          },
+          "summaryZh": "涉及数字政府与算法治理、公共部门人力资源与人事管理"
+        },
+        {
+          "id": "doi:10.1111/puar.70247",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "par",
+          "outlet": "Public Administration Review",
+          "outletZh": "美国《公共行政评论》",
+          "title": "Structured Diversity: The Reconstruction of Public Administration Education in Postcommunist Romania",
+          "abstract": "ABSTRACT The article examines how public administration (PA) became an academic field in post‐1989 Romania and why it took this form. Using neo‐institutional field theory, we explain the field through two opposing forces: convergence pressures from regulators, funding rules, and transnational networks, and founding faculties' imprint. We combine administrative data, regulatory documents, literature, 19 expert conversations, and our three decades of participation. Four mechanisms distinguish Romania from its neighbors: dual imprinting at founding; regulatory accommodation of diversity by accreditation‐body scholars; credential‐driven demand without a consolidated state training school; and international brokerage by a small core of programs. Together they produced structured diversity: rapid, decentralized expansion (72 bachelor's programs, 32 universities), a shared normative core, and p…",
+          "authors": [
+            "Călin E. Hințea",
+            "Bogdana Neamțu",
+            "Tudor C. Țiclău",
+            "Marius C. Profiroiu"
+          ],
+          "publishedAt": "2026-12-23",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1111/puar.70247",
+          "doi": "10.1111/puar.70247",
+          "tagIds": [
+            "public-hr",
+            "regulation-governance"
+          ],
+          "tags": [
+            "公共部门人力资源与人事管理",
+            "监管治理与规制改革"
+          ],
+          "tagScore": {
+            "public-hr": 1,
+            "regulation-governance": 1
+          },
+          "summaryZh": "涉及公共部门人力资源与人事管理、监管治理与规制改革"
+        },
+        {
+          "id": "doi:10.1080/14719037.2026.2778620",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "pmr",
+          "outlet": "Public Management Review",
+          "outletZh": "《公共管理评论（英国）》",
+          "title": "Burden or resource? The effects of inclusive leadership training on public managers’ emotional and cognitive load",
+          "abstract": "",
+          "authors": [
+            "Urszula Lagowska",
+            "Liliane Furtado",
+            "Filipe Sobral",
+            "Gabriela Lotta"
+          ],
+          "publishedAt": "2026-12-17",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1080/14719037.2026.2778620",
+          "doi": "10.1080/14719037.2026.2778620",
+          "tagIds": [
+            "public-hr"
+          ],
+          "tags": [
+            "公共部门人力资源与人事管理"
+          ],
+          "tagScore": {
+            "public-hr": 2
+          },
+          "summaryZh": "涉及公共部门人力资源与人事管理"
+        },
+        {
+          "id": "doi:10.1080/15309576.2026.2776262",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "ppmr",
+          "outlet": "Public Performance & Management Review",
+          "outletZh": "《公共绩效与管理评论》",
+          "title": "Leadership Capacity and Civil Servants’ Entrepreneurial Attitudes in Local Governments",
+          "abstract": "",
+          "authors": [
+            "Eunji Oh",
+            "Don S. Lee",
+            "Soonae Park"
+          ],
+          "publishedAt": "2026-12-17",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1080/15309576.2026.2776262",
+          "doi": "10.1080/15309576.2026.2776262",
+          "tagIds": [
+            "public-hr"
+          ],
+          "tags": [
+            "公共部门人力资源与人事管理"
+          ],
+          "tagScore": {
+            "public-hr": 1
+          },
+          "summaryZh": "涉及公共部门人力资源与人事管理",
+          "carriedFrom": "2026-12-22"
+        },
+        {
+          "id": "cssn:20261224_1p0s63a",
+          "lang": "zh",
+          "sourceType": "news",
+          "sourceId": "cssn-bwyc",
+          "outlet": "中国社会科学网",
+          "outletZh": "中国社会科学网 · 学术观察",
+          "title": "高素质干部队伍建设的实践机制",
+          "abstract": "",
+          "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+          "authors": [],
+          "publishedAt": "2026-12-24",
+          "datePrecision": "day",
+          "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086456.shtml",
+          "doi": null,
+          "tagIds": [
+            "bureaucratic-behavior",
+            "public-hr"
+          ],
+          "tags": [
+            "官僚行为与公共服务动机",
+            "公共部门人力资源与人事管理"
+          ],
+          "tagScore": {
+            "bureaucratic-behavior": 1.5,
+            "public-hr": 1.5
+          },
+          "summaryZh": "涉及官僚行为与公共服务动机、公共部门人力资源与人事管理"
+        }
+      ],
+      "ideas": [
+        {
+          "title": "公务员招录制度对人才结构的长周期影响",
+          "theory": "人力资本配置 × 职业选择理论",
+          "method": "行政数据 + 队列分析",
+          "data": "历年招录岗位表与录用人员背景信息（脱敏）"
+        },
+        {
+          "title": "编制约束下的编外用工扩张机制",
+          "theory": "组织弹性 × 制度约束",
+          "method": "比较案例 + 财政人事数据分析",
+          "data": "地方编外人员规模、经费与管理制度文件"
+        },
+        {
+          "title": "干部交流轮岗对政策连续性的影响",
+          "theory": "政治—行政关系 × 组织记忆",
+          "method": "事件研究 + 项目连续性指标",
+          "data": "主要领导更替时间与在推进项目的存续情况"
+        }
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "cssn:20261224_13w0e3x",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "“说文——古文字智慧平台”正式发布",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-24",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086759.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261224_1xhk7ge",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "推进文明互鉴视域下的国际中文教育",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-24",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086741.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261224_27aotz",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "深化高校新结构经济学教学研究协作",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-24",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086739.shtml",
+      "doi": null,
+      "tagIds": [
+        "collaborative-governance"
+      ],
+      "tags": [
+        "协同治理与跨部门合作"
+      ],
+      "tagScore": {
+        "collaborative-governance": 1.5
+      },
+      "summaryZh": "涉及协同治理与跨部门合作"
+    },
+    {
+      "id": "cssn:20261224_1l9o8e5",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "构建体现时代精神的司法理念体系",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-24",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086738.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261224_4i4lun",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "扎根汉语研究 构建中国语言学自主知识体系",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-24",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086736.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261224_1gcy45b",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "第三届纪检监察理论与实践研讨会暨新时代廉洁文化建设论坛在华东政法大学举行",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-24",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086680.shtml",
+      "doi": null,
+      "tagIds": [
+        "accountability-corruption"
+      ],
+      "tags": [
+        "问责、廉政与反腐败"
+      ],
+      "tagScore": {
+        "accountability-corruption": 3
+      },
+      "summaryZh": "涉及问责、廉政与反腐败"
+    },
+    {
+      "id": "cssn:20261224_13mac42",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "数智时代世界史与外语复合型人才培养研讨会在京举行",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-24",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086526.shtml",
+      "doi": null,
+      "tagIds": [
+        "digital-government",
+        "public-hr"
+      ],
+      "tags": [
+        "数字政府与算法治理",
+        "公共部门人力资源与人事管理"
+      ],
+      "tagScore": {
+        "digital-government": 1.5,
+        "public-hr": 1.5
+      },
+      "summaryZh": "涉及数字政府与算法治理、公共部门人力资源与人事管理"
+    },
+    {
+      "id": "cssn:20261224_1ljk4kl",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "《中华礼学大辞典》出版暨学术研讨会在京召开",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-24",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086473.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261224_1nj2nwo",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "黑水城元代文献研究的路径与趋向",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-24",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086471.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261224_18lf1ga",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "从琉球久米村家谱看中华文脉在东亚的延续与影响",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-24",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086470.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261224_1vu6cx0",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "英、法藏古藏文文献的重要学术价值",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-24",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086469.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261224_az12mf",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "美国白人至上主义的历史根源与现实发展",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-24",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086468.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261224_1s2rd1z",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "中南亚研究的进展与趋势",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-24",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086467.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261224_96dlmo",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "全球南方群体性崛起的多重面向与现实意义",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-24",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086466.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261224_hryplx",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "精准语用学：数智时代语用障碍研究新发展",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-24",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086460.shtml",
+      "doi": null,
+      "tagIds": [
+        "digital-government"
+      ],
+      "tags": [
+        "数字政府与算法治理"
+      ],
+      "tagScore": {
+        "digital-government": 1.5
+      },
+      "summaryZh": "涉及数字政府与算法治理"
+    },
+    {
+      "id": "cssn:20261224_19p2k8h",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "从语用视角看人工智能场景化实践",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-24",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086459.shtml",
+      "doi": null,
+      "tagIds": [
+        "digital-government"
+      ],
+      "tags": [
+        "数字政府与算法治理"
+      ],
+      "tagScore": {
+        "digital-government": 1.5
+      },
+      "summaryZh": "涉及数字政府与算法治理"
+    },
+    {
+      "id": "cssn:20261224_t21vra",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "人机语用学助力智能向善",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-24",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086458.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261224_db4xra",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "把加强党性修养作为党员的终身课题",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-24",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086457.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261224_1p0s63a",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "高素质干部队伍建设的实践机制",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-24",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086456.shtml",
+      "doi": null,
+      "tagIds": [
+        "bureaucratic-behavior",
+        "public-hr"
+      ],
+      "tags": [
+        "官僚行为与公共服务动机",
+        "公共部门人力资源与人事管理"
+      ],
+      "tagScore": {
+        "bureaucratic-behavior": 1.5,
+        "public-hr": 1.5
+      },
+      "summaryZh": "涉及官僚行为与公共服务动机、公共部门人力资源与人事管理"
+    },
+    {
+      "id": "cssn:20261224_1dpta2d",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "一体推进不敢腐不能腐不想腐是全面从严治党的重要方略",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-24",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086455.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261224_160akqo",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "【特别策划】讴歌时代 书写人民——习近平文化思想引领文艺发展",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-24",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086453.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261224_u8evxi",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "以艺通心、美美与共 铸就社会主义文化新辉煌",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-24",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086452.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261224_1y9dw42",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "以大文艺观的构建推动文艺事业繁荣发展",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-24",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261224_6086451.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "doi:10.1111/puar.70249",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "par",
+      "outlet": "Public Administration Review",
+      "outletZh": "美国《公共行政评论》",
+      "title": "To Defer or to Defy? Judicial Specialization Versus Administrative Expertise",
+      "abstract": "ABSTRACT Courts traditionally defer to the administrative expertise. However, a global trend of judicial specialization is disrupting this dynamic, creating a “battle of experts.” Yet, little is known about whether specialized judges are more inclined to challenge administrative authority and how administrative experts respond. Analyzing 2736 Chinese patent administrative judgments (2015–2020), we find that judges with technical backgrounds are more likely to overturn administrative decisions as their experience grows. In response, administrative experts are less likely to appeal reversals by dual‐expertise judges with technical backgrounds and substantial judicial experience. However, when these reversals rely more on technical than legal reasoning, administrative experts are more likely to appeal, consistent with efforts to reclaim their professional jurisdiction. In addition, high jud…",
+      "authors": [
+        "Tianhao Chen",
+        "Yipo Su"
+      ],
+      "publishedAt": "2026-12-23",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/puar.70249",
+      "doi": "10.1111/puar.70249",
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "doi:10.1111/puar.70247",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "par",
+      "outlet": "Public Administration Review",
+      "outletZh": "美国《公共行政评论》",
+      "title": "Structured Diversity: The Reconstruction of Public Administration Education in Postcommunist Romania",
+      "abstract": "ABSTRACT The article examines how public administration (PA) became an academic field in post‐1989 Romania and why it took this form. Using neo‐institutional field theory, we explain the field through two opposing forces: convergence pressures from regulators, funding rules, and transnational networks, and founding faculties' imprint. We combine administrative data, regulatory documents, literature, 19 expert conversations, and our three decades of participation. Four mechanisms distinguish Romania from its neighbors: dual imprinting at founding; regulatory accommodation of diversity by accreditation‐body scholars; credential‐driven demand without a consolidated state training school; and international brokerage by a small core of programs. Together they produced structured diversity: rapid, decentralized expansion (72 bachelor's programs, 32 universities), a shared normative core, and p…",
+      "authors": [
+        "Călin E. Hințea",
+        "Bogdana Neamțu",
+        "Tudor C. Țiclău",
+        "Marius C. Profiroiu"
+      ],
+      "publishedAt": "2026-12-23",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/puar.70247",
+      "doi": "10.1111/puar.70247",
+      "tagIds": [
+        "public-hr",
+        "regulation-governance"
+      ],
+      "tags": [
+        "公共部门人力资源与人事管理",
+        "监管治理与规制改革"
+      ],
+      "tagScore": {
+        "public-hr": 1,
+        "regulation-governance": 1
+      },
+      "summaryZh": "涉及公共部门人力资源与人事管理、监管治理与规制改革"
+    },
+    {
+      "id": "doi:10.1080/14719037.2026.2781443",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "pmr",
+      "outlet": "Public Management Review",
+      "outletZh": "《公共管理评论（英国）》",
+      "title": "Governing public sector digitalization: the enabling and constraining dynamics of hybrid governance",
+      "abstract": "",
+      "authors": [
+        "Joyce Zoe Banks",
+        "Iuliia Spycher",
+        "Oliver Neumann",
+        "Adrian Ritz"
+      ],
+      "publishedAt": "2026-12-23",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/14719037.2026.2781443",
+      "doi": "10.1080/14719037.2026.2781443",
+      "tagIds": [
+        "digital-government"
+      ],
+      "tags": [
+        "数字政府与算法治理"
+      ],
+      "tagScore": {
+        "digital-government": 1
+      },
+      "summaryZh": "涉及数字政府与算法治理"
+    },
+    {
+      "id": "gov:27093818",
+      "lang": "zh",
+      "sourceType": "policy",
+      "sourceId": "gov-policy",
+      "outlet": "中国政府网",
+      "outletZh": "中国政府网 · 政策文件库",
+      "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+      "abstract": "国务院关于河北等9省区市 国家级自然保护区和国家级风景名胜区 整合优化方案的批复 国函〔2026〕129号 自然资源部、生态环境部、国家林草局： 自然资源部、生态环境部关于报请批准河北等9省区市国家级...",
+      "summary": "国务院关于河北等9省区市 国家级自然保护区和国家级风景名胜区 整合优化方案的批复 国函〔2026〕129号 自然资源部、生态环境部、国家林草局： 自然资源部、生态环境部关于报请批准河北等9省区市国家级...",
+      "docNumber": "国函〔2026〕129号",
+      "org": "国务院",
+      "category": "城乡建设、环境保护\\环境监测、保护与治理",
+      "authors": [],
+      "publishedAt": "2026-12-23",
+      "datePrecision": "day",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089569.htm",
+      "doi": null,
+      "tagIds": [
+        "environment-climate"
+      ],
+      "tags": [
+        "环境治理与气候政策"
+      ],
+      "tagScore": {
+        "environment-climate": 1.5
+      },
+      "summaryZh": "涉及环境治理与气候政策"
+    },
+    {
+      "id": "doi:10.1111/puar.70239",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "par",
+      "outlet": "Public Administration Review",
+      "outletZh": "美国《公共行政评论》",
+      "title": "Algorithmic Opacity Meets Organizational Capacity: The Institutional Landscape of Artificial Intelligence Adoption in Local Governments",
+      "abstract": "ABSTRACT Artificial intelligence (AI) presents a tempting means for overcoming capacity limitations in local governments. To date, the public administration literature has not addressed how capacity‐related disparities between governments in metropolitan regions are shaping this transition. This study conceptualizes AI adoption as a form of reinforcement learning, highlighting the nexus between functional and political fragmentation, explore–exploit tradeoffs, and AI expansion in local governments. We find that fragmentation in metropolitan regions dampens both current and prospective AI utilization and creates conditions wherein disparate, suboptimal outcomes across metropolitan regions could arise. Current adoption of AI tools is driven by larger, “high capability” cities developing technical skills and mechanisms for functional collective action across bureaucratic silos. This advanta…",
+      "authors": [
+        "Aaron Deslatte",
+        "Eric Stokan"
+      ],
+      "publishedAt": "2026-12-22",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/puar.70239",
+      "doi": "10.1111/puar.70239",
+      "tagIds": [
+        "digital-government",
+        "bureaucratic-behavior",
+        "organization-institution"
+      ],
+      "tags": [
+        "数字政府与算法治理",
+        "官僚行为与公共服务动机",
+        "组织理论与制度变迁"
+      ],
+      "tagScore": {
+        "digital-government": 3,
+        "bureaucratic-behavior": 1,
+        "organization-institution": 1
+      },
+      "summaryZh": "涉及数字政府与算法治理、官僚行为与公共服务动机、组织理论与制度变迁"
+    },
+    {
+      "id": "doi:10.1017/s0143814x26101457",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "jpp",
+      "outlet": "Journal of Public Policy",
+      "outletZh": "《公共政策杂志》",
+      "title": "Durable by (re)design? The role of bureaucratic agency in climate policy durability",
+      "abstract": "Abstract Bureaucratic influence in sustaining public policy on contested issues like climate change remains under-theorized. Bureaucrats may influence both policy durability and flexibility across policymaking stages, especially through interactions with incumbent politicians. Combining insights from policy sciences and bureaucratic politics, we develop a typology of forms of influence bureaucrats may use when interacting with supportive or oppositional politicians and apply this to two cases of contentious carbon pricing policies (Australia, Canada). We find that bureaucrats use subtle and incremental strategies to prioritize long-term policy durability and prevent wholesale policy removal in politically contested contexts, even if this requires accepting lower policy ambition in the short term. Bureaucrats thus moderate policy durability by both defending and adapting different policy …",
+      "authors": [
+        "Jasmin Logg-Scarvell",
+        "James Patterson"
+      ],
+      "publishedAt": "2026-12-21",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1017/s0143814x26101457",
+      "doi": "10.1017/s0143814x26101457",
+      "tagIds": [
+        "environment-climate",
+        "bureaucratic-behavior",
+        "policy-process"
+      ],
+      "tags": [
+        "环境治理与气候政策",
+        "官僚行为与公共服务动机",
+        "政策过程与政策工具"
+      ],
+      "tagScore": {
+        "environment-climate": 4,
+        "bureaucratic-behavior": 1,
+        "policy-process": 1
+      },
+      "summaryZh": "涉及环境治理与气候政策、官僚行为与公共服务动机、政策过程与政策工具",
+      "carriedFrom": "2026-12-23"
+    },
+    {
+      "id": "doi:10.1080/14719037.2026.2781448",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "pmr",
+      "outlet": "Public Management Review",
+      "outletZh": "《公共管理评论（英国）》",
+      "title": "Balancing coercion and flexibility in multi-level policy implementation: assessing evidence clearinghouses as policy tools",
+      "abstract": "",
+      "authors": [
+        "Ariel Maschke",
+        "Lehn Benjamin",
+        "Nicole P. Marwell",
+        "Jennifer E. Mosley",
+        "Mary Kay Gugerty"
+      ],
+      "publishedAt": "2026-12-20",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/14719037.2026.2781448",
+      "doi": "10.1080/14719037.2026.2781448",
+      "tagIds": [
+        "policy-process"
+      ],
+      "tags": [
+        "政策过程与政策工具"
+      ],
+      "tagScore": {
+        "policy-process": 2
+      },
+      "summaryZh": "涉及政策过程与政策工具"
+    },
+    {
+      "id": "doi:10.1080/15309576.2026.2779203",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "ppmr",
+      "outlet": "Public Performance & Management Review",
+      "outletZh": "《公共绩效与管理评论》",
+      "title": "Climate for Gender Inclusion and Proactive Career Behavior Among Female Public Servants: A Multilevel Moderated Mediation Model of Psychological Capital and Public Service Motivation",
+      "abstract": "",
+      "authors": [
+        "Jianglin Ke",
+        "Yufei Zhang",
+        "Xuan Zhou",
+        "Qiongwei Wang",
+        "Lidan Liu"
+      ],
+      "publishedAt": "2026-12-20",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/15309576.2026.2779203",
+      "doi": "10.1080/15309576.2026.2779203",
+      "tagIds": [
+        "bureaucratic-behavior",
+        "public-service-delivery",
+        "policy-process",
+        "environment-climate"
+      ],
+      "tags": [
+        "官僚行为与公共服务动机",
+        "公共服务供给与市场化",
+        "政策过程与政策工具",
+        "环境治理与气候政策"
+      ],
+      "tagScore": {
+        "bureaucratic-behavior": 2,
+        "public-service-delivery": 2,
+        "policy-process": 1,
+        "environment-climate": 1
+      },
+      "summaryZh": "涉及官僚行为与公共服务动机、公共服务供给与市场化、政策过程与政策工具",
+      "carriedFrom": "2026-12-22"
+    },
+    {
+      "id": "doi:10.1080/14719037.2026.2780074",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "pmr",
+      "outlet": "Public Management Review",
+      "outletZh": "《公共管理评论（英国）》",
+      "title": "Advantageous versus disadvantageous distributive injustice and cooperative behaviour in a collective risk dilemma: evidence from a repeated threshold public goods game",
+      "abstract": "",
+      "authors": [
+        "Xuemei Fang",
+        "Enhui Lv",
+        "Liang Cao",
+        "Binbin Peng",
+        "Jiaying He"
+      ],
+      "publishedAt": "2026-12-18",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/14719037.2026.2780074",
+      "doi": "10.1080/14719037.2026.2780074",
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "doi:10.1080/14719037.2026.2781442",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "pmr",
+      "outlet": "Public Management Review",
+      "outletZh": "《公共管理评论（英国）》",
+      "title": "Reproducing bureaucratic formalism: a Q-methodological investigation of bureaucratic subjectivity in China",
+      "abstract": "",
+      "authors": [
+        "Chunyan Ran",
+        "Alex Jingwei He"
+      ],
+      "publishedAt": "2026-12-18",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/14719037.2026.2781442",
+      "doi": "10.1080/14719037.2026.2781442",
+      "tagIds": [
+        "bureaucratic-behavior"
+      ],
+      "tags": [
+        "官僚行为与公共服务动机"
+      ],
+      "tagScore": {
+        "bureaucratic-behavior": 1
+      },
+      "summaryZh": "涉及官僚行为与公共服务动机"
+    },
+    {
+      "id": "doi:10.1080/14719037.2026.2780781",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "pmr",
+      "outlet": "Public Management Review",
+      "outletZh": "《公共管理评论（英国）》",
+      "title": "Reputation repair under fire: response strategies, crisis history, and severity in Chinese local government",
+      "abstract": "",
+      "authors": [
+        "Hongxia Li",
+        "Rongrong Yao",
+        "Sicheng Chen"
+      ],
+      "publishedAt": "2026-12-18",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/14719037.2026.2780781",
+      "doi": "10.1080/14719037.2026.2780781",
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "doi:10.1080/14719037.2026.2778620",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "pmr",
+      "outlet": "Public Management Review",
+      "outletZh": "《公共管理评论（英国）》",
+      "title": "Burden or resource? The effects of inclusive leadership training on public managers’ emotional and cognitive load",
+      "abstract": "",
+      "authors": [
+        "Urszula Lagowska",
+        "Liliane Furtado",
+        "Filipe Sobral",
+        "Gabriela Lotta"
+      ],
+      "publishedAt": "2026-12-17",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/14719037.2026.2778620",
+      "doi": "10.1080/14719037.2026.2778620",
+      "tagIds": [
+        "public-hr"
+      ],
+      "tags": [
+        "公共部门人力资源与人事管理"
+      ],
+      "tagScore": {
+        "public-hr": 2
+      },
+      "summaryZh": "涉及公共部门人力资源与人事管理"
+    },
+    {
+      "id": "doi:10.1080/14719037.2026.2773098",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "pmr",
+      "outlet": "Public Management Review",
+      "outletZh": "《公共管理评论（英国）》",
+      "title": "Administrative capacity, AI oversight, and administrative burden: experimental evidence from Indonesia",
+      "abstract": "",
+      "authors": [
+        "Peng Gao",
+        "Yinfeng Liang"
+      ],
+      "publishedAt": "2026-12-17",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/14719037.2026.2773098",
+      "doi": "10.1080/14719037.2026.2773098",
+      "tagIds": [
+        "regulation-governance",
+        "accountability-corruption",
+        "methodology-frontier"
+      ],
+      "tags": [
+        "监管治理与规制改革",
+        "问责、廉政与反腐败",
+        "研究方法与方法论前沿"
+      ],
+      "tagScore": {
+        "regulation-governance": 1,
+        "accountability-corruption": 1,
+        "methodology-frontier": 1
+      },
+      "summaryZh": "涉及监管治理与规制改革、问责、廉政与反腐败、研究方法与方法论前沿"
+    },
+    {
+      "id": "doi:10.1080/14719037.2026.2778621",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "pmr",
+      "outlet": "Public Management Review",
+      "outletZh": "《公共管理评论（英国）》",
+      "title": "Algorithmic accountability in the development phase of an AI tool: case study of a computer vision policing application",
+      "abstract": "",
+      "authors": [
+        "Martijn Wessels",
+        "Marc Schuilenburg",
+        "René van Swaaningen"
+      ],
+      "publishedAt": "2026-12-17",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/14719037.2026.2778621",
+      "doi": "10.1080/14719037.2026.2778621",
+      "tagIds": [
+        "digital-government",
+        "accountability-corruption"
+      ],
+      "tags": [
+        "数字政府与算法治理",
+        "问责、廉政与反腐败"
+      ],
+      "tagScore": {
+        "digital-government": 1,
+        "accountability-corruption": 1
+      },
+      "summaryZh": "涉及数字政府与算法治理、问责、廉政与反腐败"
+    },
+    {
+      "id": "doi:10.1093/jopart/muag039",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "jpart",
+      "outlet": "Journal of Public Administration Research and Theory",
+      "outletZh": "《公共行政研究与理论杂志》",
+      "title": "Merit and the Tyranny of Friends: Experimental Evidence on Managerial Selection across Three Types of Bureaucracy",
+      "abstract": "Abstract What determines who gets selected for managerial positions in local government? Despite formal merit systems predominating across advanced democracies, micro-level experimental evidence on actual selection behavior at the local level remains scarce. We address this gap with a conjoint survey experiment with 9,381 local civil servants in Spain (Legalistic), Japan (Weberian), and Sweden (Liberal) — three countries representing distinct bureaucratic types in Dahlström and Lapuente's (2022) framework. Results indicate that merit criteria significantly matter for the selection of public managers across all three settings; yet non-merit factors also shape selection outcomes in varied and often counterintuitive ways: political connections increase selection probability in Spain and Japan but reduce it in Sweden; internal connections advantage insiders across all three settings, most st…",
+      "authors": [
+        "Victor Lapuente Gine",
+        "Kohei Suzuki",
+        "Sofia Axelsson"
+      ],
+      "publishedAt": "2026-12-17",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1093/jopart/muag039",
+      "doi": "10.1093/jopart/muag039",
+      "tagIds": [
+        "methodology-frontier",
+        "bureaucratic-behavior"
+      ],
+      "tags": [
+        "研究方法与方法论前沿",
+        "官僚行为与公共服务动机"
+      ],
+      "tagScore": {
+        "methodology-frontier": 4,
+        "bureaucratic-behavior": 1
+      },
+      "summaryZh": "涉及研究方法与方法论前沿、官僚行为与公共服务动机",
+      "carriedFrom": "2026-12-23"
+    },
+    {
+      "id": "doi:10.1080/15309576.2026.2777999",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "ppmr",
+      "outlet": "Public Performance & Management Review",
+      "outletZh": "《公共绩效与管理评论》",
+      "title": "When Does Citizen Participation Matter? Participation Breadth, Elected Official Involvement, and Perceived Influence",
+      "abstract": "",
+      "authors": [
+        "Anne R. Williamson"
+      ],
+      "publishedAt": "2026-12-17",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/15309576.2026.2777999",
+      "doi": "10.1080/15309576.2026.2777999",
+      "tagIds": [
+        "citizen-participation"
+      ],
+      "tags": [
+        "公民参与与共同生产"
+      ],
+      "tagScore": {
+        "citizen-participation": 2
+      },
+      "summaryZh": "涉及公民参与与共同生产",
+      "carriedFrom": "2026-12-22"
+    },
+    {
+      "id": "doi:10.1080/15309576.2026.2779204",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "ppmr",
+      "outlet": "Public Performance & Management Review",
+      "outletZh": "《公共绩效与管理评论》",
+      "title": "Embedded Innovation: A Configurational Analysis of Contextually Grounded Anti-Corruption Strategies",
+      "abstract": "",
+      "authors": [
+        "Sunny L. Yang",
+        "Hanyu Xiao",
+        "Ting Gong"
+      ],
+      "publishedAt": "2026-12-17",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/15309576.2026.2779204",
+      "doi": "10.1080/15309576.2026.2779204",
+      "tagIds": [
+        "accountability-corruption"
+      ],
+      "tags": [
+        "问责、廉政与反腐败"
+      ],
+      "tagScore": {
+        "accountability-corruption": 2
+      },
+      "summaryZh": "涉及问责、廉政与反腐败",
+      "carriedFrom": "2026-12-22"
+    },
+    {
+      "id": "doi:10.1080/15309576.2026.2776262",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "ppmr",
+      "outlet": "Public Performance & Management Review",
+      "outletZh": "《公共绩效与管理评论》",
+      "title": "Leadership Capacity and Civil Servants’ Entrepreneurial Attitudes in Local Governments",
+      "abstract": "",
+      "authors": [
+        "Eunji Oh",
+        "Don S. Lee",
+        "Soonae Park"
+      ],
+      "publishedAt": "2026-12-17",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/15309576.2026.2776262",
+      "doi": "10.1080/15309576.2026.2776262",
+      "tagIds": [
+        "public-hr"
+      ],
+      "tags": [
+        "公共部门人力资源与人事管理"
+      ],
+      "tagScore": {
+        "public-hr": 1
+      },
+      "summaryZh": "涉及公共部门人力资源与人事管理",
+      "carriedFrom": "2026-12-22"
+    },
+    {
+      "id": "doi:10.1080/15309576.2026.2775644",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "ppmr",
+      "outlet": "Public Performance & Management Review",
+      "outletZh": "《公共绩效与管理评论》",
+      "title": "Privacy over convenience: The limited impact of administrative burdens on public attitudes toward government use of personal data",
+      "abstract": "",
+      "authors": [
+        "Amanda Clarke",
+        "Faezeh Ataeizadeh",
+        "Étienne Charbonneau"
+      ],
+      "publishedAt": "2026-12-17",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/15309576.2026.2775644",
+      "doi": "10.1080/15309576.2026.2775644",
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签",
+      "carriedFrom": "2026-12-22"
+    },
+    {
+      "id": "doi:10.1111/gove.70165",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "governance",
+      "outlet": "Governance",
+      "outletZh": "《治理》",
+      "title": "The Politics of Discretion and the Role of Judicial Review in Democratic Governance",
+      "abstract": "ABSTRACT The global rise of populism has raised fundamental questions about delegating power to bureaucrats and politicians and about the control of discretionary power by the judicial branch. Discretion, the authority to make and apply policy within limits set by law, has been extensively studied in political science and public administration literature, particularly in relation to political control and agency drift. Yet little attention has been paid to citizens' preferences over how discretion should be governed, a question that becomes especially salient when the current order is challenged by populist parties. This study examines citizens' preferences for discretionary governance designs across different actors, scope of discretion and judicial review. It shows how the presence of judicial review enhances public support for discretion, and in doing so, indirectly strengthens the pow…",
+      "authors": [
+        "Nir Kosti",
+        "David Levi‐Faur"
+      ],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "month",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/gove.70165",
+      "doi": "10.1111/gove.70165",
+      "tagIds": [
+        "bureaucratic-behavior",
+        "citizen-participation"
+      ],
+      "tags": [
+        "官僚行为与公共服务动机",
+        "公民参与与共同生产"
+      ],
+      "tagScore": {
+        "bureaucratic-behavior": 1,
+        "citizen-participation": 1
+      },
+      "summaryZh": "涉及官僚行为与公共服务动机、公民参与与共同生产",
+      "carriedFrom": "2026-12-20"
+    },
+    {
+      "id": "doi:10.1111/gove.70169",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "governance",
+      "outlet": "Governance",
+      "outletZh": "《治理》",
+      "title": "When Courts Outsource Trust: Privatizing Credible Commitment Through Agencification in China's Judicial Auctions",
+      "abstract": "ABSTRACT This paper traces the trajectory of China's judicial auction system from offline entrusted auctions to online platforms, and examines how local courts have turned to agencification to address transaction risks that digitalization alone could not resolve. Drawing on fieldwork with court personnel, auxiliary agency practitioners, and homebuyers, it traces how overburdened courts, caught between the Supreme People's Court's expanding due diligence mandates and severe resource constraints, devised a workaround: the outsourcing of investigation and risk disclosure to third‐party agencies. This improvized agencification has produced a hybrid governance model in which for‐profit agencies serve simultaneously as agents of the court and paid consultants to bidders, supplying the credible commitment that courts are unable or unwilling to provide. The paper situates this experience within …",
+      "authors": [
+        "Xingyu Qian"
+      ],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "month",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/gove.70169",
+      "doi": "10.1111/gove.70169",
+      "tagIds": [
+        "digital-government",
+        "public-service-delivery"
+      ],
+      "tags": [
+        "数字政府与算法治理",
+        "公共服务供给与市场化"
+      ],
+      "tagScore": {
+        "digital-government": 1,
+        "public-service-delivery": 1
+      },
+      "summaryZh": "涉及数字政府与算法治理、公共服务供给与市场化",
+      "carriedFrom": "2026-12-20"
+    }
+  ]
+}

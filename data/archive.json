@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-24",
+    "generatedAt": "2026-12-24T02:31:17.200Z",
+    "topicLabels": [
+      "数字政府与算法治理",
+      "官僚行为与公共服务动机",
+      "公共部门人力资源与人事管理"
+    ],
+    "topicIds": [
+      "digital-government",
+      "bureaucratic-behavior",
+      "public-hr"
+    ],
+    "entryCount": 44,
+    "sourcesOk": 5,
+    "sourcesTotal": 15,
+    "ok": true
+  },
+  {
     "date": "2026-12-23",
     "generatedAt": "2026-12-23T02:14:37.803Z",
     "topicLabels": [

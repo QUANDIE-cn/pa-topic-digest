@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-28",
+    "generatedAt": "2026-12-28T02:05:54.057Z",
+    "topicLabels": [
+      "官僚行为与公共服务动机",
+      "数字政府与算法治理",
+      "公民参与与共同生产"
+    ],
+    "topicIds": [
+      "bureaucratic-behavior",
+      "digital-government",
+      "citizen-participation"
+    ],
+    "entryCount": 34,
+    "sourcesOk": 7,
+    "sourcesTotal": 15,
+    "ok": true
+  },
+  {
     "date": "2026-12-27",
     "generatedAt": "2026-12-27T01:27:06.226Z",
     "topicLabels": [

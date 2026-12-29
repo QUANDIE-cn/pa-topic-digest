@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-28T02:05:54.057Z",
-  "lastRunDate": "2026-12-28",
+  "lastRunAt": "2026-12-29T04:12:26.965Z",
+  "lastRunDate": "2026-12-29",
   "lastRunOk": false,
   "windowDays": 7,
   "sourceStatus": [
@@ -10,18 +10,15 @@
       "type": "journal",
       "ok": true,
       "count": 4,
-      "ms": 18078
+      "ms": 6109
     },
     {
       "id": "jpart",
       "name": "Journal of Public Administration Research and Theory",
       "type": "journal",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 429",
-      "ms": 4372,
-      "carriedFrom": "2026-12-27",
-      "carriedCount": 2
+      "ok": true,
+      "count": 2,
+      "ms": 8932
     },
     {
       "id": "governance",
@@ -29,7 +26,7 @@
       "type": "journal",
       "ok": true,
       "count": 18,
-      "ms": 14255
+      "ms": 10546
     },
     {
       "id": "pmr",
@@ -37,7 +34,7 @@
       "type": "journal",
       "ok": true,
       "count": 1,
-      "ms": 10131
+      "ms": 2672
     },
     {
       "id": "public-administration",
@@ -46,7 +43,7 @@
       "ok": false,
       "count": 0,
       "error": "HTTP 429",
-      "ms": 4246
+      "ms": 4253
     },
     {
       "id": "ipmj",
@@ -54,35 +51,32 @@
       "type": "journal",
       "ok": true,
       "count": 20,
-      "ms": 33847
+      "ms": 11076
     },
     {
       "id": "policy-politics",
       "name": "Policy & Politics",
       "type": "journal",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 429",
-      "ms": 4227
+      "ok": true,
+      "count": 20,
+      "ms": 11272
     },
     {
       "id": "ppmr",
       "name": "Public Performance & Management Review",
       "type": "journal",
-      "ok": true,
-      "count": 20,
-      "ms": 40512
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429",
+      "ms": 4297
     },
     {
       "id": "jpp",
       "name": "Journal of Public Policy",
       "type": "journal",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 429",
-      "ms": 4228,
-      "carriedFrom": "2026-12-27",
-      "carriedCount": 1
+      "ok": true,
+      "count": 1,
+      "ms": 4859
     },
     {
       "id": "cnki-zxgl",
@@ -91,7 +85,7 @@
       "ok": false,
       "count": 0,
       "error": "fetch failed",
-      "ms": 2948
+      "ms": 3309
     },
     {
       "id": "cnki-gggl",
@@ -100,7 +94,7 @@
       "ok": false,
       "count": 0,
       "error": "fetch failed",
-      "ms": 2389
+      "ms": 2657
     },
     {
       "id": "cnki-ggxz",
@@ -109,7 +103,7 @@
       "ok": false,
       "count": 0,
       "error": "fetch failed",
-      "ms": 2503
+      "ms": 2359
     },
     {
       "id": "cnki-xzgl",
@@ -118,15 +112,15 @@
       "ok": false,
       "count": 0,
       "error": "fetch failed",
-      "ms": 2489
+      "ms": 2501
     },
     {
       "id": "cssn-bwyc",
       "name": "中国社会科学网 · 学术观察（本网原创）",
       "type": "news",
       "ok": true,
-      "count": 24,
-      "ms": 1436
+      "count": 23,
+      "ms": 2450
     },
     {
       "id": "gov-policy",
@@ -134,29 +128,24 @@
       "type": "policy",
       "ok": true,
       "count": 40,
-      "ms": 1549
+      "ms": 1101
     }
   ],
   "stats": {
     "entries": 34,
     "topics": 3,
-    "journals": 5,
-    "sourcesOk": 7,
+    "journals": 7,
+    "sourcesOk": 9,
     "sourcesTotal": 15
   },
-  "durationMs": 54878,
+  "durationMs": 20635,
   "failedSources": [
-    "Journal of Public Administration Research and Theory",
     "Public Administration",
-    "Policy & Politics",
-    "Journal of Public Policy",
+    "Public Performance & Management Review",
     "中国行政管理",
     "公共管理学报",
     "公共行政评论",
     "行政管理改革"
   ],
-  "reusedSources": [
-    "Journal of Public Administration Research and Theory",
-    "Journal of Public Policy"
-  ]
+  "reusedSources": []
 }

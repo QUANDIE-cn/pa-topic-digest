@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-30",
+    "generatedAt": "2026-12-30T02:39:48.847Z",
+    "topicLabels": [
+      "数字政府与算法治理",
+      "环境治理与气候政策",
+      "官僚行为与公共服务动机"
+    ],
+    "topicIds": [
+      "digital-government",
+      "environment-climate",
+      "bureaucratic-behavior"
+    ],
+    "entryCount": 34,
+    "sourcesOk": 8,
+    "sourcesTotal": 15,
+    "ok": true
+  },
+  {
     "date": "2026-12-29",
     "generatedAt": "2026-12-29T04:12:26.965Z",
     "topicLabels": [

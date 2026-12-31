@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-31",
+    "generatedAt": "2026-12-31T02:34:47.031Z",
+    "topicLabels": [
+      "数字政府与算法治理",
+      "绩效管理与政府效能",
+      "环境治理与气候政策"
+    ],
+    "topicIds": [
+      "digital-government",
+      "performance-management",
+      "environment-climate"
+    ],
+    "entryCount": 32,
+    "sourcesOk": 9,
+    "sourcesTotal": 15,
+    "ok": true
+  },
+  {
     "date": "2026-12-30",
     "generatedAt": "2026-12-30T02:39:48.847Z",
     "topicLabels": [

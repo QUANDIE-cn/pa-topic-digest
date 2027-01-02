@@ -1,0 +1,1163 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T02:40:17.446Z",
+  "windowDays": 7,
+  "windows": {
+    "international": 7,
+    "cnki": 45
+  },
+  "rangeFrom": "2026-12-26",
+  "stats": {
+    "entries": 33,
+    "topics": 3,
+    "journals": 8,
+    "sourcesOk": 10,
+    "sourcesTotal": 15
+  },
+  "topics": [
+    {
+      "id": "environment-climate",
+      "label": "环境治理与气候政策",
+      "summary": "环境监管、气候治理、双碳目标与地方环境执法研究。",
+      "kind": "最新",
+      "hotScore": 2.59,
+      "entryCount": 3,
+      "recent3Count": 3,
+      "outletCount": 2,
+      "typeBreakdown": {
+        "journal": 0,
+        "cnjournal": 0,
+        "news": 2,
+        "policy": 1
+      },
+      "outlets": [
+        {
+          "name": "中国社会科学网 · 学术观察",
+          "count": 2
+        },
+        {
+          "name": "中国政府网 · 政策文件库",
+          "count": 1
+        }
+      ],
+      "whyHot": "近 7 天共命中 3 条，覆盖 2 个来源（国际顶刊 0 篇 / 中文动态 2 条 / 政策文件 1 条），其中 3 条发布于近 3 天。",
+      "entries": [
+        {
+          "id": "cssn:20261231_mj9ram",
+          "lang": "zh",
+          "sourceType": "news",
+          "sourceId": "cssn-bwyc",
+          "outlet": "中国社会科学网",
+          "outletZh": "中国社会科学网 · 学术观察",
+          "title": "“无为”与“不害”之间：中印生态实践哲学的比较理路",
+          "abstract": "",
+          "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+          "authors": [],
+          "publishedAt": "2026-12-31",
+          "datePrecision": "day",
+          "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6087976.shtml",
+          "doi": null,
+          "tagIds": [
+            "environment-climate"
+          ],
+          "tags": [
+            "环境治理与气候政策"
+          ],
+          "tagScore": {
+            "environment-climate": 1.5
+          },
+          "summaryZh": "涉及环境治理与气候政策"
+        },
+        {
+          "id": "gov:27126903",
+          "lang": "zh",
+          "sourceType": "policy",
+          "sourceId": "gov-policy",
+          "outlet": "中国政府网",
+          "outletZh": "中国政府网 · 政策文件库",
+          "title": "国务院办公厅关于开展第三次全国污染源普查的通知",
+          "abstract": "国务院办公厅关于开展 第三次全国污染源普查的通知 国办发〔2026〕36号 各省、自治区、直辖市人民政府，国务院各部委、各直属机构： 根据《中华人民共和国生态环境法典》和《全国污染源普查条例》规定，国...",
+          "summary": "国务院办公厅关于开展 第三次全国污染源普查的通知 国办发〔2026〕36号 各省、自治区、直辖市人民政府，国务院各部委、各直属机构： 根据《中华人民共和国生态环境法典》和《全国污染源普查条例》规定，国...",
+          "docNumber": "国办发〔2026〕36号",
+          "org": "国务院办公厅",
+          "category": "城乡建设、环境保护\\环境监测、保护与治理",
+          "authors": [],
+          "publishedAt": "2026-12-31",
+          "datePrecision": "day",
+          "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7090196.htm",
+          "doi": null,
+          "tagIds": [
+            "environment-climate"
+          ],
+          "tags": [
+            "环境治理与气候政策"
+          ],
+          "tagScore": {
+            "environment-climate": 3
+          },
+          "summaryZh": "涉及环境治理与气候政策"
+        },
+        {
+          "id": "cssn:20261231_c1trdh",
+          "lang": "zh",
+          "sourceType": "news",
+          "sourceId": "cssn-bwyc",
+          "outlet": "中国社会科学网",
+          "outletZh": "中国社会科学网 · 学术观察",
+          "title": "中国生态哲学助力气候正义重构",
+          "abstract": "",
+          "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+          "authors": [],
+          "publishedAt": "2026-12-31",
+          "datePrecision": "day",
+          "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6087975.shtml",
+          "doi": null,
+          "tagIds": [
+            "environment-climate"
+          ],
+          "tags": [
+            "环境治理与气候政策"
+          ],
+          "tagScore": {
+            "environment-climate": 3
+          },
+          "summaryZh": "涉及环境治理与气候政策"
+        }
+      ],
+      "ideas": [
+        {
+          "title": "环境执法的弹性尺度与合规行为",
+          "theory": "回应性规制 × 合规动机",
+          "method": "行政数据 + 企业调查",
+          "data": "环境行政处罚记录与企业配合情况"
+        },
+        {
+          "title": "公众环境诉求如何进入政策议程",
+          "theory": "议程设置 × 环境正义",
+          "method": "文本挖掘 + 面板回归",
+          "data": "环保投诉平台语料与地方政策产出"
+        },
+        {
+          "title": "环境监测数据质量与地方激励扭曲",
+          "theory": "委托代理 × 多任务激励",
+          "method": "断点回归（监测站国控/省控边界）",
+          "data": "空气质量监测站数据与站点属性"
+        }
+      ]
+    },
+    {
+      "id": "digital-government",
+      "label": "数字政府与算法治理",
+      "summary": "政府数字化转型、数据要素流通、人工智能与算法决策进入公务流程后的组织与问责问题。",
+      "kind": "最新",
+      "hotScore": 2.52,
+      "entryCount": 3,
+      "recent3Count": 2,
+      "outletCount": 3,
+      "typeBreakdown": {
+        "journal": 2,
+        "cnjournal": 0,
+        "news": 1,
+        "policy": 0
+      },
+      "outlets": [
+        {
+          "name": "《公共管理评论（英国）》",
+          "count": 1
+        },
+        {
+          "name": "中国社会科学网 · 学术观察",
+          "count": 1
+        },
+        {
+          "name": "《治理》",
+          "count": 1
+        }
+      ],
+      "whyHot": "近 7 天共命中 3 条，覆盖 3 个来源（国际顶刊 2 篇 / 中文动态 1 条 / 政策文件 0 条），其中 2 条发布于近 3 天。",
+      "entries": [
+        {
+          "id": "doi:10.1080/14719037.2026.2784878",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "pmr",
+          "outlet": "Public Management Review",
+          "outletZh": "《公共管理评论（英国）》",
+          "title": "Informal governance in public sector digital transformation. How everyday practices reconfigure strategic direction",
+          "abstract": "",
+          "authors": [
+            "Alessandra Ricciardelli",
+            "Lucio Todisco",
+            "Lorenzo Mercurio"
+          ],
+          "publishedAt": "2027-01-01",
+          "datePrecision": "day",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1080/14719037.2026.2784878",
+          "doi": "10.1080/14719037.2026.2784878",
+          "tagIds": [
+            "digital-government"
+          ],
+          "tags": [
+            "数字政府与算法治理"
+          ],
+          "tagScore": {
+            "digital-government": 3
+          },
+          "summaryZh": "涉及数字政府与算法治理"
+        },
+        {
+          "id": "cssn:20261231_1u3l85a",
+          "lang": "zh",
+          "sourceType": "news",
+          "sourceId": "cssn-bwyc",
+          "outlet": "中国社会科学网",
+          "outletZh": "中国社会科学网 · 学术观察",
+          "title": "人工智能或将重塑论辩研究范式",
+          "abstract": "",
+          "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+          "authors": [],
+          "publishedAt": "2026-12-31",
+          "datePrecision": "day",
+          "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6087982.shtml",
+          "doi": null,
+          "tagIds": [
+            "digital-government"
+          ],
+          "tags": [
+            "数字政府与算法治理"
+          ],
+          "tagScore": {
+            "digital-government": 1.5
+          },
+          "summaryZh": "涉及数字政府与算法治理"
+        },
+        {
+          "id": "doi:10.1111/gove.70169",
+          "lang": "en",
+          "sourceType": "journal",
+          "sourceId": "governance",
+          "outlet": "Governance",
+          "outletZh": "《治理》",
+          "title": "When Courts Outsource Trust: Privatizing Credible Commitment Through Agencification in China's Judicial Auctions",
+          "abstract": "ABSTRACT This paper traces the trajectory of China's judicial auction system from offline entrusted auctions to online platforms, and examines how local courts have turned to agencification to address transaction risks that digitalization alone could not resolve. Drawing on fieldwork with court personnel, auxiliary agency practitioners, and homebuyers, it traces how overburdened courts, caught between the Supreme People's Court's expanding due diligence mandates and severe resource constraints, devised a workaround: the outsourcing of investigation and risk disclosure to third‐party agencies. This improvized agencification has produced a hybrid governance model in which for‐profit agencies serve simultaneously as agents of the court and paid consultants to bidders, supplying the credible commitment that courts are unable or unwilling to provide. The paper situates this experience within …",
+          "authors": [
+            "Xingyu Qian"
+          ],
+          "publishedAt": "2026-12-01",
+          "datePrecision": "month",
+          "windowDays": 7,
+          "url": "https://doi.org/10.1111/gove.70169",
+          "doi": "10.1111/gove.70169",
+          "tagIds": [
+            "digital-government",
+            "public-service-delivery"
+          ],
+          "tags": [
+            "数字政府与算法治理",
+            "公共服务供给与市场化"
+          ],
+          "tagScore": {
+            "digital-government": 1,
+            "public-service-delivery": 1
+          },
+          "summaryZh": "涉及数字政府与算法治理、公共服务供给与市场化"
+        }
+      ],
+      "ideas": [
+        {
+          "title": "数据要素跨部门共享的组织阻力来源",
+          "theory": "组织边界理论 × 资源依赖",
+          "method": "社会网络分析 + 跨部门访谈",
+          "data": "省级数据共享交换平台的部门接入记录与权限配置"
+        },
+        {
+          "title": "大模型进入公文流程后的裁量权重新分配",
+          "theory": "街头官僚理论 × 技术执行／社会物质性",
+          "method": "多案例过程追踪 + 一线人员访谈",
+          "data": "选取2~3个已部署智能写作／智能审批的地市，跟踪公文起草到签发全流程的权限变化"
+        },
+        {
+          "title": "算法辅助决策的问责空白如何被填补",
+          "theory": "问责理论 × 算法问责与可解释性",
+          "method": "文本与制度分析 + 深度访谈",
+          "data": "地方政府算法应用管理办法、采购合同文本、供应商技术文档"
+        }
+      ]
+    },
+    {
+      "id": "performance-management",
+      "label": "绩效管理与政府效能",
+      "summary": "目标考核、绩效测量、指标异化与政府效能的因果识别。",
+      "kind": "最新",
+      "hotScore": 1.63,
+      "entryCount": 2,
+      "recent3Count": 2,
+      "outletCount": 1,
+      "typeBreakdown": {
+        "journal": 0,
+        "cnjournal": 0,
+        "news": 2,
+        "policy": 0
+      },
+      "outlets": [
+        {
+          "name": "中国社会科学网 · 学术观察",
+          "count": 2
+        }
+      ],
+      "whyHot": "近 7 天共命中 2 条，覆盖 1 个来源（国际顶刊 0 篇 / 中文动态 2 条 / 政策文件 0 条），其中 2 条发布于近 3 天。",
+      "entries": [
+        {
+          "id": "cssn:20261231_9msbt4",
+          "lang": "zh",
+          "sourceType": "news",
+          "sourceId": "cssn-bwyc",
+          "outlet": "中国社会科学网",
+          "outletZh": "中国社会科学网 · 学术观察",
+          "title": "提升区域国别研究服务效能",
+          "abstract": "",
+          "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+          "authors": [],
+          "publishedAt": "2026-12-31",
+          "datePrecision": "day",
+          "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6087981.shtml",
+          "doi": null,
+          "tagIds": [
+            "performance-management"
+          ],
+          "tags": [
+            "绩效管理与政府效能"
+          ],
+          "tagScore": {
+            "performance-management": 1.5
+          },
+          "summaryZh": "涉及绩效管理与政府效能"
+        },
+        {
+          "id": "cssn:20261231_s4jb0o",
+          "lang": "zh",
+          "sourceType": "news",
+          "sourceId": "cssn-bwyc",
+          "outlet": "中国社会科学网",
+          "outletZh": "中国社会科学网 · 学术观察",
+          "title": "让评估跑在风险之前",
+          "abstract": "",
+          "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+          "authors": [],
+          "publishedAt": "2026-12-31",
+          "datePrecision": "day",
+          "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6087979.shtml",
+          "doi": null,
+          "tagIds": [
+            "performance-management"
+          ],
+          "tags": [
+            "绩效管理与政府效能"
+          ],
+          "tagScore": {
+            "performance-management": 1.5
+          },
+          "summaryZh": "涉及绩效管理与政府效能"
+        }
+      ],
+      "ideas": [
+        {
+          "title": "绩效信息公开是否真正改善公共服务",
+          "theory": "信息不对称 × 公众问责",
+          "method": "准实验（公开批次差异）+ 满意度数据",
+          "data": "分批公开绩效信息的部门服务评价数据"
+        },
+        {
+          "title": "绩效压力与形式主义之间的非线性关系",
+          "theory": "压力—应对理论",
+          "method": "门槛回归／断点分析",
+          "data": "市级绩效考核数据与形式主义整治通报"
+        },
+        {
+          "title": "第三方评估机构的独立性对评估结果的影响",
+          "theory": "委托代理 × 专业主义",
+          "method": "文本比对 + 供应商追踪",
+          "data": "政府采购第三方评估项目库与评估报告文本"
+        }
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "doi:10.1080/14719037.2026.2784878",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "pmr",
+      "outlet": "Public Management Review",
+      "outletZh": "《公共管理评论（英国）》",
+      "title": "Informal governance in public sector digital transformation. How everyday practices reconfigure strategic direction",
+      "abstract": "",
+      "authors": [
+        "Alessandra Ricciardelli",
+        "Lucio Todisco",
+        "Lorenzo Mercurio"
+      ],
+      "publishedAt": "2027-01-01",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/14719037.2026.2784878",
+      "doi": "10.1080/14719037.2026.2784878",
+      "tagIds": [
+        "digital-government"
+      ],
+      "tags": [
+        "数字政府与算法治理"
+      ],
+      "tagScore": {
+        "digital-government": 3
+      },
+      "summaryZh": "涉及数字政府与算法治理"
+    },
+    {
+      "id": "cssn:20270101_wusv6r",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "中国社会科学院学术期刊集群新投审稿平台分批上线试运行",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2027-01-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202701/t20270101_6088298.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20270101_1k04uor",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "中国社会科学院建院50周年专题网站正式上线",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2027-01-01",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202701/t20270101_6088265.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261231_1so33ha",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "我们一起走过的2026",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-31",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6088257.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261231_13p8ooa",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "中国社会科学院召开2026年度党建工作领导小组暨党风廉政建设领导小组专题会",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-31",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6088247.shtml",
+      "doi": null,
+      "tagIds": [
+        "accountability-corruption"
+      ],
+      "tags": [
+        "问责、廉政与反腐败"
+      ],
+      "tagScore": {
+        "accountability-corruption": 1.5
+      },
+      "summaryZh": "涉及问责、廉政与反腐败"
+    },
+    {
+      "id": "cssn:20261231_1vijso6",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "北京市政治学行政学学会第七届第一次会员大会暨第38届学术年会举行",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-31",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6088213.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261231_1nvuknc",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "中国社会科学院新闻与传播研究所学习贯彻党的二十届五中全会精神宣讲报告会举行",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-31",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6088202.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261231_1zlwcq",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "“手搓信”走红北京展览：一场跨越千年的对话",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-31",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6088200.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261231_1e0973v",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "聚焦北极治理与区域国别研究",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-31",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6088198.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261231_rk9txd",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "在经典的延长线上发现当代问题，锻造经济学中国学派",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-31",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6088194.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261231_11nabjy",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "中国经济：用“数字”说话（五）",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-31",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6088106.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261231_d94125",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "自信自强、推动中国学术高质量发展",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-31",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6088091.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261231_10tut2j",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "“冷门绝学”传承首重人才培养",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-31",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6088090.shtml",
+      "doi": null,
+      "tagIds": [
+        "public-hr"
+      ],
+      "tags": [
+        "公共部门人力资源与人事管理"
+      ],
+      "tagScore": {
+        "public-hr": 1.5
+      },
+      "summaryZh": "涉及公共部门人力资源与人事管理"
+    },
+    {
+      "id": "cssn:20261231_19v3aie",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "推动经济持续向新向优向好发展",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-31",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6088032.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261231_117xsf4",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "推动中餐文化活态传承",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-31",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6087983.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261231_9msbt4",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "提升区域国别研究服务效能",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-31",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6087981.shtml",
+      "doi": null,
+      "tagIds": [
+        "performance-management"
+      ],
+      "tags": [
+        "绩效管理与政府效能"
+      ],
+      "tagScore": {
+        "performance-management": 1.5
+      },
+      "summaryZh": "涉及绩效管理与政府效能"
+    },
+    {
+      "id": "cssn:20261231_1u3l85a",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "人工智能或将重塑论辩研究范式",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-31",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6087982.shtml",
+      "doi": null,
+      "tagIds": [
+        "digital-government"
+      ],
+      "tags": [
+        "数字政府与算法治理"
+      ],
+      "tagScore": {
+        "digital-government": 1.5
+      },
+      "summaryZh": "涉及数字政府与算法治理"
+    },
+    {
+      "id": "cssn:20261231_s4jb0o",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "让评估跑在风险之前",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-31",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6087979.shtml",
+      "doi": null,
+      "tagIds": [
+        "performance-management"
+      ],
+      "tags": [
+        "绩效管理与政府效能"
+      ],
+      "tagScore": {
+        "performance-management": 1.5
+      },
+      "summaryZh": "涉及绩效管理与政府效能"
+    },
+    {
+      "id": "cssn:20261231_1dpwpmg",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "智能时代的劳动资料变革与劳动者发展",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-31",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6087978.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261231_1gmj4i3",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "AI浪潮下，中国工厂正在发生什么？",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-31",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6087977.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261231_mj9ram",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "“无为”与“不害”之间：中印生态实践哲学的比较理路",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-31",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6087976.shtml",
+      "doi": null,
+      "tagIds": [
+        "environment-climate"
+      ],
+      "tags": [
+        "环境治理与气候政策"
+      ],
+      "tagScore": {
+        "environment-climate": 1.5
+      },
+      "summaryZh": "涉及环境治理与气候政策"
+    },
+    {
+      "id": "cssn:20261231_c1trdh",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "中国生态哲学助力气候正义重构",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-31",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261231_6087975.shtml",
+      "doi": null,
+      "tagIds": [
+        "environment-climate"
+      ],
+      "tags": [
+        "环境治理与气候政策"
+      ],
+      "tagScore": {
+        "environment-climate": 3
+      },
+      "summaryZh": "涉及环境治理与气候政策"
+    },
+    {
+      "id": "gov:27126917",
+      "lang": "zh",
+      "sourceType": "policy",
+      "sourceId": "gov-policy",
+      "outlet": "中国政府网",
+      "outletZh": "中国政府网 · 政策文件库",
+      "title": "国务院关于修改和废止部分行政法规的决定",
+      "abstract": "中华人民共和国国务院令 第854号 《国务院关于修改和废止部分行政法规的决定》已经2026年12月11日国务院第103次常务会议通过，现予公布，自公布之日起施行。 总理 李强 20...",
+      "summary": "中华人民共和国国务院令 第854号 《国务院关于修改和废止部分行政法规的决定》已经2026年12月11日国务院第103次常务会议通过，现予公布，自公布之日起施行。 总理 李强 20...",
+      "docNumber": "国令第854号",
+      "org": "国务院",
+      "category": "公安、安全、司法\\司法",
+      "authors": [],
+      "publishedAt": "2026-12-31",
+      "datePrecision": "day",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7090198.htm",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "gov:27126903",
+      "lang": "zh",
+      "sourceType": "policy",
+      "sourceId": "gov-policy",
+      "outlet": "中国政府网",
+      "outletZh": "中国政府网 · 政策文件库",
+      "title": "国务院办公厅关于开展第三次全国污染源普查的通知",
+      "abstract": "国务院办公厅关于开展 第三次全国污染源普查的通知 国办发〔2026〕36号 各省、自治区、直辖市人民政府，国务院各部委、各直属机构： 根据《中华人民共和国生态环境法典》和《全国污染源普查条例》规定，国...",
+      "summary": "国务院办公厅关于开展 第三次全国污染源普查的通知 国办发〔2026〕36号 各省、自治区、直辖市人民政府，国务院各部委、各直属机构： 根据《中华人民共和国生态环境法典》和《全国污染源普查条例》规定，国...",
+      "docNumber": "国办发〔2026〕36号",
+      "org": "国务院办公厅",
+      "category": "城乡建设、环境保护\\环境监测、保护与治理",
+      "authors": [],
+      "publishedAt": "2026-12-31",
+      "datePrecision": "day",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7090196.htm",
+      "doi": null,
+      "tagIds": [
+        "environment-climate"
+      ],
+      "tags": [
+        "环境治理与气候政策"
+      ],
+      "tagScore": {
+        "environment-climate": 3
+      },
+      "summaryZh": "涉及环境治理与气候政策"
+    },
+    {
+      "id": "doi:10.1080/15309576.2026.2785956",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "ppmr",
+      "outlet": "Public Performance & Management Review",
+      "outletZh": "《公共绩效与管理评论》",
+      "title": "Managing Public Blame in a Policy Crisis: Unpacking the Role of Contracting and Managerial Action",
+      "abstract": "",
+      "authors": [
+        "Anita Dhillon"
+      ],
+      "publishedAt": "2026-12-30",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1080/15309576.2026.2785956",
+      "doi": "10.1080/15309576.2026.2785956",
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "cssn:20261230_pxrpu",
+      "lang": "zh",
+      "sourceType": "news",
+      "sourceId": "cssn-bwyc",
+      "outlet": "中国社会科学网",
+      "outletZh": "中国社会科学网 · 学术观察",
+      "title": "2027年的中国与世界",
+      "abstract": "",
+      "summary": "中国社会科学网学术观察（本网原创），聚焦学界动态、会议与学术议题。",
+      "authors": [],
+      "publishedAt": "2026-12-30",
+      "datePrecision": "day",
+      "url": "https://www.cssn.cn/skgz/bwyc/202612/t20261230_6087915.shtml",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "gov:27121249",
+      "lang": "zh",
+      "sourceType": "policy",
+      "sourceId": "gov-policy",
+      "outlet": "中国政府网",
+      "outletZh": "中国政府网 · 政策文件库",
+      "title": "中华人民共和国反间谍法实施条例",
+      "abstract": "中华人民共和国国务院令 第855号 《中华人民共和国反间谍法实施条例》已经2026年12月11日国务院第103次常务会议通过，现予公布，自2027年2月1日起施行。 总理 李强 ...",
+      "summary": "中华人民共和国国务院令 第855号 《中华人民共和国反间谍法实施条例》已经2026年12月11日国务院第103次常务会议通过，现予公布，自2027年2月1日起施行。 总理 李强 ...",
+      "docNumber": "国令第855号",
+      "org": "国务院",
+      "category": "公安、安全、司法\\国家安全",
+      "authors": [],
+      "publishedAt": "2026-12-30",
+      "datePrecision": "day",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7090051.htm",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "gov:27120925",
+      "lang": "zh",
+      "sourceType": "policy",
+      "sourceId": "gov-policy",
+      "outlet": "中国政府网",
+      "outletZh": "中国政府网 · 政策文件库",
+      "title": "国务院办公厅关于同意《广州南沙深化粤港澳全面合作发展规划》的函",
+      "abstract": "国务院办公厅关于同意《广州南沙 深化粤港澳全面合作发展规划》的函 国办函〔2026〕100号 广东省人民政府、国家发展改革委： 你们关于广州南沙发展规划的请示收悉。经国务院批准，现函复如下： 一、国务...",
+      "summary": "国务院办公厅关于同意《广州南沙 深化粤港澳全面合作发展规划》的函 国办函〔2026〕100号 广东省人民政府、国家发展改革委： 你们关于广州南沙发展规划的请示收悉。经国务院批准，现函复如下： 一、国务...",
+      "docNumber": "国办函〔2026〕100号",
+      "org": "国务院办公厅",
+      "category": "国民经济管理、国有资产监管\\宏观经济",
+      "authors": [],
+      "publishedAt": "2026-12-30",
+      "datePrecision": "day",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7090038.htm",
+      "doi": null,
+      "tagIds": [
+        "regulation-governance"
+      ],
+      "tags": [
+        "监管治理与规制改革"
+      ],
+      "tagScore": {
+        "regulation-governance": 1.5
+      },
+      "summaryZh": "涉及监管治理与规制改革"
+    },
+    {
+      "id": "gov:27120545",
+      "lang": "zh",
+      "sourceType": "policy",
+      "sourceId": "gov-policy",
+      "outlet": "中国政府网",
+      "outletZh": "中国政府网 · 政策文件库",
+      "title": "国务院关于做好自由贸易试验区第八批改革试点经验复制推广工作的通知",
+      "abstract": "国务院关于做好自由贸易试验区第八批 改革试点经验复制推广工作的通知 国函〔2026〕130号 各省、自治区、直辖市人民政府，国务院各部委、各直属机构： 建设自由贸易试验区（以下简称自贸试验区）是党中央...",
+      "summary": "国务院关于做好自由贸易试验区第八批 改革试点经验复制推广工作的通知 国函〔2026〕130号 各省、自治区、直辖市人民政府，国务院各部委、各直属机构： 建设自由贸易试验区（以下简称自贸试验区）是党中央...",
+      "docNumber": "国函〔2026〕130号",
+      "org": "国务院",
+      "category": "商贸、海关、旅游\\对外经贸合作",
+      "authors": [],
+      "publishedAt": "2026-12-30",
+      "datePrecision": "day",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7090029.htm",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "doi:10.1017/s0143814x26101445",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "jpp",
+      "outlet": "Journal of Public Policy",
+      "outletZh": "《公共政策杂志》",
+      "title": "Feasibility as responsibility allocation: translation blockage, implementation neutralization, and conscious irresponsibility",
+      "abstract": "Abstract Institutional continuity persists under acknowledged necessity – when structural change is recognized as both morally required and practically unavoidable – because necessity claims are rarely converted into enforceable duty assignments. This article locates that bottleneck at the responsibility junction and develops a two-level framework for diagnosing it. Translation blockage occurs where acknowledgement fails to produce identifiable duty-bearers and binding standards; implementation neutralization occurs where assigned obligations are rendered non-consequential through design choices that widen discretion, inflate exemptions, and weaken monitoring-consequence coupling. The two failure modes are coupled by conscious irresponsibility: a stable institutional pattern in which necessity is publicly affirmed while responsibility is either blocked from becoming binding or stripped o…",
+      "authors": [
+        "Marco Grasso"
+      ],
+      "publishedAt": "2026-12-28",
+      "datePrecision": "day",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1017/s0143814x26101445",
+      "doi": "10.1017/s0143814x26101445",
+      "tagIds": [
+        "bureaucratic-behavior"
+      ],
+      "tags": [
+        "官僚行为与公共服务动机"
+      ],
+      "tagScore": {
+        "bureaucratic-behavior": 1
+      },
+      "summaryZh": "涉及官僚行为与公共服务动机"
+    },
+    {
+      "id": "gov:27111400",
+      "lang": "zh",
+      "sourceType": "policy",
+      "sourceId": "gov-policy",
+      "outlet": "中国政府网",
+      "outletZh": "中国政府网 · 政策文件库",
+      "title": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
+      "abstract": "国务院办公厅关于印发《全民科学素质行动 规划纲要实施方案》的通知 国办发〔2026〕34号 各省、自治区、直辖市人民政府，国务院各部委、各直属机构： 《全民科学素质行动规划纲要实施方案》已经国务院同意...",
+      "summary": "国务院办公厅关于印发《全民科学素质行动 规划纲要实施方案》的通知 国办发〔2026〕34号 各省、自治区、直辖市人民政府，国务院各部委、各直属机构： 《全民科学素质行动规划纲要实施方案》已经国务院同意...",
+      "docNumber": "国办发〔2026〕34号",
+      "org": "国务院办公厅",
+      "category": "科技、教育\\科技",
+      "authors": [],
+      "publishedAt": "2026-12-28",
+      "datePrecision": "day",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089831.htm",
+      "doi": null,
+      "tagIds": [],
+      "tags": [],
+      "tagScore": {},
+      "summaryZh": "暂未匹配到既有议题标签"
+    },
+    {
+      "id": "doi:10.1111/gove.70165",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "governance",
+      "outlet": "Governance",
+      "outletZh": "《治理》",
+      "title": "The Politics of Discretion and the Role of Judicial Review in Democratic Governance",
+      "abstract": "ABSTRACT The global rise of populism has raised fundamental questions about delegating power to bureaucrats and politicians and about the control of discretionary power by the judicial branch. Discretion, the authority to make and apply policy within limits set by law, has been extensively studied in political science and public administration literature, particularly in relation to political control and agency drift. Yet little attention has been paid to citizens' preferences over how discretion should be governed, a question that becomes especially salient when the current order is challenged by populist parties. This study examines citizens' preferences for discretionary governance designs across different actors, scope of discretion and judicial review. It shows how the presence of judicial review enhances public support for discretion, and in doing so, indirectly strengthens the pow…",
+      "authors": [
+        "Nir Kosti",
+        "David Levi‐Faur"
+      ],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "month",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/gove.70165",
+      "doi": "10.1111/gove.70165",
+      "tagIds": [
+        "bureaucratic-behavior",
+        "citizen-participation"
+      ],
+      "tags": [
+        "官僚行为与公共服务动机",
+        "公民参与与共同生产"
+      ],
+      "tagScore": {
+        "bureaucratic-behavior": 1,
+        "citizen-participation": 1
+      },
+      "summaryZh": "涉及官僚行为与公共服务动机、公民参与与共同生产"
+    },
+    {
+      "id": "doi:10.1111/gove.70169",
+      "lang": "en",
+      "sourceType": "journal",
+      "sourceId": "governance",
+      "outlet": "Governance",
+      "outletZh": "《治理》",
+      "title": "When Courts Outsource Trust: Privatizing Credible Commitment Through Agencification in China's Judicial Auctions",
+      "abstract": "ABSTRACT This paper traces the trajectory of China's judicial auction system from offline entrusted auctions to online platforms, and examines how local courts have turned to agencification to address transaction risks that digitalization alone could not resolve. Drawing on fieldwork with court personnel, auxiliary agency practitioners, and homebuyers, it traces how overburdened courts, caught between the Supreme People's Court's expanding due diligence mandates and severe resource constraints, devised a workaround: the outsourcing of investigation and risk disclosure to third‐party agencies. This improvized agencification has produced a hybrid governance model in which for‐profit agencies serve simultaneously as agents of the court and paid consultants to bidders, supplying the credible commitment that courts are unable or unwilling to provide. The paper situates this experience within …",
+      "authors": [
+        "Xingyu Qian"
+      ],
+      "publishedAt": "2026-12-01",
+      "datePrecision": "month",
+      "windowDays": 7,
+      "url": "https://doi.org/10.1111/gove.70169",
+      "doi": "10.1111/gove.70169",
+      "tagIds": [
+        "digital-government",
+        "public-service-delivery"
+      ],
+      "tags": [
+        "数字政府与算法治理",
+        "公共服务供给与市场化"
+      ],
+      "tagScore": {
+        "digital-government": 1,
+        "public-service-delivery": 1
+      },
+      "summaryZh": "涉及数字政府与算法治理、公共服务供给与市场化"
+    }
+  ]
+}
